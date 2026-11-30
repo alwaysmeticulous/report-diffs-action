@@ -1,75 +1,28 @@
 # Meticulous Report Diffs Action
 
-A GitHub Action that performs visual regression testing by comparing screenshots between base and head commits in pull requests.
+GitHub Actions for visual regression testing with [Meticulous](https://meticulous.ai). Each pull request compares screenshots of your new build against its base commit so visual regressions are caught before merge.
 
 **[Full setup guide and documentation →](https://app.meticulous.ai/docs/github-actions-v2)**
 
 ## Available Actions
 
-| Action                | Use Case                                                                                                             |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| `upload-assets`       | Upload built static assets for Meticulous to test **(recommended for static sites)**                                 |
-| `upload-container`    | Upload a built Docker image for Meticulous to host and test **(recommended for server-rendered apps, e.g. Next.js)** |
-| `ensure-base`         | First step before upload: dispatch a missing base build so it runs in parallel with the PR build                     |
-| `report-diffs-action` | Run tests in GitHub Actions runner (legacy)                                                                          |
-
-> **Recommendation:** Use **`upload-assets`** if your app can be served as a folder of static assets (HTML/JS/CSS), and **`upload-container`** if it is server-rendered (Next.js, Nuxt, etc.) — build a Docker image and let Meticulous host it.
-
-> **`cloud-compute` has been removed.** It tested a locally-served app through a secure tunnel, which Meticulous no longer supports. The action path still exists but always fails with a migration message. Switch to `upload-assets` or `upload-container` as described in the [setup guide](https://app.meticulous.ai/docs/github-actions-v2).
+| Action                | Use Case                                                                                       |
+| --------------------- | ---------------------------------------------------------------------------------------------- |
+| `upload-assets`       | Upload built static assets for Meticulous to host and test (recommended for SPAs/static sites) |
+| `upload-container`    | Upload a Docker image for Meticulous to host and test (recommended for SSR apps like Next.js)  |
+| `ensure-base`         | Optional first step before checkout and build: dispatches a missing base build in parallel     |
+| `report-diffs-action` | Run tests inside the GitHub Actions runner (legacy; requires a static `api-token`)             |
 
 ## Quick Start
 
-### Static Sites (Recommended)
+1. In your Meticulous project settings (**Settings → API tokens**), enable **GitHub Actions OIDC** by adding a CI trust policy for this repository.
+2. Add a workflow using `upload-assets` (static sites) or `upload-container` (server-rendered apps).
+
+### Static Sites (`upload-assets`)
 
 ```yaml
-- uses: alwaysmeticulous/report-diffs-action/upload-assets@v1
-  with:
-    api-token: ${{ secrets.METICULOUS_API_TOKEN }}
-    app-directory: "dist" # Your build output directory
-```
+name: Meticulous
 
-### Server-Rendered Apps (Recommended)
-
-Build a Docker image of your app and upload it. Meticulous runs the container in its own infrastructure for the duration of the test run, so no server needs to stay alive in CI.
-
-```yaml
-- uses: docker/setup-buildx-action@v3
-
-- uses: docker/build-push-action@v6
-  with:
-    context: .
-    tags: my-app:${{ github.sha }}
-    push: false
-
-- uses: alwaysmeticulous/report-diffs-action/upload-container@v1
-  with:
-    api-token: ${{ secrets.METICULOUS_API_TOKEN }}
-    image-tag: my-app:${{ github.sha }}
-    # Optional: set if your container does not respect the PORT env var
-    container-port: 3000
-    # Optional: extra env vars passed to the container at run time
-    container-env: |
-      NODE_ENV=production
-```
-
-The container must:
-
-- Be built for `linux/amd64`
-- Listen on the `PORT` env var (or set `container-port` to the hard-coded port)
-- Respond `2xx` to the health-check endpoint (defaults to `GET /`, override with `container-health-check-endpoint`)
-
-## Configuration Reference
-
-All inputs are documented in the `action.yml` files:
-
-- [`upload-assets/action.yaml`](./upload-assets/action.yaml)
-- [`upload-container/action.yml`](./upload-container/action.yml)
-- [`ensure-base/action.yml`](./ensure-base/action.yml)
-- [`action.yml`](./action.yml) (legacy)
-
-## Required Workflow Setup
-
-```yaml
 on:
   push:
     branches: [main]
@@ -81,56 +34,95 @@ on:
         required: false
 
 permissions:
-  actions: write
-  contents: read
-  issues: write
-  pull-requests: write
-  statuses: read
+  actions: write # Dispatch a missing base build when needed
+  contents: read # Check out code and resolve the base commit
+  id-token: write # Authenticate with Meticulous via GitHub Actions OIDC
 
 env:
-  # Prefer the dispatched commit when set; otherwise the PR head. On pull_request
-  # github.sha is the merge commit, not the PR head SHA that Meticulous looks up.
+  # Prefer the dispatched commit when set; otherwise the PR head. On pull_request,
+  # github.sha is GitHub's temporary merge commit rather than the PR head SHA.
   METICULOUS_COMMIT_SHA: ${{ github.event.inputs['meticulous-commit-sha'] || (github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha) }}
 
 jobs:
   test:
+    runs-on: ubuntu-latest
     steps:
-      # Same workflow file as the upload step — ensure-base dispatches *this*
-      # workflow on the base branch. Run it before checkout/build so the base
-      # can start while this job continues.
+      # Optional: run before checkout/build so any missing base build runs in parallel.
       - uses: alwaysmeticulous/report-diffs-action/ensure-base@v1
         with:
-          api-token: ${{ secrets.METICULOUS_API_TOKEN }}
-          # Same ref as checkout, so we pre-warm the base the upload step will ask for.
           ref: ${{ env.METICULOUS_COMMIT_SHA }}
 
       - uses: actions/checkout@v4
         with:
           ref: ${{ env.METICULOUS_COMMIT_SHA }}
+
+      # ... install dependencies and build your app into ./dist ...
+
+      - uses: alwaysmeticulous/report-diffs-action/upload-assets@v1
+        with:
+          app-directory: ./dist
+          # Required only when multiple Meticulous projects share this repository:
+          # project: "my-org/my-project"
 ```
 
-`ensure-base` needs no checkout. It works out the commit the upload step will compare
-against — by default the first parent of GitHub's temporary merge commit, read over the API
-rather than from a checkout — and, if that commit has no test run yet, dispatches this
-workflow and returns immediately, recording the dispatched run ID and that commit as the
-`base-workflow-run-id` and `base-commit-sha` outputs, and as
-`METICULOUS_BASE_WORKFLOW_RUN_ID` / `METICULOUS_BASE_WORKFLOW_COMMIT_SHA` for later steps in
-the same job. The upload step waits on that run — a pinned `workflow_dispatch` cannot be found
-by commit SHA, because its `head_sha` is the dispatched ref's tip rather than
-`meticulous-commit-sha`.
+### Server-Rendered Apps (`upload-container`)
 
-The example above checks out the PR head via `METICULOUS_COMMIT_SHA`, matching the
-[setup guide](https://app.meticulous.ai/docs/github-actions-v2). Pass that same value as
-`ensure-base`'s `ref` so it pre-warms the merge base of that commit and the base branch —
-what the upload step will resolve after seeing `HEAD !== GITHUB_SHA`. Omit `ref` only if
-checkout uses `github.sha`. If `ref` does not match the later checkout, the upload step
-still resolves the base for itself and refuses the recorded run when it isn't building
-that commit, so the base is built afresh rather than compared wrongly.
+Use the same workflow triggers, `permissions`, and `ensure-base` setup above, then build a Docker image and upload it. Meticulous runs the container in its own infrastructure for the test run, so no server needs to stay alive in CI.
 
-### When the Upload Step Is in a Different Job
+```yaml
+- uses: docker/setup-buildx-action@v3
 
-Env vars don't cross jobs, so pass both of `ensure-base`'s outputs through. Without them the
-upload job builds the base a second time.
+- uses: docker/build-push-action@v6
+  with:
+    context: .
+    tags: my-app:${{ env.METICULOUS_COMMIT_SHA }}
+    load: true
+    push: false
+
+- uses: alwaysmeticulous/report-diffs-action/upload-container@v1
+  with:
+    image-tag: my-app:${{ env.METICULOUS_COMMIT_SHA }}
+    # Optional: set if your container does not read the PORT env var
+    container-port: 3000
+    # Optional: extra runtime env vars passed to the container
+    container-env: |
+      NODE_ENV=production
+```
+
+Your container image must:
+
+- Be built for `linux/amd64`
+- Listen on the `PORT` environment variable (or set `container-port`)
+- Respond `2xx` to the health-check path (defaults to `GET /`; override with `container-health-check-endpoint`)
+
+## Authentication
+
+### GitHub Actions OIDC (Default)
+
+`upload-assets`, `upload-container`, and `ensure-base` authenticate automatically using GitHub Actions OIDC when your job grants `permissions: id-token: write` and your Meticulous project has a matching CI trust policy. Meticulous exchanges GitHub's OIDC JWT for a short-lived, scoped token, so no static secret needs to be stored in GitHub.
+
+- **Single-project repositories:** No extra input is needed. Meticulous infers the project from the repository claims in the GitHub OIDC token.
+- **Monorepos or custom trust policies:** Pass `project: "organization/project"` on each Meticulous step so Meticulous knows which project to authenticate against. Pass `oidc-audience` only if your trust policy configures a custom audience instead of the default `https://app.meticulous.ai`.
+
+### Static API Token (Alternative)
+
+If you prefer a static project API token, or if you are using the legacy root action (`alwaysmeticulous/report-diffs-action@v1`), pass `api-token: ${{ secrets.METICULOUS_API_TOKEN }}` or set the `METICULOUS_API_TOKEN` environment variable. When provided, an explicit API token takes precedence over OIDC.
+
+## Base Builds (`ensure-base`)
+
+Pull request comparisons require a test run on the PR's base commit. If the base commit has not been tested yet, `upload-assets` and `upload-container` dispatch this workflow on the base branch and wait for it to finish.
+
+Adding `ensure-base` as the first step lets that base build start immediately while your PR job checks out code and builds your app.
+
+- **No checkout required:** `ensure-base` resolves the base commit through the GitHub API and returns immediately after dispatching.
+- **Match `ref` to checkout:** Pass the same `ref` you pass to `actions/checkout` (such as `METICULOUS_COMMIT_SHA` above) so `ensure-base` pre-warms the exact base commit the upload step will compare against. Leave `ref` unset if checkout uses `github.sha`. If the two disagree, the upload step resolves the base for itself and ignores the mismatched run rather than comparing against the wrong commit.
+- **Pinned base builds (`meticulous-commit-sha`):** Declaring the `meticulous-commit-sha` input on `workflow_dispatch` lets Meticulous ask for a specific base commit even after the base branch has moved on, and for stacked PRs whose base commit no branch points to. Workflows without this input keep working on the base branch head.
+
+### Running `ensure-base` in a Separate Job
+
+Within the same job, `ensure-base` passes the dispatched run ID and base commit to later upload steps automatically via `METICULOUS_BASE_WORKFLOW_RUN_ID` and `METICULOUS_BASE_WORKFLOW_COMMIT_SHA`.
+
+Across separate jobs, pass both outputs explicitly so the upload job waits on that run instead of dispatching a duplicate build:
 
 ```yaml
 jobs:
@@ -143,7 +135,7 @@ jobs:
       - uses: alwaysmeticulous/report-diffs-action/ensure-base@v1
         id: ensure-base
         with:
-          api-token: ${{ secrets.METICULOUS_API_TOKEN }}
+          ref: ${{ env.METICULOUS_COMMIT_SHA }}
 
   test:
     needs: ensure-base
@@ -152,22 +144,23 @@ jobs:
       # ... checkout and build ...
       - uses: alwaysmeticulous/report-diffs-action/upload-assets@v1
         with:
-          api-token: ${{ secrets.METICULOUS_API_TOKEN }}
           app-directory: ./dist
           base-workflow-run-id: ${{ needs.ensure-base.outputs.base-workflow-run-id }}
           base-commit-sha: ${{ needs.ensure-base.outputs.base-commit-sha }}
 ```
 
-`base-commit-sha` is what makes the run ID safe to use: the upload job resolves the base for
-itself and waits on that run only when the two agree, dispatching its own build when they
-don't. Passing the run ID without it makes the upload step wait unchecked and emit a warning,
-since there is then no way to tell whether the run is building the right commit.
+Always pass `base-commit-sha` alongside `base-workflow-run-id`: the upload step verifies that the recorded run is building the base commit it resolved before waiting on it. Passing only `base-workflow-run-id` waits unchecked and emits a warning.
 
-`meticulous-commit-sha` lets Meticulous ask this workflow to build a specific commit when a
-PR's base hasn't been tested yet. Without it a dispatched run can only build whatever the base
-branch points at now, so the comparison is skipped when that branch has moved on, and always
-for stacked PRs, whose base commit no branch points at. Workflows that don't declare the input
-keep their existing behaviour.
+## Configuration Reference
+
+All inputs and outputs are documented in each action's metadata file:
+
+- [`upload-assets/action.yaml`](./upload-assets/action.yaml)
+- [`upload-container/action.yml`](./upload-container/action.yml)
+- [`ensure-base/action.yml`](./ensure-base/action.yml)
+- [`action.yml`](./action.yml) (legacy)
+
+> **Note:** The legacy `cloud-compute` action (which tested a locally served app over a tunnel) has been removed and always fails with a migration message. Migrate to `upload-assets` or `upload-container` using the [setup guide](https://app.meticulous.ai/docs/github-actions-v2).
 
 ## Documentation
 
