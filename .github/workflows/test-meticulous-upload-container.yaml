@@ -28,7 +28,7 @@ jobs:
         id: nodejs
         uses: actions/setup-node@v3
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
@@ -91,7 +91,7 @@ jobs:
   #     - name: Use Node.js LTS
   #       uses: actions/setup-node@v3
   #       with:
-  #         node-version: "20"
+  #         node-version: "22"
   #
   #     - name: Setup pnpm
   #       uses: pnpm/action-setup@v4
@@ -134,7 +134,7 @@ jobs:
   #     - name: Use Node.js LTS
   #       uses: actions/setup-node@v3
   #       with:
-  #         node-version: "20"
+  #         node-version: "22"
   #
   #     - name: Setup pnpm
   #       uses: pnpm/action-setup@v4
