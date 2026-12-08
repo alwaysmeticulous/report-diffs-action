@@ -30,7 +30,7 @@ const canConnectTo = async (url: URL) => {
   try {
     const result = await fetchWithTimeout(url);
     return result.status !== 502;
-  } catch (error) {
+  } catch {
     return false;
   }
 };
