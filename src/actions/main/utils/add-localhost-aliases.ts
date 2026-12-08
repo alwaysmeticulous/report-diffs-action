@@ -47,7 +47,7 @@ export const addLocalhostAliases = async ({
         appUrlAliasedToLocalhost = true;
         return "127.0.0.1";
       }
-    } catch (error) {
+    } catch {
       // Do nothing, we'll just use the Docker Network bridge gateway IP
     }
     return DOCKER_BRIDGE_NETWORK_GATEWAY;
