@@ -32,7 +32,7 @@
     "@alwaysmeticulous/client": "^3.18.0",
     "@alwaysmeticulous/common": "^3.18.0",
     "@alwaysmeticulous/remote-replay-launcher": "^3.18.0",
-    "@alwaysmeticulous/replay-orchestrator-launcher": "^2.331.1",
+    "@alwaysmeticulous/replay-orchestrator-launcher": "^3.18.0",
     "@alwaysmeticulous/sentry": "^3.18.0",
     "@sentry/cli": "^2.58.4",
     "@sentry/node": "^9.47.1",
@@ -45,8 +45,8 @@
     "yaml": "^2.8.2"
   },
   "devDependencies": {
-    "@alwaysmeticulous/api": "^2.327.0",
-    "@alwaysmeticulous/sdk-bundles-api": "^2.331.0",
+    "@alwaysmeticulous/api": "^3.18.0",
+    "@alwaysmeticulous/sdk-bundles-api": "^3.18.0",
     "@types/lodash.debounce": "^4.0.9",
     "@types/luxon": "^3.7.1",
     "@types/node": "^20.19.33",
