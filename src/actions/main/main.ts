@@ -1,4 +1,4 @@
-import { setFailed } from "@actions/core";
+import { setFailed, warning } from "@actions/core";
 import { context } from "@actions/github";
 import {
   createClient,
@@ -35,6 +35,12 @@ const EXECUTION_OPTIONS = {
 
 export const runMeticulousTestsAction = async (): Promise<void> => {
   const logger = initLogger();
+
+  warning(
+    "`alwaysmeticulous/report-diffs-action` is deprecated. Please migrate to " +
+      "`upload-assets` (static sites) or `upload-container` (server-rendered apps): " +
+      "https://app.meticulous.ai/docs/github-actions-v2"
+  );
 
   // Init Sentry without sampling traces on the action run.
   // Children processes, (test run executions) will use
