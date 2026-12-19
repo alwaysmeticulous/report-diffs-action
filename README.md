@@ -6,12 +6,12 @@ GitHub Actions for visual regression testing with [Meticulous](https://meticulou
 
 ## Available Actions
 
-| Action                | Use Case                                                                                       |
-| --------------------- | ---------------------------------------------------------------------------------------------- |
-| `upload-assets`       | Upload built static assets for Meticulous to host and test (recommended for SPAs/static sites) |
-| `upload-container`    | Upload a Docker image for Meticulous to host and test (recommended for SSR apps like Next.js)  |
-| `ensure-base`         | Optional first step before checkout and build: dispatches a missing base build in parallel     |
-| `report-diffs-action` | Run tests inside the GitHub Actions runner (legacy; requires a static `api-token`)             |
+| Action                | Use Case                                                                                           |
+| --------------------- | -------------------------------------------------------------------------------------------------- |
+| `upload-assets`       | Upload built static assets for Meticulous to host and test (recommended for SPAs/static sites)     |
+| `upload-container`    | Upload a Docker image for Meticulous to host and test (recommended for SSR apps like Next.js)      |
+| `ensure-base`         | Optional first step before checkout and build: dispatches a missing base build in parallel         |
+| `report-diffs-action` | Deprecated: runs tests inside the GitHub Actions runner. Use `upload-assets` or `upload-container` |
 
 ## Quick Start
 
@@ -106,7 +106,7 @@ Your container image must:
 
 ### Static API Token (Alternative)
 
-If you prefer a static project API token, or if you are using the legacy root action (`alwaysmeticulous/report-diffs-action@v1`), pass `api-token: ${{ secrets.METICULOUS_API_TOKEN }}` or set the `METICULOUS_API_TOKEN` environment variable. When provided, an explicit API token takes precedence over OIDC.
+If you prefer a static project API token, or if you are still on the deprecated root action (`alwaysmeticulous/report-diffs-action@v1`), pass `api-token: ${{ secrets.METICULOUS_API_TOKEN }}` or set the `METICULOUS_API_TOKEN` environment variable. When provided, an explicit API token takes precedence over OIDC.
 
 ## Base Builds (`ensure-base`)
 
@@ -158,7 +158,9 @@ All inputs and outputs are documented in each action's metadata file:
 - [`upload-assets/action.yaml`](./upload-assets/action.yaml)
 - [`upload-container/action.yml`](./upload-container/action.yml)
 - [`ensure-base/action.yml`](./ensure-base/action.yml)
-- [`action.yml`](./action.yml) (legacy)
+- [`action.yml`](./action.yml) (deprecated)
+
+> **Note:** The root action (`alwaysmeticulous/report-diffs-action@v1`), which runs tests inside the GitHub Actions runner, is deprecated. It still works but logs a deprecation warning on every run. Migrate to `upload-assets` or `upload-container` using the [setup guide](https://app.meticulous.ai/docs/github-actions-v2).
 
 > **Note:** The legacy `cloud-compute` action (which tested a locally served app over a tunnel) has been removed and always fails with a migration message. Migrate to `upload-assets` or `upload-container` using the [setup guide](https://app.meticulous.ai/docs/github-actions-v2).
 

@@ -35,7 +35,7 @@ pnpm sentry:sourcemaps      # Upload sourcemaps to Sentry (requires SENTRY_AUTH_
 
 The project contains three separate GitHub Actions:
 
-1. **Main Action** (`action.yml`) - Primary visual testing action
+1. **Main Action** (`action.yml`) - Deprecated. Runs tests inside the GitHub Actions runner and still works, but logs a warning telling users to migrate to `upload-assets` or `upload-container`. It has no CI test workflow anymore
 
    - Entry: `src/main.entrypoint.ts` → `dist/main.entrypoint.mjs` (ESModule)
    - Post-step: `src/main.post-step.entrypoint.ts` → `out/post-step.entrypoint.js` (CommonJS)

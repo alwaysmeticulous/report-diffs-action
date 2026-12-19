@@ -1,5 +1,7 @@
 name: "Meticulous - Report Diffs"
-description: "Run automated Meticulous tests"
+description: |
+  Deprecated. Run automated Meticulous tests inside the GitHub Actions runner.
+  Migrate to `upload-assets` (static sites) or `upload-container` (server-rendered apps): https://app.meticulous.ai/docs/github-actions-v2
 inputs:
   api-token:
     description: "Meticulous API token"

@@ -128261,9 +128261,9 @@ var require_poll_for_base_test_run = __commonJS({
   }
 });
 
-// node_modules/.pnpm/tar@7.5.22/node_modules/tar/dist/commonjs/index.min.js
+// node_modules/.pnpm/tar@7.5.24/node_modules/tar/dist/commonjs/index.min.js
 var require_index_min = __commonJS({
-  "node_modules/.pnpm/tar@7.5.22/node_modules/tar/dist/commonjs/index.min.js"(exports2) {
+  "node_modules/.pnpm/tar@7.5.24/node_modules/tar/dist/commonjs/index.min.js"(exports2) {
     "use strict";
     var d = (s2, e) => () => (e || s2((e = { exports: {} }).exports, e), e.exports);
     var We = d((F) => {
@@ -128279,7 +128279,7 @@ var require_index_min = __commonJS({
       F.isReadable = Mo;
       var Lo = (s2) => !!s2 && typeof s2 == "object" && s2 instanceof ss.EventEmitter && typeof s2.write == "function" && typeof s2.end == "function";
       F.isWritable = Lo;
-      var ce = /* @__PURE__ */ Symbol("EOF"), ue = /* @__PURE__ */ Symbol("maybeEmitEnd"), we = /* @__PURE__ */ Symbol("emittedEnd"), jt = /* @__PURE__ */ Symbol("emittingEnd"), dt = /* @__PURE__ */ Symbol("emittedError"), Ut = /* @__PURE__ */ Symbol("closed"), xr = /* @__PURE__ */ Symbol("read"), qt = /* @__PURE__ */ Symbol("flush"), jr = /* @__PURE__ */ Symbol("flushChunk"), K = /* @__PURE__ */ Symbol("encoding"), Ue = /* @__PURE__ */ Symbol("decoder"), R = /* @__PURE__ */ Symbol("flowing"), mt = /* @__PURE__ */ Symbol("paused"), qe = /* @__PURE__ */ Symbol("resume"), O = /* @__PURE__ */ Symbol("buffer"), I = /* @__PURE__ */ Symbol("pipes"), v = /* @__PURE__ */ Symbol("bufferLength"), Xi = /* @__PURE__ */ Symbol("bufferPush"), Wt = /* @__PURE__ */ Symbol("bufferShift"), N = /* @__PURE__ */ Symbol("objectMode"), E = /* @__PURE__ */ Symbol("destroyed"), Qi = /* @__PURE__ */ Symbol("error"), Ji = /* @__PURE__ */ Symbol("emitData"), Ur = /* @__PURE__ */ Symbol("emitEnd"), es = /* @__PURE__ */ Symbol("emitEnd2"), J = /* @__PURE__ */ Symbol("async"), ts = /* @__PURE__ */ Symbol("abort"), Ht = /* @__PURE__ */ Symbol("aborted"), pt = /* @__PURE__ */ Symbol("signal"), Ne = /* @__PURE__ */ Symbol("dataListeners"), x = /* @__PURE__ */ Symbol("discarded"), _t = (s2) => Promise.resolve().then(s2), Ao = (s2) => s2(), Io = (s2) => s2 === "end" || s2 === "finish" || s2 === "prefinish", Fo = (s2) => s2 instanceof ArrayBuffer || !!s2 && typeof s2 == "object" && s2.constructor && s2.constructor.name === "ArrayBuffer" && s2.byteLength >= 0, Co = (s2) => !Buffer.isBuffer(s2) && ArrayBuffer.isView(s2), Gt = class {
+      var ce = /* @__PURE__ */ Symbol("EOF"), ue = /* @__PURE__ */ Symbol("maybeEmitEnd"), we = /* @__PURE__ */ Symbol("emittedEnd"), Ut = /* @__PURE__ */ Symbol("emittingEnd"), dt = /* @__PURE__ */ Symbol("emittedError"), jt = /* @__PURE__ */ Symbol("closed"), xr = /* @__PURE__ */ Symbol("read"), qt = /* @__PURE__ */ Symbol("flush"), Ur = /* @__PURE__ */ Symbol("flushChunk"), K = /* @__PURE__ */ Symbol("encoding"), je = /* @__PURE__ */ Symbol("decoder"), R = /* @__PURE__ */ Symbol("flowing"), mt = /* @__PURE__ */ Symbol("paused"), qe = /* @__PURE__ */ Symbol("resume"), O = /* @__PURE__ */ Symbol("buffer"), I = /* @__PURE__ */ Symbol("pipes"), v = /* @__PURE__ */ Symbol("bufferLength"), Xi = /* @__PURE__ */ Symbol("bufferPush"), Wt = /* @__PURE__ */ Symbol("bufferShift"), N = /* @__PURE__ */ Symbol("objectMode"), E = /* @__PURE__ */ Symbol("destroyed"), Qi = /* @__PURE__ */ Symbol("error"), Ji = /* @__PURE__ */ Symbol("emitData"), jr = /* @__PURE__ */ Symbol("emitEnd"), es = /* @__PURE__ */ Symbol("emitEnd2"), J = /* @__PURE__ */ Symbol("async"), ts = /* @__PURE__ */ Symbol("abort"), Ht = /* @__PURE__ */ Symbol("aborted"), pt = /* @__PURE__ */ Symbol("signal"), Ne = /* @__PURE__ */ Symbol("dataListeners"), x = /* @__PURE__ */ Symbol("discarded"), _t = (s2) => Promise.resolve().then(s2), Ao = (s2) => s2(), Io = (s2) => s2 === "end" || s2 === "finish" || s2 === "prefinish", Fo = (s2) => s2 instanceof ArrayBuffer || !!s2 && typeof s2 == "object" && s2.constructor && s2.constructor.name === "ArrayBuffer" && s2.byteLength >= 0, Co = (s2) => !Buffer.isBuffer(s2) && ArrayBuffer.isView(s2), Gt = class {
         src;
         dest;
         opts;
@@ -128310,11 +128310,11 @@ var require_index_min = __commonJS({
         [N];
         [K];
         [J];
-        [Ue];
+        [je];
         [ce] = false;
         [we] = false;
-        [jt] = false;
         [Ut] = false;
+        [jt] = false;
         [dt] = null;
         [v] = 0;
         [E] = false;
@@ -128327,7 +128327,7 @@ var require_index_min = __commonJS({
         constructor(...e) {
           let t = e[0] || {};
           if (super(), t.objectMode && typeof t.encoding == "string") throw new TypeError("Encoding and objectMode may not be used together");
-          Bo(t) ? (this[N] = true, this[K] = null) : zo(t) ? (this[K] = t.encoding, this[N] = false) : (this[N] = false, this[K] = null), this[J] = !!t.async, this[Ue] = this[K] ? new Po.StringDecoder(this[K]) : null, t && t.debugExposeBuffer === true && Object.defineProperty(this, "buffer", { get: () => this[O] }), t && t.debugExposePipes === true && Object.defineProperty(this, "pipes", { get: () => this[I] });
+          Bo(t) ? (this[N] = true, this[K] = null) : zo(t) ? (this[K] = t.encoding, this[N] = false) : (this[N] = false, this[K] = null), this[J] = !!t.async, this[je] = this[K] ? new Po.StringDecoder(this[K]) : null, t && t.debugExposeBuffer === true && Object.defineProperty(this, "buffer", { get: () => this[O] }), t && t.debugExposePipes === true && Object.defineProperty(this, "pipes", { get: () => this[I] });
           let { signal: i } = t;
           i && (this[pt] = i, i.aborted ? this[ts]() : i.addEventListener("abort", () => this[ts]()));
         }
@@ -128374,7 +128374,7 @@ var require_index_min = __commonJS({
             else if (Fo(e)) e = Buffer.from(e);
             else if (typeof e != "string") throw new Error("Non-contiguous data written to non-objectMode stream");
           }
-          return this[N] ? (this[R] && this[v] !== 0 && this[qt](true), this[R] ? this.emit("data", e) : this[Xi](e), this[v] !== 0 && this.emit("readable"), i && r(i), this[R]) : e.length ? (typeof e == "string" && !(t === this[K] && !this[Ue]?.lastNeed) && (e = Buffer.from(e, t)), Buffer.isBuffer(e) && this[K] && (e = this[Ue].write(e)), this[R] && this[v] !== 0 && this[qt](true), this[R] ? this.emit("data", e) : this[Xi](e), this[v] !== 0 && this.emit("readable"), i && r(i), this[R]) : (this[v] !== 0 && this.emit("readable"), i && r(i), this[R]);
+          return this[N] ? (this[R] && this[v] !== 0 && this[qt](true), this[R] ? this.emit("data", e) : this[Xi](e), this[v] !== 0 && this.emit("readable"), i && r(i), this[R]) : e.length ? (typeof e == "string" && !(t === this[K] && !this[je]?.lastNeed) && (e = Buffer.from(e, t)), Buffer.isBuffer(e) && this[K] && (e = this[je].write(e)), this[R] && this[v] !== 0 && this[qt](true), this[R] ? this.emit("data", e) : this[Xi](e), this[v] !== 0 && this.emit("readable"), i && r(i), this[R]) : (this[v] !== 0 && this.emit("readable"), i && r(i), this[R]);
         }
         read(e) {
           if (this[E]) return null;
@@ -128421,10 +128421,10 @@ var require_index_min = __commonJS({
         [qt](e = false) {
           do
             ;
-          while (this[jr](this[Wt]()) && this[O].length);
+          while (this[Ur](this[Wt]()) && this[O].length);
           !e && !this[O].length && !this[ce] && this.emit("drain");
         }
-        [jr](e) {
+        [Ur](e) {
           return this.emit("data", e), this[R];
         }
         pipe(e, t) {
@@ -128466,15 +128466,15 @@ var require_index_min = __commonJS({
           return this[we];
         }
         [ue]() {
-          !this[jt] && !this[we] && !this[E] && this[O].length === 0 && this[ce] && (this[jt] = true, this.emit("end"), this.emit("prefinish"), this.emit("finish"), this[Ut] && this.emit("close"), this[jt] = false);
+          !this[Ut] && !this[we] && !this[E] && this[O].length === 0 && this[ce] && (this[Ut] = true, this.emit("end"), this.emit("prefinish"), this.emit("finish"), this[jt] && this.emit("close"), this[Ut] = false);
         }
         emit(e, ...t) {
           let i = t[0];
           if (e !== "error" && e !== "close" && e !== E && this[E]) return false;
           if (e === "data") return !this[N] && !i ? false : this[J] ? (_t(() => this[Ji](i)), true) : this[Ji](i);
-          if (e === "end") return this[Ur]();
+          if (e === "end") return this[jr]();
           if (e === "close") {
-            if (this[Ut] = true, !this[we] && !this[E]) return false;
+            if (this[jt] = true, !this[we] && !this[E]) return false;
             let n2 = super.emit("close");
             return this.removeAllListeners("close"), n2;
           } else if (e === "error") {
@@ -128496,12 +128496,12 @@ var require_index_min = __commonJS({
           let t = this[x] ? false : super.emit("data", e);
           return this[ue](), t;
         }
-        [Ur]() {
+        [jr]() {
           return this[we] ? false : (this[we] = true, this.readable = false, this[J] ? (_t(() => this[es]()), true) : this[es]());
         }
         [es]() {
-          if (this[Ue]) {
-            let t = this[Ue].end();
+          if (this[je]) {
+            let t = this[je].end();
             if (t) {
               for (let i of this[I]) i.dest.write(t);
               this[x] || super.emit("data", t);
@@ -128568,7 +128568,7 @@ var require_index_min = __commonJS({
           if (this[E]) return e ? this.emit("error", e) : this.emit(E), this;
           this[E] = true, this[x] = true, this[O].length = 0, this[v] = 0;
           let t = this;
-          return typeof t.close == "function" && !this[Ut] && t.close(), e ? this.emit("error", e) : this.emit(E), this;
+          return typeof t.close == "function" && !this[jt] && t.close(), e ? this.emit("error", e) : this.emit(E), this;
         }
         static get isStream() {
           return F.isStream;
@@ -128583,10 +128583,10 @@ var require_index_min = __commonJS({
       };
       Object.defineProperty(W, "__esModule", { value: true });
       W.WriteStreamSync = W.WriteStream = W.ReadStreamSync = W.ReadStream = void 0;
-      var ko = Wr(require("events")), z = Wr(require("fs")), xo = We(), jo = z.default.writev, Ee = /* @__PURE__ */ Symbol("_autoClose"), $ = /* @__PURE__ */ Symbol("_close"), wt = /* @__PURE__ */ Symbol("_ended"), p = /* @__PURE__ */ Symbol("_fd"), rs = /* @__PURE__ */ Symbol("_finished"), de = /* @__PURE__ */ Symbol("_flags"), ns = /* @__PURE__ */ Symbol("_flush"), ls = /* @__PURE__ */ Symbol("_handleChunk"), cs = /* @__PURE__ */ Symbol("_makeBuf"), Et = /* @__PURE__ */ Symbol("_mode"), Yt = /* @__PURE__ */ Symbol("_needDrain"), Ze = /* @__PURE__ */ Symbol("_onerror"), Ye = /* @__PURE__ */ Symbol("_onopen"), os = /* @__PURE__ */ Symbol("_onread"), He = /* @__PURE__ */ Symbol("_onwrite"), be = /* @__PURE__ */ Symbol("_open"), V = /* @__PURE__ */ Symbol("_path"), ye = /* @__PURE__ */ Symbol("_pos"), ee = /* @__PURE__ */ Symbol("_queue"), Ge = /* @__PURE__ */ Symbol("_read"), as = /* @__PURE__ */ Symbol("_readSize"), fe = /* @__PURE__ */ Symbol("_reading"), yt = /* @__PURE__ */ Symbol("_remain"), hs = /* @__PURE__ */ Symbol("_size"), Kt = /* @__PURE__ */ Symbol("_write"), Me = /* @__PURE__ */ Symbol("_writing"), Vt = /* @__PURE__ */ Symbol("_defaultFlag"), Le = /* @__PURE__ */ Symbol("_errored"), $t = class extends xo.Minipass {
+      var ko = Wr(require("events")), z = Wr(require("fs")), xo = We(), Uo = z.default.writev, Ee = /* @__PURE__ */ Symbol("_autoClose"), V = /* @__PURE__ */ Symbol("_close"), wt = /* @__PURE__ */ Symbol("_ended"), p = /* @__PURE__ */ Symbol("_fd"), rs = /* @__PURE__ */ Symbol("_finished"), de = /* @__PURE__ */ Symbol("_flags"), ns = /* @__PURE__ */ Symbol("_flush"), ls = /* @__PURE__ */ Symbol("_handleChunk"), cs = /* @__PURE__ */ Symbol("_makeBuf"), Et = /* @__PURE__ */ Symbol("_mode"), Yt = /* @__PURE__ */ Symbol("_needDrain"), Ze = /* @__PURE__ */ Symbol("_onerror"), Ye = /* @__PURE__ */ Symbol("_onopen"), os = /* @__PURE__ */ Symbol("_onread"), He = /* @__PURE__ */ Symbol("_onwrite"), be = /* @__PURE__ */ Symbol("_open"), $ = /* @__PURE__ */ Symbol("_path"), ye = /* @__PURE__ */ Symbol("_pos"), ee = /* @__PURE__ */ Symbol("_queue"), Ge = /* @__PURE__ */ Symbol("_read"), as = /* @__PURE__ */ Symbol("_readSize"), fe = /* @__PURE__ */ Symbol("_reading"), yt = /* @__PURE__ */ Symbol("_remain"), hs = /* @__PURE__ */ Symbol("_size"), Kt = /* @__PURE__ */ Symbol("_write"), Me = /* @__PURE__ */ Symbol("_writing"), $t = /* @__PURE__ */ Symbol("_defaultFlag"), Le = /* @__PURE__ */ Symbol("_errored"), Vt = class extends xo.Minipass {
         [Le] = false;
         [p];
-        [V];
+        [$];
         [as];
         [fe] = false;
         [hs];
@@ -128594,13 +128594,13 @@ var require_index_min = __commonJS({
         [Ee];
         constructor(e, t) {
           if (t = t || {}, super(t), this.readable = true, this.writable = false, typeof e != "string") throw new TypeError("path must be a string");
-          this[Le] = false, this[p] = typeof t.fd == "number" ? t.fd : void 0, this[V] = e, this[as] = t.readSize || 16 * 1024 * 1024, this[fe] = false, this[hs] = typeof t.size == "number" ? t.size : 1 / 0, this[yt] = this[hs], this[Ee] = typeof t.autoClose == "boolean" ? t.autoClose : true, typeof this[p] == "number" ? this[Ge]() : this[be]();
+          this[Le] = false, this[p] = typeof t.fd == "number" ? t.fd : void 0, this[$] = e, this[as] = t.readSize || 16 * 1024 * 1024, this[fe] = false, this[hs] = typeof t.size == "number" ? t.size : 1 / 0, this[yt] = this[hs], this[Ee] = typeof t.autoClose == "boolean" ? t.autoClose : true, typeof this[p] == "number" ? this[Ge]() : this[be]();
         }
         get fd() {
           return this[p];
         }
         get path() {
-          return this[V];
+          return this[$];
         }
         write() {
           throw new TypeError("this is a readable stream");
@@ -128609,7 +128609,7 @@ var require_index_min = __commonJS({
           throw new TypeError("this is a readable stream");
         }
         [be]() {
-          z.default.open(this[V], "r", (e, t) => this[Ye](e, t));
+          z.default.open(this[$], "r", (e, t) => this[Ye](e, t));
         }
         [Ye](e, t) {
           e ? this[Ze](e) : (this[p] = t, this.emit("open", t), this[Ge]());
@@ -128628,18 +128628,18 @@ var require_index_min = __commonJS({
         [os](e, t, i) {
           this[fe] = false, e ? this[Ze](e) : this[ls](t, i) && this[Ge]();
         }
-        [$]() {
+        [V]() {
           if (this[Ee] && typeof this[p] == "number") {
             let e = this[p];
             this[p] = void 0, z.default.close(e, (t) => t ? this.emit("error", t) : this.emit("close"));
           }
         }
         [Ze](e) {
-          this[fe] = true, this[$](), this.emit("error", e);
+          this[fe] = true, this[V](), this.emit("error", e);
         }
         [ls](e, t) {
           let i = false;
-          return this[yt] -= e, e > 0 && (i = super.write(e < t.length ? t.subarray(0, e) : t)), (e === 0 || this[yt] <= 0) && (i = false, this[$](), super.end()), i;
+          return this[yt] -= e, e > 0 && (i = super.write(e < t.length ? t.subarray(0, e) : t)), (e === 0 || this[yt] <= 0) && (i = false, this[V](), super.end()), i;
         }
         emit(e, ...t) {
           switch (e) {
@@ -128655,14 +128655,14 @@ var require_index_min = __commonJS({
           }
         }
       };
-      W.ReadStream = $t;
-      var us = class extends $t {
+      W.ReadStream = Vt;
+      var us = class extends Vt {
         [be]() {
           let e = true;
           try {
-            this[Ye](null, z.default.openSync(this[V], "r")), e = false;
+            this[Ye](null, z.default.openSync(this[$], "r")), e = false;
           } finally {
-            e && this[$]();
+            e && this[V]();
           }
         }
         [Ge]() {
@@ -128678,10 +128678,10 @@ var require_index_min = __commonJS({
             }
             e = false;
           } finally {
-            e && this[$]();
+            e && this[V]();
           }
         }
-        [$]() {
+        [V]() {
           if (this[Ee] && typeof this[p] == "number") {
             let e = this[p];
             this[p] = void 0, z.default.closeSync(e), this.emit("close");
@@ -128697,18 +128697,18 @@ var require_index_min = __commonJS({
         [wt] = false;
         [ee] = [];
         [Yt] = false;
-        [V];
+        [$];
         [Et];
         [Ee];
         [p];
-        [Vt];
+        [$t];
         [de];
         [rs] = false;
         [ye];
         constructor(e, t) {
-          t = t || {}, super(t), this[V] = e, this[p] = typeof t.fd == "number" ? t.fd : void 0, this[Et] = t.mode === void 0 ? 438 : t.mode, this[ye] = typeof t.start == "number" ? t.start : void 0, this[Ee] = typeof t.autoClose == "boolean" ? t.autoClose : true;
+          t = t || {}, super(t), this[$] = e, this[p] = typeof t.fd == "number" ? t.fd : void 0, this[Et] = t.mode === void 0 ? 438 : t.mode, this[ye] = typeof t.start == "number" ? t.start : void 0, this[Ee] = typeof t.autoClose == "boolean" ? t.autoClose : true;
           let i = this[ye] !== void 0 ? "r+" : "w";
-          this[Vt] = t.flags === void 0, this[de] = t.flags === void 0 ? i : t.flags, this[p] === void 0 && this[be]();
+          this[$t] = t.flags === void 0, this[de] = t.flags === void 0 ? i : t.flags, this[p] === void 0 && this[be]();
         }
         emit(e, ...t) {
           if (e === "error") {
@@ -128721,16 +128721,16 @@ var require_index_min = __commonJS({
           return this[p];
         }
         get path() {
-          return this[V];
+          return this[$];
         }
         [Ze](e) {
-          this[$](), this[Me] = true, this.emit("error", e);
+          this[V](), this[Me] = true, this.emit("error", e);
         }
         [be]() {
-          z.default.open(this[V], this[de], this[Et], (e, t) => this[Ye](e, t));
+          z.default.open(this[$], this[de], this[Et], (e, t) => this[Ye](e, t));
         }
         [Ye](e, t) {
-          this[Vt] && this[de] === "r+" && e && e.code === "ENOENT" ? (this[de] = "w", this[be]()) : e ? this[Ze](e) : (this[p] = t, this.emit("open", t), this[Me] || this[ns]());
+          this[$t] && this[de] === "r+" && e && e.code === "ENOENT" ? (this[de] = "w", this[be]()) : e ? this[Ze](e) : (this[p] = t, this.emit("open", t), this[Me] || this[ns]());
         }
         end(e, t) {
           return e && this.write(e, t), this[wt] = true, !this[Me] && !this[ee].length && typeof this[p] == "number" && this[He](null, 0), this;
@@ -128742,17 +128742,17 @@ var require_index_min = __commonJS({
           z.default.write(this[p], e, 0, e.length, this[ye], (t, i) => this[He](t, i));
         }
         [He](e, t) {
-          e ? this[Ze](e) : (this[ye] !== void 0 && typeof t == "number" && (this[ye] += t), this[ee].length ? this[ns]() : (this[Me] = false, this[wt] && !this[rs] ? (this[rs] = true, this[$](), this.emit("finish")) : this[Yt] && (this[Yt] = false, this.emit("drain"))));
+          e ? this[Ze](e) : (this[ye] !== void 0 && typeof t == "number" && (this[ye] += t), this[ee].length ? this[ns]() : (this[Me] = false, this[wt] && !this[rs] ? (this[rs] = true, this[V](), this.emit("finish")) : this[Yt] && (this[Yt] = false, this.emit("drain"))));
         }
         [ns]() {
           if (this[ee].length === 0) this[wt] && this[He](null, 0);
           else if (this[ee].length === 1) this[Kt](this[ee].pop());
           else {
             let e = this[ee];
-            this[ee] = [], jo(this[p], e, this[ye], (t, i) => this[He](t, i));
+            this[ee] = [], Uo(this[p], e, this[ye], (t, i) => this[He](t, i));
           }
         }
-        [$]() {
+        [V]() {
           if (this[Ee] && typeof this[p] == "number") {
             let e = this[p];
             this[p] = void 0, z.default.close(e, (t) => t ? this.emit("error", t) : this.emit("close"));
@@ -128763,16 +128763,16 @@ var require_index_min = __commonJS({
       var fs = class extends Xt {
         [be]() {
           let e;
-          if (this[Vt] && this[de] === "r+") try {
-            e = z.default.openSync(this[V], this[de], this[Et]);
+          if (this[$t] && this[de] === "r+") try {
+            e = z.default.openSync(this[$], this[de], this[Et]);
           } catch (t) {
             if (t?.code === "ENOENT") return this[de] = "w", this[be]();
             throw t;
           }
-          else e = z.default.openSync(this[V], this[de], this[Et]);
+          else e = z.default.openSync(this[$], this[de], this[Et]);
           this[Ye](null, e);
         }
-        [$]() {
+        [V]() {
           if (this[Ee] && typeof this[p] == "number") {
             let e = this[p];
             this[p] = void 0, z.default.closeSync(e), this.emit("close");
@@ -128784,7 +128784,7 @@ var require_index_min = __commonJS({
             this[He](null, z.default.writeSync(this[p], e, 0, e.length, this[ye])), t = false;
           } finally {
             if (t) try {
-              this[$]();
+              this[V]();
             } catch {
             }
           }
@@ -128796,7 +128796,7 @@ var require_index_min = __commonJS({
       "use strict";
       Object.defineProperty(S, "__esModule", { value: true });
       S.dealias = S.isNoFile = S.isFile = S.isAsync = S.isSync = S.isAsyncNoFile = S.isSyncNoFile = S.isAsyncFile = S.isSyncFile = void 0;
-      var Uo = /* @__PURE__ */ new Map([["C", "cwd"], ["f", "file"], ["z", "gzip"], ["P", "preservePaths"], ["U", "unlink"], ["strip-components", "strip"], ["stripComponents", "strip"], ["keep-newer", "newer"], ["keepNewer", "newer"], ["keep-newer-files", "newer"], ["keepNewerFiles", "newer"], ["k", "keep"], ["keep-existing", "keep"], ["keepExisting", "keep"], ["m", "noMtime"], ["no-mtime", "noMtime"], ["p", "preserveOwner"], ["L", "follow"], ["h", "follow"], ["onentry", "onReadEntry"]]), qo = (s2) => !!s2.sync && !!s2.file;
+      var jo = /* @__PURE__ */ new Map([["C", "cwd"], ["f", "file"], ["z", "gzip"], ["P", "preservePaths"], ["U", "unlink"], ["strip-components", "strip"], ["stripComponents", "strip"], ["keep-newer", "newer"], ["keepNewer", "newer"], ["keep-newer-files", "newer"], ["keepNewerFiles", "newer"], ["k", "keep"], ["keep-existing", "keep"], ["keepExisting", "keep"], ["m", "noMtime"], ["no-mtime", "noMtime"], ["p", "preserveOwner"], ["L", "follow"], ["h", "follow"], ["onentry", "onReadEntry"]]), qo = (s2) => !!s2.sync && !!s2.file;
       S.isSyncFile = qo;
       var Wo = (s2) => !s2.sync && !!s2.file;
       S.isAsyncFile = Wo;
@@ -128810,23 +128810,23 @@ var require_index_min = __commonJS({
       S.isAsync = Yo;
       var Ko = (s2) => !!s2.file;
       S.isFile = Ko;
-      var Vo = (s2) => !s2.file;
-      S.isNoFile = Vo;
-      var $o = (s2) => {
-        let e = Uo.get(s2);
+      var $o = (s2) => !s2.file;
+      S.isNoFile = $o;
+      var Vo = (s2) => {
+        let e = jo.get(s2);
         return e || s2;
       }, Xo = (s2 = {}) => {
         if (!s2) return {};
         let e = {};
         for (let [t, i] of Object.entries(s2)) {
-          let r = $o(t);
+          let r = Vo(t);
           e[r] = i;
         }
         return e.chmod === void 0 && e.noChmod === false && (e.chmod = true), delete e.noChmod, e;
       };
       S.dealias = Xo;
     });
-    var Ve = d((Jt) => {
+    var $e = d((Jt) => {
       "use strict";
       Object.defineProperty(Jt, "__esModule", { value: true });
       Jt.makeCommand = void 0;
@@ -128850,15 +128850,15 @@ var require_index_min = __commonJS({
       }, { syncFile: s2, asyncFile: e, syncNoFile: t, asyncNoFile: i, validate: r });
       Jt.makeCommand = Qo;
     });
-    var ds = d(($e) => {
+    var ds = d((Ve) => {
       "use strict";
-      var Jo = $e && $e.__importDefault || function(s2) {
+      var Jo = Ve && Ve.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
-      Object.defineProperty($e, "__esModule", { value: true });
-      $e.constants = void 0;
+      Object.defineProperty(Ve, "__esModule", { value: true });
+      Ve.constants = void 0;
       var ea = Jo(require("zlib")), ta = ea.default.constants || { ZLIB_VERNUM: 4736 };
-      $e.constants = Object.freeze(Object.assign(/* @__PURE__ */ Object.create(null), { Z_NO_FLUSH: 0, Z_PARTIAL_FLUSH: 1, Z_SYNC_FLUSH: 2, Z_FULL_FLUSH: 3, Z_FINISH: 4, Z_BLOCK: 5, Z_OK: 0, Z_STREAM_END: 1, Z_NEED_DICT: 2, Z_ERRNO: -1, Z_STREAM_ERROR: -2, Z_DATA_ERROR: -3, Z_MEM_ERROR: -4, Z_BUF_ERROR: -5, Z_VERSION_ERROR: -6, Z_NO_COMPRESSION: 0, Z_BEST_SPEED: 1, Z_BEST_COMPRESSION: 9, Z_DEFAULT_COMPRESSION: -1, Z_FILTERED: 1, Z_HUFFMAN_ONLY: 2, Z_RLE: 3, Z_FIXED: 4, Z_DEFAULT_STRATEGY: 0, DEFLATE: 1, INFLATE: 2, GZIP: 3, GUNZIP: 4, DEFLATERAW: 5, INFLATERAW: 6, UNZIP: 7, BROTLI_DECODE: 8, BROTLI_ENCODE: 9, Z_MIN_WINDOWBITS: 8, Z_MAX_WINDOWBITS: 15, Z_DEFAULT_WINDOWBITS: 15, Z_MIN_CHUNK: 64, Z_MAX_CHUNK: 1 / 0, Z_DEFAULT_CHUNK: 16384, Z_MIN_MEMLEVEL: 1, Z_MAX_MEMLEVEL: 9, Z_DEFAULT_MEMLEVEL: 8, Z_MIN_LEVEL: -1, Z_MAX_LEVEL: 9, Z_DEFAULT_LEVEL: -1, BROTLI_OPERATION_PROCESS: 0, BROTLI_OPERATION_FLUSH: 1, BROTLI_OPERATION_FINISH: 2, BROTLI_OPERATION_EMIT_METADATA: 3, BROTLI_MODE_GENERIC: 0, BROTLI_MODE_TEXT: 1, BROTLI_MODE_FONT: 2, BROTLI_DEFAULT_MODE: 0, BROTLI_MIN_QUALITY: 0, BROTLI_MAX_QUALITY: 11, BROTLI_DEFAULT_QUALITY: 11, BROTLI_MIN_WINDOW_BITS: 10, BROTLI_MAX_WINDOW_BITS: 24, BROTLI_LARGE_MAX_WINDOW_BITS: 30, BROTLI_DEFAULT_WINDOW: 22, BROTLI_MIN_INPUT_BLOCK_BITS: 16, BROTLI_MAX_INPUT_BLOCK_BITS: 24, BROTLI_PARAM_MODE: 0, BROTLI_PARAM_QUALITY: 1, BROTLI_PARAM_LGWIN: 2, BROTLI_PARAM_LGBLOCK: 3, BROTLI_PARAM_DISABLE_LITERAL_CONTEXT_MODELING: 4, BROTLI_PARAM_SIZE_HINT: 5, BROTLI_PARAM_LARGE_WINDOW: 6, BROTLI_PARAM_NPOSTFIX: 7, BROTLI_PARAM_NDIRECT: 8, BROTLI_DECODER_RESULT_ERROR: 0, BROTLI_DECODER_RESULT_SUCCESS: 1, BROTLI_DECODER_RESULT_NEEDS_MORE_INPUT: 2, BROTLI_DECODER_RESULT_NEEDS_MORE_OUTPUT: 3, BROTLI_DECODER_PARAM_DISABLE_RING_BUFFER_REALLOCATION: 0, BROTLI_DECODER_PARAM_LARGE_WINDOW: 1, BROTLI_DECODER_NO_ERROR: 0, BROTLI_DECODER_SUCCESS: 1, BROTLI_DECODER_NEEDS_MORE_INPUT: 2, BROTLI_DECODER_NEEDS_MORE_OUTPUT: 3, BROTLI_DECODER_ERROR_FORMAT_EXUBERANT_NIBBLE: -1, BROTLI_DECODER_ERROR_FORMAT_RESERVED: -2, BROTLI_DECODER_ERROR_FORMAT_EXUBERANT_META_NIBBLE: -3, BROTLI_DECODER_ERROR_FORMAT_SIMPLE_HUFFMAN_ALPHABET: -4, BROTLI_DECODER_ERROR_FORMAT_SIMPLE_HUFFMAN_SAME: -5, BROTLI_DECODER_ERROR_FORMAT_CL_SPACE: -6, BROTLI_DECODER_ERROR_FORMAT_HUFFMAN_SPACE: -7, BROTLI_DECODER_ERROR_FORMAT_CONTEXT_MAP_REPEAT: -8, BROTLI_DECODER_ERROR_FORMAT_BLOCK_LENGTH_1: -9, BROTLI_DECODER_ERROR_FORMAT_BLOCK_LENGTH_2: -10, BROTLI_DECODER_ERROR_FORMAT_TRANSFORM: -11, BROTLI_DECODER_ERROR_FORMAT_DICTIONARY: -12, BROTLI_DECODER_ERROR_FORMAT_WINDOW_BITS: -13, BROTLI_DECODER_ERROR_FORMAT_PADDING_1: -14, BROTLI_DECODER_ERROR_FORMAT_PADDING_2: -15, BROTLI_DECODER_ERROR_FORMAT_DISTANCE: -16, BROTLI_DECODER_ERROR_DICTIONARY_NOT_SET: -19, BROTLI_DECODER_ERROR_INVALID_ARGUMENTS: -20, BROTLI_DECODER_ERROR_ALLOC_CONTEXT_MODES: -21, BROTLI_DECODER_ERROR_ALLOC_TREE_GROUPS: -22, BROTLI_DECODER_ERROR_ALLOC_CONTEXT_MAP: -25, BROTLI_DECODER_ERROR_ALLOC_RING_BUFFER_1: -26, BROTLI_DECODER_ERROR_ALLOC_RING_BUFFER_2: -27, BROTLI_DECODER_ERROR_ALLOC_BLOCK_TYPE_TREES: -30, BROTLI_DECODER_ERROR_UNREACHABLE: -31 }, ta));
+      Ve.constants = Object.freeze(Object.assign(/* @__PURE__ */ Object.create(null), { Z_NO_FLUSH: 0, Z_PARTIAL_FLUSH: 1, Z_SYNC_FLUSH: 2, Z_FULL_FLUSH: 3, Z_FINISH: 4, Z_BLOCK: 5, Z_OK: 0, Z_STREAM_END: 1, Z_NEED_DICT: 2, Z_ERRNO: -1, Z_STREAM_ERROR: -2, Z_DATA_ERROR: -3, Z_MEM_ERROR: -4, Z_BUF_ERROR: -5, Z_VERSION_ERROR: -6, Z_NO_COMPRESSION: 0, Z_BEST_SPEED: 1, Z_BEST_COMPRESSION: 9, Z_DEFAULT_COMPRESSION: -1, Z_FILTERED: 1, Z_HUFFMAN_ONLY: 2, Z_RLE: 3, Z_FIXED: 4, Z_DEFAULT_STRATEGY: 0, DEFLATE: 1, INFLATE: 2, GZIP: 3, GUNZIP: 4, DEFLATERAW: 5, INFLATERAW: 6, UNZIP: 7, BROTLI_DECODE: 8, BROTLI_ENCODE: 9, Z_MIN_WINDOWBITS: 8, Z_MAX_WINDOWBITS: 15, Z_DEFAULT_WINDOWBITS: 15, Z_MIN_CHUNK: 64, Z_MAX_CHUNK: 1 / 0, Z_DEFAULT_CHUNK: 16384, Z_MIN_MEMLEVEL: 1, Z_MAX_MEMLEVEL: 9, Z_DEFAULT_MEMLEVEL: 8, Z_MIN_LEVEL: -1, Z_MAX_LEVEL: 9, Z_DEFAULT_LEVEL: -1, BROTLI_OPERATION_PROCESS: 0, BROTLI_OPERATION_FLUSH: 1, BROTLI_OPERATION_FINISH: 2, BROTLI_OPERATION_EMIT_METADATA: 3, BROTLI_MODE_GENERIC: 0, BROTLI_MODE_TEXT: 1, BROTLI_MODE_FONT: 2, BROTLI_DEFAULT_MODE: 0, BROTLI_MIN_QUALITY: 0, BROTLI_MAX_QUALITY: 11, BROTLI_DEFAULT_QUALITY: 11, BROTLI_MIN_WINDOW_BITS: 10, BROTLI_MAX_WINDOW_BITS: 24, BROTLI_LARGE_MAX_WINDOW_BITS: 30, BROTLI_DEFAULT_WINDOW: 22, BROTLI_MIN_INPUT_BLOCK_BITS: 16, BROTLI_MAX_INPUT_BLOCK_BITS: 24, BROTLI_PARAM_MODE: 0, BROTLI_PARAM_QUALITY: 1, BROTLI_PARAM_LGWIN: 2, BROTLI_PARAM_LGBLOCK: 3, BROTLI_PARAM_DISABLE_LITERAL_CONTEXT_MODELING: 4, BROTLI_PARAM_SIZE_HINT: 5, BROTLI_PARAM_LARGE_WINDOW: 6, BROTLI_PARAM_NPOSTFIX: 7, BROTLI_PARAM_NDIRECT: 8, BROTLI_DECODER_RESULT_ERROR: 0, BROTLI_DECODER_RESULT_SUCCESS: 1, BROTLI_DECODER_RESULT_NEEDS_MORE_INPUT: 2, BROTLI_DECODER_RESULT_NEEDS_MORE_OUTPUT: 3, BROTLI_DECODER_PARAM_DISABLE_RING_BUFFER_REALLOCATION: 0, BROTLI_DECODER_PARAM_LARGE_WINDOW: 1, BROTLI_DECODER_NO_ERROR: 0, BROTLI_DECODER_SUCCESS: 1, BROTLI_DECODER_NEEDS_MORE_INPUT: 2, BROTLI_DECODER_NEEDS_MORE_OUTPUT: 3, BROTLI_DECODER_ERROR_FORMAT_EXUBERANT_NIBBLE: -1, BROTLI_DECODER_ERROR_FORMAT_RESERVED: -2, BROTLI_DECODER_ERROR_FORMAT_EXUBERANT_META_NIBBLE: -3, BROTLI_DECODER_ERROR_FORMAT_SIMPLE_HUFFMAN_ALPHABET: -4, BROTLI_DECODER_ERROR_FORMAT_SIMPLE_HUFFMAN_SAME: -5, BROTLI_DECODER_ERROR_FORMAT_CL_SPACE: -6, BROTLI_DECODER_ERROR_FORMAT_HUFFMAN_SPACE: -7, BROTLI_DECODER_ERROR_FORMAT_CONTEXT_MAP_REPEAT: -8, BROTLI_DECODER_ERROR_FORMAT_BLOCK_LENGTH_1: -9, BROTLI_DECODER_ERROR_FORMAT_BLOCK_LENGTH_2: -10, BROTLI_DECODER_ERROR_FORMAT_TRANSFORM: -11, BROTLI_DECODER_ERROR_FORMAT_DICTIONARY: -12, BROTLI_DECODER_ERROR_FORMAT_WINDOW_BITS: -13, BROTLI_DECODER_ERROR_FORMAT_PADDING_1: -14, BROTLI_DECODER_ERROR_FORMAT_PADDING_2: -15, BROTLI_DECODER_ERROR_FORMAT_DISTANCE: -16, BROTLI_DECODER_ERROR_DICTIONARY_NOT_SET: -19, BROTLI_DECODER_ERROR_INVALID_ARGUMENTS: -20, BROTLI_DECODER_ERROR_ALLOC_CONTEXT_MODES: -21, BROTLI_DECODER_ERROR_ALLOC_TREE_GROUPS: -22, BROTLI_DECODER_ERROR_ALLOC_CONTEXT_MAP: -25, BROTLI_DECODER_ERROR_ALLOC_RING_BUFFER_1: -26, BROTLI_DECODER_ERROR_ALLOC_RING_BUFFER_2: -27, BROTLI_DECODER_ERROR_ALLOC_BLOCK_TYPE_TREES: -30, BROTLI_DECODER_ERROR_UNREACHABLE: -31 }, ta));
     });
     var Ps = d((f) => {
       "use strict";
@@ -129159,7 +129159,7 @@ var require_index_min = __commonJS({
         Object.defineProperty(s2, "default", { enumerable: true, value: e });
       }) : function(s2, e) {
         s2.default = e;
-      }), Vr = se && se.__importStar || /* @__PURE__ */ (function() {
+      }), $r = se && se.__importStar || /* @__PURE__ */ (function() {
         var s2 = function(e) {
           return s2 = Object.getOwnPropertyNames || function(t) {
             var i = [];
@@ -129176,7 +129176,7 @@ var require_index_min = __commonJS({
       })();
       Object.defineProperty(se, "__esModule", { value: true });
       se.Header = void 0;
-      var Qe = require("node:path"), $r = Vr(Kr()), Je = Vr(Ns()), ba = (s2) => s2 === void 0 || s2 < 0 ? void 0 : s2, As = class {
+      var Qe = require("node:path"), Vr = $r(Kr()), Je = $r(Ns()), ba = (s2) => s2 === void 0 || s2 < 0 ? void 0 : s2, As = class {
         cksumValid = false;
         needPax = false;
         nullBlock = false;
@@ -129253,13 +129253,13 @@ var require_index_min = __commonJS({
           n2 || (n2 = [s2.slice(0, 99), "", true]);
         }
         return n2;
-      }, Ce = (s2, e, t) => s2.subarray(e, e + t).toString("utf8").replace(/\0.*/, ""), Ms = (s2, e, t) => ga(Se(s2, e, t)), ga = (s2) => s2 === void 0 ? void 0 : new Date(s2 * 1e3), Se = (s2, e, t) => Number(s2[e]) & 128 ? $r.parse(s2.subarray(e, e + t)) : Oa(s2, e, t), Ra = (s2) => isNaN(s2) ? void 0 : s2, Oa = (s2, e, t) => Ra(parseInt(s2.subarray(e, e + t).toString("utf8").replace(/\0.*$/, "").trim(), 8)), va = { 12: 8589934591, 8: 2097151 }, ge = (s2, e, t, i) => i === void 0 ? false : i > va[t] || i < 0 ? ($r.encode(i, s2.subarray(e, e + t)), true) : (Ta(s2, e, t, i), false), Ta = (s2, e, t, i) => s2.write(Da(i, t), e, t, "ascii"), Da = (s2, e) => Pa(Math.floor(s2).toString(8), e), Pa = (s2, e) => (s2.length === e - 1 ? s2 : new Array(e - s2.length - 1).join("0") + s2 + " ") + "\0", Ls = (s2, e, t, i) => i === void 0 ? false : ge(s2, e, t, i.getTime() / 1e3), Na = new Array(156).join("\0"), Be = (s2, e, t, i) => i === void 0 ? false : (s2.write(i + Na, e, t, "utf8"), i.length !== Buffer.byteLength(i) || i.length > t);
+      }, Ce = (s2, e, t) => s2.subarray(e, e + t).toString("utf8").replace(/\0.*/, ""), Ms = (s2, e, t) => ga(Se(s2, e, t)), ga = (s2) => s2 === void 0 ? void 0 : new Date(s2 * 1e3), Se = (s2, e, t) => Number(s2[e]) & 128 ? Vr.parse(s2.subarray(e, e + t)) : Oa(s2, e, t), Ra = (s2) => isNaN(s2) ? void 0 : s2, Oa = (s2, e, t) => Ra(parseInt(s2.subarray(e, e + t).toString("utf8").replace(/\0.*$/, "").trim(), 8)), va = { 12: 8589934591, 8: 2097151 }, ge = (s2, e, t, i) => i === void 0 ? false : i > va[t] || i < 0 ? (Vr.encode(i, s2.subarray(e, e + t)), true) : (Ta(s2, e, t, i), false), Ta = (s2, e, t, i) => s2.write(Da(i, t), e, t, "ascii"), Da = (s2, e) => Pa(Math.floor(s2).toString(8), e), Pa = (s2, e) => (s2.length === e - 1 ? s2 : new Array(e - s2.length - 1).join("0") + s2 + " ") + "\0", Ls = (s2, e, t, i) => i === void 0 ? false : ge(s2, e, t, i.getTime() / 1e3), Na = new Array(156).join("\0"), Be = (s2, e, t, i) => i === void 0 ? false : (s2.write(i + Na, e, t, "utf8"), i.length !== Buffer.byteLength(i) || i.length > t);
     });
     var si = d((ii) => {
       "use strict";
       Object.defineProperty(ii, "__esModule", { value: true });
       ii.Pax = void 0;
-      var Ma = require("node:path"), La = et(), Is = class s2 {
+      var Ma = require("node:path"), La = et(), Aa = /^(?:0|[1-9]\d*)$/, Is = class s2 {
         atime;
         mtime;
         ctime;
@@ -129299,12 +129299,12 @@ var require_index_min = __commonJS({
           return n2 + o >= Math.pow(10, o) && (o += 1), o + n2 + r;
         }
         static parse(e, t, i = false) {
-          return new s2(Aa(Ia(e), t), i);
+          return new s2(Ia(Fa(e), t), i);
         }
       };
       ii.Pax = Is;
-      var Aa = (s2, e) => e ? Object.assign({}, e, s2) : s2, Ia = (s2) => s2.replace(/\n$/, "").split(`
-`).reduce(Fa, /* @__PURE__ */ Object.create(null)), Fa = (s2, e) => {
+      var Ia = (s2, e) => e ? Object.assign({}, e, s2) : s2, Fa = (s2) => s2.replace(/\n$/, "").split(`
+`).reduce(Ca, /* @__PURE__ */ Object.create(null)), Ca = (s2, e) => {
         let t = parseInt(e, 10);
         if (t !== Buffer.byteLength(e) + 1) return s2;
         e = e.slice((t + " ").length);
@@ -129327,8 +129327,10 @@ var require_index_min = __commonJS({
             s2[n2] = new Date(Number(o) * 1e3);
             break;
           case "size":
+            if (!Aa.test(o.trim())) break;
             let a = +o;
-            a >= 0 && (s2[n2] = a);
+            if (!Number.isSafeInteger(a)) break;
+            s2[n2] = a;
             break;
           case "gid":
           case "uid":
@@ -129346,14 +129348,14 @@ var require_index_min = __commonJS({
       "use strict";
       Object.defineProperty(ri, "__esModule", { value: true });
       ri.normalizeWindowsPath = void 0;
-      var Ca = process.env.TESTING_TAR_FAKE_PLATFORM || process.platform;
-      ri.normalizeWindowsPath = Ca !== "win32" ? (s2) => String(s2) : (s2) => String(s2).replaceAll(/\\/g, "/");
+      var Ba = process.env.TESTING_TAR_FAKE_PLATFORM || process.platform;
+      ri.normalizeWindowsPath = Ba !== "win32" ? (s2) => String(s2) : (s2) => String(s2).replaceAll(/\\/g, "/");
     });
     var Cs = d((oi) => {
       "use strict";
       Object.defineProperty(oi, "__esModule", { value: true });
       oi.ReadEntry = void 0;
-      var Ba = We(), ni = tt(), Fs = class extends Ba.Minipass {
+      var za = We(), ni = tt(), Fs = class extends za.Minipass {
         extended;
         globalExtended;
         header;
@@ -129423,16 +129425,16 @@ var require_index_min = __commonJS({
       "use strict";
       Object.defineProperty(ai, "__esModule", { value: true });
       ai.warnMethod = void 0;
-      var za = (s2, e, t, i = {}) => {
+      var ka = (s2, e, t, i = {}) => {
         s2.file && (i.file = s2.file), s2.cwd && (i.cwd = s2.cwd), i.code = t instanceof Error && t.code || e, i.tarCode = e, !s2.strict && i.recoverable !== false ? (t instanceof Error && (i = Object.assign(t, i), t = t.message), s2.emit("warn", e, t, i)) : t instanceof Error ? s2.emit("error", Object.assign(t, i)) : s2.emit("error", Object.assign(new Error(`${e}: ${t}`), i));
       };
-      ai.warnMethod = za;
+      ai.warnMethod = ka;
     });
     var _i = d((pi) => {
       "use strict";
       Object.defineProperty(pi, "__esModule", { value: true });
       pi.Parser = void 0;
-      var ka = require("events"), Bs = Ps(), Xr = et(), Qr = si(), xa = Cs(), ja = hi(), Ua = 1024 * 1024, qs = Buffer.from([31, 139]), Ws = Buffer.from([40, 181, 47, 253]), qa = Math.max(qs.length, Ws.length), H = /* @__PURE__ */ Symbol("state"), ze = /* @__PURE__ */ Symbol("writeEntry"), me = /* @__PURE__ */ Symbol("readEntry"), zs = /* @__PURE__ */ Symbol("nextEntry"), Jr = /* @__PURE__ */ Symbol("processEntry"), re2 = /* @__PURE__ */ Symbol("extendedHeader"), gt = /* @__PURE__ */ Symbol("globalExtendedHeader"), Re = /* @__PURE__ */ Symbol("meta"), en = /* @__PURE__ */ Symbol("emitMeta"), _ = /* @__PURE__ */ Symbol("buffer"), pe = /* @__PURE__ */ Symbol("queue"), Oe = /* @__PURE__ */ Symbol("ended"), ks = /* @__PURE__ */ Symbol("emittedEnd"), ke = /* @__PURE__ */ Symbol("emit"), y = /* @__PURE__ */ Symbol("unzip"), li = /* @__PURE__ */ Symbol("consumeChunk"), ci = /* @__PURE__ */ Symbol("consumeChunkSub"), xs = /* @__PURE__ */ Symbol("consumeBody"), tn = /* @__PURE__ */ Symbol("consumeMeta"), sn = /* @__PURE__ */ Symbol("consumeHeader"), Rt = /* @__PURE__ */ Symbol("consuming"), js = /* @__PURE__ */ Symbol("bufferConcat"), ui = /* @__PURE__ */ Symbol("maybeEnd"), it = /* @__PURE__ */ Symbol("writing"), ne = /* @__PURE__ */ Symbol("aborted"), fi = /* @__PURE__ */ Symbol("onDone"), xe = /* @__PURE__ */ Symbol("sawValidEntry"), di = /* @__PURE__ */ Symbol("sawNullBlock"), mi = /* @__PURE__ */ Symbol("sawEOF"), rn = /* @__PURE__ */ Symbol("closeStream"), Wa = 1e3, Ot = /* @__PURE__ */ Symbol("compressedBytesRead"), Us = /* @__PURE__ */ Symbol("decompressedBytesRead"), nn = /* @__PURE__ */ Symbol("checkDecompressionRatio"), Ha = () => true, Hs = class extends ka.EventEmitter {
+      var xa = require("events"), Bs = Ps(), Xr = et(), Qr = si(), Ua = Cs(), ja = hi(), qa = 1024 * 1024, qs = Buffer.from([31, 139]), Ws = Buffer.from([40, 181, 47, 253]), Wa = Math.max(qs.length, Ws.length), H = /* @__PURE__ */ Symbol("state"), ze = /* @__PURE__ */ Symbol("writeEntry"), me = /* @__PURE__ */ Symbol("readEntry"), zs = /* @__PURE__ */ Symbol("nextEntry"), Jr = /* @__PURE__ */ Symbol("processEntry"), re2 = /* @__PURE__ */ Symbol("extendedHeader"), gt = /* @__PURE__ */ Symbol("globalExtendedHeader"), Re = /* @__PURE__ */ Symbol("meta"), en = /* @__PURE__ */ Symbol("emitMeta"), _ = /* @__PURE__ */ Symbol("buffer"), pe = /* @__PURE__ */ Symbol("queue"), Oe = /* @__PURE__ */ Symbol("ended"), ks = /* @__PURE__ */ Symbol("emittedEnd"), ke = /* @__PURE__ */ Symbol("emit"), y = /* @__PURE__ */ Symbol("unzip"), li = /* @__PURE__ */ Symbol("consumeChunk"), ci = /* @__PURE__ */ Symbol("consumeChunkSub"), xs = /* @__PURE__ */ Symbol("consumeBody"), tn = /* @__PURE__ */ Symbol("consumeMeta"), sn = /* @__PURE__ */ Symbol("consumeHeader"), Rt = /* @__PURE__ */ Symbol("consuming"), Us = /* @__PURE__ */ Symbol("bufferConcat"), ui = /* @__PURE__ */ Symbol("maybeEnd"), it = /* @__PURE__ */ Symbol("writing"), ne = /* @__PURE__ */ Symbol("aborted"), fi = /* @__PURE__ */ Symbol("onDone"), xe = /* @__PURE__ */ Symbol("sawValidEntry"), di = /* @__PURE__ */ Symbol("sawNullBlock"), mi = /* @__PURE__ */ Symbol("sawEOF"), rn = /* @__PURE__ */ Symbol("closeStream"), Ha = 1e3, Ot = /* @__PURE__ */ Symbol("compressedBytesRead"), js = /* @__PURE__ */ Symbol("decompressedBytesRead"), nn = /* @__PURE__ */ Symbol("checkDecompressionRatio"), Ga = () => true, Hs = class extends xa.EventEmitter {
         file;
         strict;
         maxMetaEntrySize;
@@ -129460,13 +129462,13 @@ var require_index_min = __commonJS({
         [Rt] = false;
         [ks] = false;
         [Ot] = 0;
-        [Us] = 0;
+        [js] = 0;
         constructor(e = {}) {
           super(), this.file = e.file || "", this.on(fi, () => {
             (this[H] === "begin" || this[xe] === false) && this.warn("TAR_BAD_ARCHIVE", "Unrecognized archive format");
           }), e.ondone ? this.on(fi, e.ondone) : this.on(fi, () => {
             this.emit("prefinish"), this.emit("finish"), this.emit("end");
-          }), this.strict = !!e.strict, this.maxDecompressionRatio = typeof e.maxDecompressionRatio == "number" ? e.maxDecompressionRatio : Wa, this.maxMetaEntrySize = e.maxMetaEntrySize || Ua, this.filter = typeof e.filter == "function" ? e.filter : Ha;
+          }), this.strict = !!e.strict, this.maxDecompressionRatio = typeof e.maxDecompressionRatio == "number" ? e.maxDecompressionRatio : Ha, this.maxMetaEntrySize = e.maxMetaEntrySize || qa, this.filter = typeof e.filter == "function" ? e.filter : Ga;
           let t = e.file && (e.file.endsWith(".tar.br") || e.file.endsWith(".tbr"));
           this.brotli = !(e.gzip || e.zstd) && e.brotli !== void 0 ? e.brotli : t ? void 0 : false;
           let i = e.file && (e.file.endsWith(".tar.zst") || e.file.endsWith(".tzst"));
@@ -129491,7 +129493,7 @@ var require_index_min = __commonJS({
             if (/^(Symbolic)?Link$/.test(r) && !i.linkpath) this.warn("TAR_ENTRY_INVALID", "linkpath required", { header: i });
             else if (!/^(Symbolic)?Link$/.test(r) && !/^(Global)?ExtendedHeader$/.test(r) && i.linkpath) this.warn("TAR_ENTRY_INVALID", "linkpath forbidden", { header: i });
             else {
-              let n2 = this[ze] = new xa.ReadEntry(i, this[re2], this[gt]);
+              let n2 = this[ze] = new Ua.ReadEntry(i, this[re2], this[gt]);
               if (!this[xe]) if (n2.remain) {
                 let o = () => {
                   n2.invalid || (this[xe] = true);
@@ -129570,14 +129572,14 @@ var require_index_min = __commonJS({
           }
         }
         [nn](e) {
-          this[Us] += e.length;
-          let t = this[Us] / this[Ot];
+          this[js] += e.length;
+          let t = this[js] / this[Ot];
           return t > this.maxDecompressionRatio ? (this.abort(new Error(`max decompression ratio exceeded: ${t.toFixed(2)} > ${this.maxDecompressionRatio}`)), false) : true;
         }
         write(e, t, i) {
           if (typeof t == "function" && (i = t, t = void 0), typeof e == "string" && (e = Buffer.from(e, typeof t == "string" ? t : "utf8")), this[ne]) return i?.(), false;
           if ((this[y] === void 0 || this.brotli === void 0 && this[y] === false) && e) {
-            if (this[_] && (e = Buffer.concat([this[_], e]), this[_] = void 0), e.length < qa) return this[_] = e, i?.(), true;
+            if (this[_] && (e = Buffer.concat([this[_], e]), this[_] = void 0), e.length < Wa) return this[_] = e, i?.(), true;
             for (let h = 0; this[y] === void 0 && h < qs.length; h++) e[h] !== qs[h] && (this[y] = false);
             let o = false;
             if (this[y] === false && this.zstd !== false) {
@@ -129612,7 +129614,7 @@ var require_index_min = __commonJS({
           let n2 = this[pe].length > 0 ? false : this[me] ? this[me].flowing : true;
           return !n2 && this[pe].length === 0 && this[me]?.once("drain", () => this.emit("drain")), i?.(), n2;
         }
-        [js](e) {
+        [Us](e) {
           e && !this[ne] && (this[_] = this[_] ? Buffer.concat([this[_], e]) : e);
         }
         [ui]() {
@@ -129627,11 +129629,11 @@ var require_index_min = __commonJS({
           }
         }
         [li](e) {
-          if (this[Rt] && e) this[js](e);
+          if (this[Rt] && e) this[Us](e);
           else if (!e && !this[_]) this[ui]();
           else if (e) {
             if (this[Rt] = true, this[_]) {
-              this[js](e);
+              this[Us](e);
               let t = this[_];
               this[_] = void 0, this[ci](t);
             } else this[ci](e);
@@ -129672,16 +129674,16 @@ var require_index_min = __commonJS({
       "use strict";
       Object.defineProperty(wi, "__esModule", { value: true });
       wi.stripTrailingSlashes = void 0;
-      var Ga = (s2) => {
+      var Za = (s2) => {
         let e = s2.length - 1, t = -1;
         for (; e > -1 && s2.charAt(e) === "/"; ) t = e, e--;
         return t === -1 ? s2 : s2.slice(0, t);
       };
-      wi.stripTrailingSlashes = Ga;
+      wi.stripTrailingSlashes = Za;
     });
     var rt = d((B) => {
       "use strict";
-      var Za = B && B.__createBinding || (Object.create ? (function(s2, e, t, i) {
+      var Ya = B && B.__createBinding || (Object.create ? (function(s2, e, t, i) {
         i === void 0 && (i = t);
         var r = Object.getOwnPropertyDescriptor(e, t);
         (!r || ("get" in r ? !e.__esModule : r.writable || r.configurable)) && (r = { enumerable: true, get: function() {
@@ -129689,11 +129691,11 @@ var require_index_min = __commonJS({
         } }), Object.defineProperty(s2, i, r);
       }) : (function(s2, e, t, i) {
         i === void 0 && (i = t), s2[i] = e[t];
-      })), Ya = B && B.__setModuleDefault || (Object.create ? (function(s2, e) {
+      })), Ka = B && B.__setModuleDefault || (Object.create ? (function(s2, e) {
         Object.defineProperty(s2, "default", { enumerable: true, value: e });
       }) : function(s2, e) {
         s2.default = e;
-      }), Ka = B && B.__importStar || /* @__PURE__ */ (function() {
+      }), $a = B && B.__importStar || /* @__PURE__ */ (function() {
         var s2 = function(e) {
           return s2 = Object.getOwnPropertyNames || function(t) {
             var i = [];
@@ -129704,20 +129706,20 @@ var require_index_min = __commonJS({
         return function(e) {
           if (e && e.__esModule) return e;
           var t = {};
-          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && Za(t, e, i[r]);
-          return Ya(t, e), t;
+          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && Ya(t, e, i[r]);
+          return Ka(t, e), t;
         };
       })(), Va = B && B.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
       Object.defineProperty(B, "__esModule", { value: true });
       B.list = B.filesFilter = void 0;
-      var $a = Ka(Ke()), st = Va(require("node:fs")), on = require("path"), Xa = Ve(), Ei = _i(), Gs = yi(), Qa = (s2) => {
+      var Xa = $a(Ke()), st = Va(require("node:fs")), on = require("path"), Qa = $e(), Ei = _i(), Gs = yi(), Ja = (s2) => {
         let e = s2.onReadEntry;
         s2.onReadEntry = e ? (t) => {
           e(t), t.resume();
         } : (t) => t.resume();
-      }, Ja = (s2, e) => {
+      }, eh = (s2, e) => {
         let t = new Map(e.map((o) => [(0, Gs.stripTrailingSlashes)(o), true])), i = s2.filter, r = 100, n2 = (o, a = "", h = 0) => {
           if (h >= r) return t.set(o, false), false;
           let l2 = a || (0, on.parse)(o).root || ".", c;
@@ -129730,8 +129732,8 @@ var require_index_min = __commonJS({
         };
         s2.filter = i ? (o, a) => i(o, a) && n2((0, Gs.stripTrailingSlashes)(o)) : (o) => n2((0, Gs.stripTrailingSlashes)(o));
       };
-      B.filesFilter = Ja;
-      var eh = (s2) => {
+      B.filesFilter = eh;
+      var th = (s2) => {
         let e = new Ei.Parser(s2), t = s2.file, i;
         try {
           i = st.default.openSync(t, "r");
@@ -129754,55 +129756,55 @@ var require_index_min = __commonJS({
           } catch {
           }
         }
-      }, th = (s2, e) => {
+      }, ih = (s2, e) => {
         let t = new Ei.Parser(s2), i = s2.maxReadSize || 16 * 1024 * 1024, r = s2.file;
         return new Promise((o, a) => {
           t.on("error", a), t.on("end", o), st.default.stat(r, (h, l2) => {
             if (h) a(h);
             else {
-              let c = new $a.ReadStream(r, { readSize: i, size: l2.size });
+              let c = new Xa.ReadStream(r, { readSize: i, size: l2.size });
               c.on("error", a), c.pipe(t);
             }
           });
         });
       };
-      B.list = (0, Xa.makeCommand)(eh, th, (s2) => new Ei.Parser(s2), (s2) => new Ei.Parser(s2), (s2, e) => {
-        e?.length && (0, B.filesFilter)(s2, e), s2.noResume || Qa(s2);
+      B.list = (0, Qa.makeCommand)(th, ih, (s2) => new Ei.Parser(s2), (s2) => new Ei.Parser(s2), (s2, e) => {
+        e?.length && (0, B.filesFilter)(s2, e), s2.noResume || Ja(s2);
       });
     });
     var an = d((bi) => {
       "use strict";
       Object.defineProperty(bi, "__esModule", { value: true });
       bi.modeFix = void 0;
-      var ih = (s2, e, t) => (s2 &= 4095, t && (s2 = (s2 | 384) & -19), e && (s2 & 256 && (s2 |= 64), s2 & 32 && (s2 |= 8), s2 & 4 && (s2 |= 1)), s2);
-      bi.modeFix = ih;
+      var sh = (s2, e, t) => (s2 &= 4095, t && (s2 = (s2 | 384) & -19), e && (s2 & 256 && (s2 |= 64), s2 & 32 && (s2 |= 8), s2 & 4 && (s2 |= 1)), s2);
+      bi.modeFix = sh;
     });
     var Zs = d((Si) => {
       "use strict";
       Object.defineProperty(Si, "__esModule", { value: true });
       Si.stripAbsolutePath = void 0;
-      var sh = require("node:path"), { isAbsolute: rh, parse: hn } = sh.win32, nh = (s2) => {
+      var rh = require("node:path"), { isAbsolute: nh, parse: hn } = rh.win32, oh = (s2) => {
         let e = "", t = hn(s2);
-        for (; rh(s2) || t.root; ) {
+        for (; nh(s2) || t.root; ) {
           let i = s2.charAt(0) === "/" && s2.slice(0, 4) !== "//?/" ? "/" : t.root;
           s2 = s2.slice(i.length), e += i, t = hn(s2);
         }
         return [e, s2];
       };
-      Si.stripAbsolutePath = nh;
+      Si.stripAbsolutePath = oh;
     });
     var Ks = d((nt) => {
       "use strict";
       Object.defineProperty(nt, "__esModule", { value: true });
       nt.decode = nt.encode = void 0;
-      var gi = ["|", "<", ">", "?", ":"], Ys = gi.map((s2) => String.fromCodePoint(61440 + Number(s2.codePointAt(0)))), oh = new Map(gi.map((s2, e) => [s2, Ys[e]])), ah = new Map(Ys.map((s2, e) => [s2, gi[e]])), hh = (s2) => gi.reduce((e, t) => e.split(t).join(oh.get(t)), s2);
-      nt.encode = hh;
-      var lh = (s2) => Ys.reduce((e, t) => e.split(t).join(ah.get(t)), s2);
-      nt.decode = lh;
+      var gi = ["|", "<", ">", "?", ":"], Ys = gi.map((s2) => String.fromCodePoint(61440 + Number(s2.codePointAt(0)))), ah = new Map(gi.map((s2, e) => [s2, Ys[e]])), hh = new Map(Ys.map((s2, e) => [s2, gi[e]])), lh = (s2) => gi.reduce((e, t) => e.split(t).join(ah.get(t)), s2);
+      nt.encode = lh;
+      var ch = (s2) => Ys.reduce((e, t) => e.split(t).join(hh.get(t)), s2);
+      nt.decode = ch;
     });
     var nr = d((M) => {
       "use strict";
-      var ch = M && M.__createBinding || (Object.create ? (function(s2, e, t, i) {
+      var uh = M && M.__createBinding || (Object.create ? (function(s2, e, t, i) {
         i === void 0 && (i = t);
         var r = Object.getOwnPropertyDescriptor(e, t);
         (!r || ("get" in r ? !e.__esModule : r.writable || r.configurable)) && (r = { enumerable: true, get: function() {
@@ -129810,11 +129812,11 @@ var require_index_min = __commonJS({
         } }), Object.defineProperty(s2, i, r);
       }) : (function(s2, e, t, i) {
         i === void 0 && (i = t), s2[i] = e[t];
-      })), uh = M && M.__setModuleDefault || (Object.create ? (function(s2, e) {
+      })), fh = M && M.__setModuleDefault || (Object.create ? (function(s2, e) {
         Object.defineProperty(s2, "default", { enumerable: true, value: e });
       }) : function(s2, e) {
         s2.default = e;
-      }), fh = M && M.__importStar || /* @__PURE__ */ (function() {
+      }), dh = M && M.__importStar || /* @__PURE__ */ (function() {
         var s2 = function(e) {
           return s2 = Object.getOwnPropertyNames || function(t) {
             var i = [];
@@ -129825,15 +129827,15 @@ var require_index_min = __commonJS({
         return function(e) {
           if (e && e.__esModule) return e;
           var t = {};
-          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && ch(t, e, i[r]);
-          return uh(t, e), t;
+          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && uh(t, e, i[r]);
+          return fh(t, e), t;
         };
       })(), mn = M && M.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
       Object.defineProperty(M, "__esModule", { value: true });
       M.WriteEntryTar = M.WriteEntrySync = M.WriteEntry = void 0;
-      var ae = mn(require("fs")), pn = We(), ln = mn(require("path")), _n = et(), wn = an(), oe = tt(), yn = Qt(), En = si(), bn = Zs(), dh = yi(), Sn = hi(), mh = fh(Ks()), gn = (s2, e) => e ? (s2 = (0, oe.normalizeWindowsPath)(s2).replace(/^\.(\/|$)/, ""), (0, dh.stripTrailingSlashes)(e) + "/" + s2) : (0, oe.normalizeWindowsPath)(s2), ph = 16 * 1024 * 1024, cn = /* @__PURE__ */ Symbol("process"), un = /* @__PURE__ */ Symbol("file"), fn = /* @__PURE__ */ Symbol("directory"), $s = /* @__PURE__ */ Symbol("symlink"), dn = /* @__PURE__ */ Symbol("hardlink"), vt = /* @__PURE__ */ Symbol("header"), Ri = /* @__PURE__ */ Symbol("read"), Xs = /* @__PURE__ */ Symbol("lstat"), Oi = /* @__PURE__ */ Symbol("onlstat"), Qs = /* @__PURE__ */ Symbol("onread"), Js = /* @__PURE__ */ Symbol("onreadlink"), er = /* @__PURE__ */ Symbol("openfile"), tr = /* @__PURE__ */ Symbol("onopenfile"), ve = /* @__PURE__ */ Symbol("close"), vi = /* @__PURE__ */ Symbol("mode"), ir = /* @__PURE__ */ Symbol("awaitDrain"), Vs = /* @__PURE__ */ Symbol("ondrain"), he = /* @__PURE__ */ Symbol("prefix"), Ti = class extends pn.Minipass {
+      var ae = mn(require("fs")), pn = We(), ln = mn(require("path")), _n = et(), wn = an(), oe = tt(), yn = Qt(), En = si(), bn = Zs(), mh = yi(), Sn = hi(), ph = dh(Ks()), gn = (s2, e) => e ? (s2 = (0, oe.normalizeWindowsPath)(s2).replace(/^\.(\/|$)/, ""), (0, mh.stripTrailingSlashes)(e) + "/" + s2) : (0, oe.normalizeWindowsPath)(s2), _h = 16 * 1024 * 1024, cn = /* @__PURE__ */ Symbol("process"), un = /* @__PURE__ */ Symbol("file"), fn = /* @__PURE__ */ Symbol("directory"), Vs = /* @__PURE__ */ Symbol("symlink"), dn = /* @__PURE__ */ Symbol("hardlink"), vt = /* @__PURE__ */ Symbol("header"), Ri = /* @__PURE__ */ Symbol("read"), Xs = /* @__PURE__ */ Symbol("lstat"), Oi = /* @__PURE__ */ Symbol("onlstat"), Qs = /* @__PURE__ */ Symbol("onread"), Js = /* @__PURE__ */ Symbol("onreadlink"), er = /* @__PURE__ */ Symbol("openfile"), tr = /* @__PURE__ */ Symbol("onopenfile"), ve = /* @__PURE__ */ Symbol("close"), vi = /* @__PURE__ */ Symbol("mode"), ir = /* @__PURE__ */ Symbol("awaitDrain"), $s = /* @__PURE__ */ Symbol("ondrain"), he = /* @__PURE__ */ Symbol("prefix"), Ti = class extends pn.Minipass {
         path;
         portable;
         myuid = process.getuid && process.getuid() || 0;
@@ -129866,13 +129868,13 @@ var require_index_min = __commonJS({
         #e = false;
         constructor(e, t = {}) {
           let i = (0, yn.dealias)(t);
-          super(), this.path = (0, oe.normalizeWindowsPath)(e), this.portable = !!i.portable, this.maxReadSize = i.maxReadSize || ph, this.linkCache = i.linkCache || /* @__PURE__ */ new Map(), this.statCache = i.statCache || /* @__PURE__ */ new Map(), this.preservePaths = !!i.preservePaths, this.cwd = (0, oe.normalizeWindowsPath)(i.cwd || process.cwd()), this.strict = !!i.strict, this.noPax = !!i.noPax, this.noMtime = !!i.noMtime, this.mtime = i.mtime, this.prefix = i.prefix ? (0, oe.normalizeWindowsPath)(i.prefix) : void 0, this.onWriteEntry = i.onWriteEntry, typeof i.onwarn == "function" && this.on("warn", i.onwarn);
+          super(), this.path = (0, oe.normalizeWindowsPath)(e), this.portable = !!i.portable, this.maxReadSize = i.maxReadSize || _h, this.linkCache = i.linkCache || /* @__PURE__ */ new Map(), this.statCache = i.statCache || /* @__PURE__ */ new Map(), this.preservePaths = !!i.preservePaths, this.cwd = (0, oe.normalizeWindowsPath)(i.cwd || process.cwd()), this.strict = !!i.strict, this.noPax = !!i.noPax, this.noMtime = !!i.noMtime, this.mtime = i.mtime, this.prefix = i.prefix ? (0, oe.normalizeWindowsPath)(i.prefix) : void 0, this.onWriteEntry = i.onWriteEntry, typeof i.onwarn == "function" && this.on("warn", i.onwarn);
           let r = false;
           if (!this.preservePaths) {
             let [o, a] = (0, bn.stripAbsolutePath)(this.path);
             o && typeof a == "string" && (this.path = a, r = o);
           }
-          this.win32 = !!i.win32 || process.platform === "win32", this.win32 && (this.path = mh.decode(this.path.replaceAll(/\\/g, "/")), e = e.replaceAll(/\\/g, "/")), this.absolute = (0, oe.normalizeWindowsPath)(i.absolute || ln.default.resolve(this.cwd, e)), this.path === "" && (this.path = "./"), r && this.warn("TAR_ENTRY_INFO", `stripping ${r} from absolute path`, { entry: this, path: r + this.path });
+          this.win32 = !!i.win32 || process.platform === "win32", this.win32 && (this.path = ph.decode(this.path.replaceAll(/\\/g, "/")), e = e.replaceAll(/\\/g, "/")), this.absolute = (0, oe.normalizeWindowsPath)(i.absolute || ln.default.resolve(this.cwd, e)), this.path === "" && (this.path = "./"), r && this.warn("TAR_ENTRY_INFO", `stripping ${r} from absolute path`, { entry: this, path: r + this.path });
           let n2 = this.statCache.get(this.absolute);
           n2 ? this[Oi](n2) : this[Xs]();
         }
@@ -129889,7 +129891,7 @@ var require_index_min = __commonJS({
           });
         }
         [Oi](e) {
-          this.statCache.set(this.absolute, e), this.stat = e, e.isFile() || (e.size = 0), this.type = _h(e), this.emit("stat", e), this[cn]();
+          this.statCache.set(this.absolute, e), this.stat = e, e.isFile() || (e.size = 0), this.type = wh(e), this.emit("stat", e), this[cn]();
         }
         [cn]() {
           switch (this.type) {
@@ -129898,7 +129900,7 @@ var require_index_min = __commonJS({
             case "Directory":
               return this[fn]();
             case "SymbolicLink":
-              return this[$s]();
+              return this[Vs]();
             default:
               return this.end();
           }
@@ -129920,7 +129922,7 @@ var require_index_min = __commonJS({
           if (!this.stat) throw new Error("cannot create directory entry without stat");
           this.path.slice(-1) !== "/" && (this.path += "/"), this.stat.size = 0, this[vt](), this.end();
         }
-        [$s]() {
+        [Vs]() {
           ae.default.readlink(this.absolute, (e, t) => {
             if (e) return this.emit("error", e);
             this[Js](t);
@@ -129980,7 +129982,7 @@ var require_index_min = __commonJS({
           if (!this.buf) throw new Error("should have created buffer prior to reading");
           if (e === this.remain) for (let r = e; r < this.length && e < this.blockRemain; r++) this.buf[r + this.offset] = 0, e++, this.remain++;
           let t = this.offset === 0 && e === this.buf.length ? this.buf : this.buf.subarray(this.offset, this.offset + e);
-          this.write(t) ? this[Vs]() : this[ir](() => this[Vs]());
+          this.write(t) ? this[$s]() : this[ir](() => this[$s]());
         }
         [ir](e) {
           this.once("drain", e);
@@ -129992,7 +129994,7 @@ var require_index_min = __commonJS({
           }
           return this.remain -= e.length, this.blockRemain -= e.length, this.pos += e.length, this.offset += e.length, super.write(e, null, i);
         }
-        [Vs]() {
+        [$s]() {
           if (!this.remain) return this.blockRemain && super.write(Buffer.alloc(this.blockRemain)), this[ve]((e) => e ? this.emit("error", e) : this.end());
           if (!this.buf) throw new Error("buffer lost somehow in ONDRAIN");
           this.offset >= this.length && (this.buf = Buffer.allocUnsafe(Math.min(this.blockRemain, this.buf.length)), this.offset = 0), this.length = this.buf.length - this.offset, this[Ri]();
@@ -130004,7 +130006,7 @@ var require_index_min = __commonJS({
         [Xs]() {
           this[Oi](ae.default.lstatSync(this.absolute));
         }
-        [$s]() {
+        [Vs]() {
           this[Js](ae.default.readlinkSync(this.absolute));
         }
         [er]() {
@@ -130098,7 +130100,7 @@ var require_index_min = __commonJS({
         }
       };
       M.WriteEntryTar = rr;
-      var _h = (s2) => s2.isFile() ? "File" : s2.isDirectory() ? "Directory" : s2.isSymbolicLink() ? "SymbolicLink" : "Unsupported";
+      var wh = (s2) => s2.isFile() ? "File" : s2.isDirectory() ? "Directory" : s2.isSymbolicLink() ? "SymbolicLink" : "Unsupported";
     });
     var Rn = d((at) => {
       "use strict";
@@ -130135,11 +130137,11 @@ var require_index_min = __commonJS({
           e.list = this, e.prev = t, t && (t.next = e), this.tail = e, this.head || (this.head = e), this.length++;
         }
         push(...e) {
-          for (let t = 0, i = e.length; t < i; t++) yh(this, e[t]);
+          for (let t = 0, i = e.length; t < i; t++) Eh(this, e[t]);
           return this.length;
         }
         unshift(...e) {
-          for (var t = 0, i = e.length; t < i; t++) Eh(this, e[t]);
+          for (var t = 0, i = e.length; t < i; t++) bh(this, e[t]);
           return this.length;
         }
         pop() {
@@ -130235,7 +130237,7 @@ var require_index_min = __commonJS({
           let n2 = [];
           for (let o = 0; r && o < t; o++) n2.push(r.value), r = this.removeNode(r);
           r ? r !== this.tail && (r = r.prev) : r = this.tail;
-          for (let o of i) r = wh(this, r, o);
+          for (let o of i) r = yh(this, r, o);
           return n2;
         }
         reverse() {
@@ -130248,14 +130250,14 @@ var require_index_min = __commonJS({
         }
       };
       at.Yallist = or;
-      function wh(s2, e, t) {
+      function yh(s2, e, t) {
         let i = e, r = e ? e.next : s2.head, n2 = new ot(t, i, r, s2);
         return n2.next === void 0 && (s2.tail = n2), n2.prev === void 0 && (s2.head = n2), s2.length++, n2;
       }
-      function yh(s2, e) {
+      function Eh(s2, e) {
         s2.tail = new ot(e, s2.tail, void 0, s2), s2.head || (s2.head = s2.tail), s2.length++;
       }
-      function Eh(s2, e) {
+      function bh(s2, e) {
         s2.head = new ot(e, void 0, s2.head, s2), s2.tail || (s2.tail = s2.head), s2.length++;
       }
       var ot = class {
@@ -130271,7 +130273,7 @@ var require_index_min = __commonJS({
     });
     var Ci = d((L) => {
       "use strict";
-      var bh = L && L.__createBinding || (Object.create ? (function(s2, e, t, i) {
+      var Sh = L && L.__createBinding || (Object.create ? (function(s2, e, t, i) {
         i === void 0 && (i = t);
         var r = Object.getOwnPropertyDescriptor(e, t);
         (!r || ("get" in r ? !e.__esModule : r.writable || r.configurable)) && (r = { enumerable: true, get: function() {
@@ -130279,11 +130281,11 @@ var require_index_min = __commonJS({
         } }), Object.defineProperty(s2, i, r);
       }) : (function(s2, e, t, i) {
         i === void 0 && (i = t), s2[i] = e[t];
-      })), Sh = L && L.__setModuleDefault || (Object.create ? (function(s2, e) {
+      })), gh = L && L.__setModuleDefault || (Object.create ? (function(s2, e) {
         Object.defineProperty(s2, "default", { enumerable: true, value: e });
       }) : function(s2, e) {
         s2.default = e;
-      }), gh = L && L.__importStar || /* @__PURE__ */ (function() {
+      }), Rh = L && L.__importStar || /* @__PURE__ */ (function() {
         var s2 = function(e) {
           return s2 = Object.getOwnPropertyNames || function(t) {
             var i = [];
@@ -130294,8 +130296,8 @@ var require_index_min = __commonJS({
         return function(e) {
           if (e && e.__esModule) return e;
           var t = {};
-          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && bh(t, e, i[r]);
-          return Sh(t, e), t;
+          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && Sh(t, e, i[r]);
+          return gh(t, e), t;
         };
       })(), Pn = L && L.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
@@ -130317,7 +130319,7 @@ var require_index_min = __commonJS({
         }
       };
       L.PackJob = Nt;
-      var Rh = We(), ar = gh(Ps()), Oh = Rn(), vh = hi(), On = Buffer.alloc(1024), Pi = /* @__PURE__ */ Symbol("onStat"), Tt = /* @__PURE__ */ Symbol("ended"), X = /* @__PURE__ */ Symbol("queue"), Dt = /* @__PURE__ */ Symbol("pendingLinks"), Te = /* @__PURE__ */ Symbol("current"), je = /* @__PURE__ */ Symbol("process"), Pt = /* @__PURE__ */ Symbol("processing"), Di = /* @__PURE__ */ Symbol("processJob"), Q = /* @__PURE__ */ Symbol("jobs"), hr = /* @__PURE__ */ Symbol("jobDone"), Ni = /* @__PURE__ */ Symbol("addFSEntry"), vn = /* @__PURE__ */ Symbol("addTarEntry"), dr = /* @__PURE__ */ Symbol("stat"), mr = /* @__PURE__ */ Symbol("readdir"), Mi = /* @__PURE__ */ Symbol("onreaddir"), Li = /* @__PURE__ */ Symbol("pipe"), Tn = /* @__PURE__ */ Symbol("entry"), lr = /* @__PURE__ */ Symbol("entryOpt"), Ai = /* @__PURE__ */ Symbol("writeEntryClass"), Nn = /* @__PURE__ */ Symbol("write"), cr = /* @__PURE__ */ Symbol("ondrain"), Dn = Pn(require("path")), ur = tt(), Fi = class extends Rh.Minipass {
+      var Oh = We(), ar = Rh(Ps()), vh = Rn(), Th = hi(), On = Buffer.alloc(1024), Pi = /* @__PURE__ */ Symbol("onStat"), Tt = /* @__PURE__ */ Symbol("ended"), X = /* @__PURE__ */ Symbol("queue"), Dt = /* @__PURE__ */ Symbol("pendingLinks"), Te = /* @__PURE__ */ Symbol("current"), Ue = /* @__PURE__ */ Symbol("process"), Pt = /* @__PURE__ */ Symbol("processing"), Di = /* @__PURE__ */ Symbol("processJob"), Q = /* @__PURE__ */ Symbol("jobs"), hr = /* @__PURE__ */ Symbol("jobDone"), Ni = /* @__PURE__ */ Symbol("addFSEntry"), vn = /* @__PURE__ */ Symbol("addTarEntry"), dr = /* @__PURE__ */ Symbol("stat"), mr = /* @__PURE__ */ Symbol("readdir"), Mi = /* @__PURE__ */ Symbol("onreaddir"), Li = /* @__PURE__ */ Symbol("pipe"), Tn = /* @__PURE__ */ Symbol("entry"), lr = /* @__PURE__ */ Symbol("entryOpt"), Ai = /* @__PURE__ */ Symbol("writeEntryClass"), Nn = /* @__PURE__ */ Symbol("write"), cr = /* @__PURE__ */ Symbol("ondrain"), Dn = Pn(require("path")), ur = tt(), Fi = class extends Oh.Minipass {
         sync = false;
         opt;
         cwd;
@@ -130352,7 +130354,7 @@ var require_index_min = __commonJS({
             let t = this.zip;
             t.on("data", (i) => super.write(i)), t.on("end", () => super.end()), t.on("drain", () => this[cr]()), this.on("resume", () => t.resume());
           } else this.on("drain", this[cr]);
-          this.noDirRecurse = !!e.noDirRecurse, this.follow = !!e.follow, this.noMtime = !!e.noMtime, e.mtime && (this.mtime = e.mtime), this.filter = typeof e.filter == "function" ? e.filter : () => true, this[X] = new Oh.Yallist(), this[Q] = 0, this.jobs = Number(e.jobs) || 4, this[Pt] = false, this[Tt] = false;
+          this.noDirRecurse = !!e.noDirRecurse, this.follow = !!e.follow, this.noMtime = !!e.noMtime, e.mtime && (this.mtime = e.mtime), this.filter = typeof e.filter == "function" ? e.filter : () => true, this[X] = new vh.Yallist(), this[Q] = 0, this.jobs = Number(e.jobs) || 4, this[Pt] = false, this[Tt] = false;
         }
         [Nn](e) {
           return super.write(e);
@@ -130361,7 +130363,7 @@ var require_index_min = __commonJS({
           return this.write(e), this;
         }
         end(e, t, i) {
-          return typeof e == "function" && (i = e, e = void 0), typeof t == "function" && (i = t, t = void 0), e && this.add(e), this[Tt] = true, this[je](), i && i(), this;
+          return typeof e == "function" && (i = e, e = void 0), typeof t == "function" && (i = t, t = void 0), e && this.add(e), this[Tt] = true, this[Ue](), i && i(), this;
         }
         write(e) {
           if (this[Tt]) throw new Error("write after end");
@@ -130374,11 +130376,11 @@ var require_index_min = __commonJS({
             let i = new Nt(e.path, t);
             i.entry = new fr.WriteEntryTar(e, this[lr](i)), i.entry.on("end", () => this[hr](i)), this[Q] += 1, this[X].push(i);
           }
-          this[je]();
+          this[Ue]();
         }
         [Ni](e) {
           let t = (0, ur.normalizeWindowsPath)(Dn.default.resolve(this.cwd, e));
-          this[X].push(new Nt(e, t)), this[je]();
+          this[X].push(new Nt(e, t)), this[Ue]();
         }
         [dr](e) {
           e.pending = true, this[Q] += 1;
@@ -130394,7 +130396,7 @@ var require_index_min = __commonJS({
             let i = `${t.dev}:${t.ino}`, r = this[Dt].get(i);
             r ? r.push(e) : this[Dt].set(i, [e]), e.pendingLink = true, e.pending = true;
           }
-          this[je]();
+          this[Ue]();
         }
         [mr](e) {
           e.pending = true, this[Q] += 1, Ii.default.readdir(e.absolute, (t, i) => {
@@ -130403,9 +130405,9 @@ var require_index_min = __commonJS({
           });
         }
         [Mi](e, t) {
-          this.readdirCache.set(e.absolute, t), e.readdir = t, this[je]();
+          this.readdirCache.set(e.absolute, t), e.readdir = t, this[Ue]();
         }
-        [je]() {
+        [Ue]() {
           if (!this[Pt]) {
             this[Pt] = true;
             for (let e = this[X].head; e && this[Q] < this.jobs; e = e.next) if (this[Di](e.value), e.value.ignore) {
@@ -130428,7 +130430,7 @@ var require_index_min = __commonJS({
               for (let n2 of r) n2.pending = false, this[Di](n2);
             }
           }
-          this[je]();
+          this[Ue]();
         }
         [Di](e) {
           if (e.pending && e.pendingLink && e === this[Te] && (e.pending = false, e.pendingLink = false), !e.pending) {
@@ -130484,7 +130486,7 @@ var require_index_min = __commonJS({
           return this.zip && this.zip.pause(), super.pause();
         }
         warn(e, t, i = {}) {
-          (0, vh.warnMethod)(this, e, t, i);
+          (0, Th.warnMethod)(this, e, t, i);
         }
       };
       L.Pack = Fi;
@@ -130521,15 +130523,15 @@ var require_index_min = __commonJS({
     });
     var _r = d((ht) => {
       "use strict";
-      var Th = ht && ht.__importDefault || function(s2) {
+      var Dh = ht && ht.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
       Object.defineProperty(ht, "__esModule", { value: true });
       ht.create = void 0;
-      var Mn = Ke(), Ln = Th(require("node:path")), An = rt(), Dh = Ve(), Bi = Ci(), Ph = (s2, e) => {
+      var Mn = Ke(), Ln = Dh(require("node:path")), An = rt(), Ph = $e(), Bi = Ci(), Nh = (s2, e) => {
         let t = new Bi.PackSync(s2), i = new Mn.WriteStreamSync(s2.file, { mode: s2.mode || 438 });
         t.pipe(i), In(t, e);
-      }, Nh = (s2, e) => {
+      }, Mh = (s2, e) => {
         let t = new Bi.Pack(s2), i = new Mn.WriteStream(s2.file, { mode: s2.mode || 438 });
         t.pipe(i);
         let r = new Promise((n2, o) => {
@@ -130545,26 +130547,26 @@ var require_index_min = __commonJS({
           s2.add(i);
         } }) : s2.add(t);
         s2.end();
-      }, Mh = (s2, e) => {
+      }, Lh = (s2, e) => {
         let t = new Bi.PackSync(s2);
         return In(t, e), t;
-      }, Lh = (s2, e) => {
+      }, Ah = (s2, e) => {
         let t = new Bi.Pack(s2);
         return Fn(t, e).catch((i) => t.emit("error", i)), t;
       };
-      ht.create = (0, Dh.makeCommand)(Ph, Nh, Mh, Lh, (s2, e) => {
+      ht.create = (0, Ph.makeCommand)(Nh, Mh, Lh, Ah, (s2, e) => {
         if (!e?.length) throw new TypeError("no paths specified to add to archive");
       });
     });
     var Wn = d((lt) => {
       "use strict";
-      var Ah = lt && lt.__importDefault || function(s2) {
+      var Ih = lt && lt.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
       Object.defineProperty(lt, "__esModule", { value: true });
       lt.getWriteFlag = void 0;
-      var zn = Ah(require("fs")), Ih = process.env.__FAKE_PLATFORM__ || process.platform, kn = Ih === "win32", { O_CREAT: xn, O_NOFOLLOW: Cn, O_TRUNC: jn, O_WRONLY: Un } = zn.default.constants, qn = Number(process.env.__FAKE_FS_O_FILENAME__) || zn.default.constants.UV_FS_O_FILEMAP || 0, Fh = kn && !!qn, Ch = 512 * 1024, Bh = qn | jn | xn | Un, Bn = !kn && typeof Cn == "number" ? Cn | jn | xn | Un : null;
-      lt.getWriteFlag = Bn !== null ? () => Bn : Fh ? (s2) => s2 < Ch ? Bh : "w" : () => "w";
+      var zn = Ih(require("fs")), Fh = process.env.__FAKE_PLATFORM__ || process.platform, kn = Fh === "win32", { O_CREAT: xn, O_NOFOLLOW: Cn, O_TRUNC: Un, O_WRONLY: jn } = zn.default.constants, qn = Number(process.env.__FAKE_FS_O_FILENAME__) || zn.default.constants.UV_FS_O_FILEMAP || 0, Ch = kn && !!qn, Bh = 512 * 1024, zh = qn | Un | xn | jn, Bn = !kn && typeof Cn == "number" ? Cn | Un | xn | jn : null;
+      lt.getWriteFlag = Bn !== null ? () => Bn : Ch ? (s2) => s2 < Bh ? zh : "w" : () => "w";
     });
     var Gn = d((le) => {
       "use strict";
@@ -130583,7 +130585,7 @@ var require_index_min = __commonJS({
         ki.default.lchown(s2, e, t, (r) => {
           i(r && r?.code !== "ENOENT" ? r : null);
         });
-      }, zh = (s2, e, t, i, r) => {
+      }, kh = (s2, e, t, i, r) => {
         if (e.isDirectory()) (0, le.chownr)(Mt.default.resolve(s2, e.name), t, i, (n2) => {
           if (n2) return r(n2);
           let o = Mt.default.resolve(s2, e.name);
@@ -130593,7 +130595,7 @@ var require_index_min = __commonJS({
           let n2 = Mt.default.resolve(s2, e.name);
           zi(n2, t, i, r);
         }
-      }, kh = (s2, e, t, i) => {
+      }, xh = (s2, e, t, i) => {
         ki.default.readdir(s2, { withFileTypes: true }, (r, n2) => {
           if (r) {
             if (r.code === "ENOENT") return i();
@@ -130606,11 +130608,11 @@ var require_index_min = __commonJS({
               if (--o === 0) return zi(s2, e, t, i);
             }
           };
-          for (let l2 of n2) zh(s2, l2, e, t, h);
+          for (let l2 of n2) kh(s2, l2, e, t, h);
         });
       };
-      le.chownr = kh;
-      var xh = (s2, e, t, i) => {
+      le.chownr = xh;
+      var Uh = (s2, e, t, i) => {
         e.isDirectory() && (0, le.chownrSync)(Mt.default.resolve(s2, e.name), t, i), wr(Mt.default.resolve(s2, e.name), t, i);
       }, jh = (s2, e, t) => {
         let i;
@@ -130622,7 +130624,7 @@ var require_index_min = __commonJS({
           if (n2?.code === "ENOTDIR" || n2?.code === "ENOTSUP") return wr(s2, e, t);
           throw n2;
         }
-        for (let r of i) xh(s2, r, e, t);
+        for (let r of i) Uh(s2, r, e, t);
         return wr(s2, e, t);
       };
       le.chownrSync = jh;
@@ -130644,10 +130646,10 @@ var require_index_min = __commonJS({
       };
       xi.CwdError = yr;
     });
-    var br = d((ji) => {
+    var br = d((Ui) => {
       "use strict";
-      Object.defineProperty(ji, "__esModule", { value: true });
-      ji.SymlinkError = void 0;
+      Object.defineProperty(Ui, "__esModule", { value: true });
+      Ui.SymlinkError = void 0;
       var Er = class extends Error {
         path;
         symlink;
@@ -130660,7 +130662,7 @@ var require_index_min = __commonJS({
           return "SymlinkError";
         }
       };
-      ji.SymlinkError = Er;
+      Ui.SymlinkError = Er;
     });
     var Xn = d((De) => {
       "use strict";
@@ -130669,77 +130671,77 @@ var require_index_min = __commonJS({
       };
       Object.defineProperty(De, "__esModule", { value: true });
       De.mkdirSync = De.mkdir = void 0;
-      var Yn = Gn(), j = gr(require("node:fs")), Uh = gr(require("node:fs/promises")), Ui = gr(require("node:path")), Kn = Zn(), _e = tt(), Vn = br(), qh = (s2, e) => {
-        j.default.stat(s2, (t, i) => {
+      var Yn = Gn(), U = gr(require("node:fs")), qh = gr(require("node:fs/promises")), ji = gr(require("node:path")), Kn = Zn(), _e = tt(), $n = br(), Wh = (s2, e) => {
+        U.default.stat(s2, (t, i) => {
           (t || !i.isDirectory()) && (t = new Kn.CwdError(s2, t?.code || "ENOTDIR")), e(t);
         });
-      }, Wh = (s2, e, t) => {
+      }, Hh = (s2, e, t) => {
         s2 = (0, _e.normalizeWindowsPath)(s2);
         let i = e.umask ?? 18, r = e.mode | 448, n2 = (r & i) !== 0, o = e.uid, a = e.gid, h = typeof o == "number" && typeof a == "number" && (o !== e.processUid || a !== e.processGid), l2 = e.preserve, c = e.unlink, u = (0, _e.normalizeWindowsPath)(e.cwd), b = (w, P) => {
-          w ? t(w) : P && h ? (0, Yn.chownr)(P, o, a, (xt) => b(xt)) : n2 ? j.default.chmod(s2, r, t) : t();
+          w ? t(w) : P && h ? (0, Yn.chownr)(P, o, a, (xt) => b(xt)) : n2 ? U.default.chmod(s2, r, t) : t();
         };
-        if (s2 === u) return qh(s2, b);
-        if (l2) return Uh.default.mkdir(s2, { mode: r, recursive: true }).then((w) => b(null, w ?? void 0), b);
-        let A = (0, _e.normalizeWindowsPath)(Ui.default.relative(u, s2)).split("/");
+        if (s2 === u) return Wh(s2, b);
+        if (l2) return qh.default.mkdir(s2, { mode: r, recursive: true }).then((w) => b(null, w ?? void 0), b);
+        let A = (0, _e.normalizeWindowsPath)(ji.default.relative(u, s2)).split("/");
         Sr(u, A, r, c, u, void 0, b);
       };
-      De.mkdir = Wh;
+      De.mkdir = Hh;
       var Sr = (s2, e, t, i, r, n2, o) => {
         if (e.length === 0) return o(null, n2);
-        let a = e.shift(), h = (0, _e.normalizeWindowsPath)(Ui.default.resolve(s2 + "/" + a));
-        j.default.mkdir(h, t, $n(h, e, t, i, r, n2, o));
-      }, $n = (s2, e, t, i, r, n2, o) => (a) => {
-        a ? j.default.lstat(s2, (h, l2) => {
+        let a = e.shift(), h = (0, _e.normalizeWindowsPath)(ji.default.resolve(s2 + "/" + a));
+        U.default.mkdir(h, t, Vn(h, e, t, i, r, n2, o));
+      }, Vn = (s2, e, t, i, r, n2, o) => (a) => {
+        a ? U.default.lstat(s2, (h, l2) => {
           if (h) h.path = h.path && (0, _e.normalizeWindowsPath)(h.path), o(h);
           else if (l2.isDirectory()) Sr(s2, e, t, i, r, n2, o);
-          else if (i) j.default.unlink(s2, (c) => {
+          else if (i) U.default.unlink(s2, (c) => {
             if (c) return o(c);
-            j.default.mkdir(s2, t, $n(s2, e, t, i, r, n2, o));
+            U.default.mkdir(s2, t, Vn(s2, e, t, i, r, n2, o));
           });
           else {
-            if (l2.isSymbolicLink()) return o(new Vn.SymlinkError(s2, s2 + "/" + e.join("/")));
+            if (l2.isSymbolicLink()) return o(new $n.SymlinkError(s2, s2 + "/" + e.join("/")));
             o(a);
           }
         }) : (n2 = n2 || s2, Sr(s2, e, t, i, r, n2, o));
-      }, Hh = (s2) => {
+      }, Gh = (s2) => {
         let e = false, t;
         try {
-          e = j.default.statSync(s2).isDirectory();
+          e = U.default.statSync(s2).isDirectory();
         } catch (i) {
           t = i?.code;
         } finally {
           if (!e) throw new Kn.CwdError(s2, t ?? "ENOTDIR");
         }
-      }, Gh = (s2, e) => {
+      }, Zh = (s2, e) => {
         s2 = (0, _e.normalizeWindowsPath)(s2);
         let t = e.umask ?? 18, i = e.mode | 448, r = (i & t) !== 0, n2 = e.uid, o = e.gid, a = typeof n2 == "number" && typeof o == "number" && (n2 !== e.processUid || o !== e.processGid), h = e.preserve, l2 = e.unlink, c = (0, _e.normalizeWindowsPath)(e.cwd), u = (w) => {
-          w && a && (0, Yn.chownrSync)(w, n2, o), r && j.default.chmodSync(s2, i);
+          w && a && (0, Yn.chownrSync)(w, n2, o), r && U.default.chmodSync(s2, i);
         };
-        if (s2 === c) return Hh(c), u();
-        if (h) return u(j.default.mkdirSync(s2, { mode: i, recursive: true }) ?? void 0);
-        let D = (0, _e.normalizeWindowsPath)(Ui.default.relative(c, s2)).split("/"), A;
+        if (s2 === c) return Gh(c), u();
+        if (h) return u(U.default.mkdirSync(s2, { mode: i, recursive: true }) ?? void 0);
+        let D = (0, _e.normalizeWindowsPath)(ji.default.relative(c, s2)).split("/"), A;
         for (let w = D.shift(), P = c; w && (P += "/" + w); w = D.shift()) {
-          P = (0, _e.normalizeWindowsPath)(Ui.default.resolve(P));
+          P = (0, _e.normalizeWindowsPath)(ji.default.resolve(P));
           try {
-            j.default.mkdirSync(P, i), A = A || P;
+            U.default.mkdirSync(P, i), A = A || P;
           } catch {
-            let xt = j.default.lstatSync(P);
+            let xt = U.default.lstatSync(P);
             if (xt.isDirectory()) continue;
             if (l2) {
-              j.default.unlinkSync(P), j.default.mkdirSync(P, i), A = A || P;
+              U.default.unlinkSync(P), U.default.mkdirSync(P, i), A = A || P;
               continue;
-            } else if (xt.isSymbolicLink()) return new Vn.SymlinkError(P, P + "/" + D.join("/"));
+            } else if (xt.isSymbolicLink()) return new $n.SymlinkError(P, P + "/" + D.join("/"));
           }
         }
         return u(A);
       };
-      De.mkdirSync = Gh;
+      De.mkdirSync = Zh;
     });
     var Jn = d((qi) => {
       "use strict";
       Object.defineProperty(qi, "__esModule", { value: true });
       qi.normalizeUnicode = void 0;
-      var Rr = /* @__PURE__ */ Object.create(null), Qn = 1e4, ct = /* @__PURE__ */ new Set(), Zh = (s2) => {
+      var Rr = /* @__PURE__ */ Object.create(null), Qn = 1e4, ct = /* @__PURE__ */ new Set(), Yh = (s2) => {
         ct.has(s2) ? ct.delete(s2) : Rr[s2] = s2.normalize("NFD").toLocaleLowerCase("en").toLocaleUpperCase("en"), ct.add(s2);
         let e = Rr[s2], t = ct.size - Qn;
         if (t > Qn / 10) {
@@ -130747,13 +130749,13 @@ var require_index_min = __commonJS({
         }
         return e;
       };
-      qi.normalizeUnicode = Zh;
+      qi.normalizeUnicode = Yh;
     });
     var to = d((Wi) => {
       "use strict";
       Object.defineProperty(Wi, "__esModule", { value: true });
       Wi.PathReservations = void 0;
-      var eo = require("node:path"), Yh = Jn(), Kh = yi(), Vh = process.env.TESTING_TAR_FAKE_PLATFORM || process.platform, $h = Vh === "win32", Xh = (s2) => s2.split("/").slice(0, -1).reduce((t, i) => {
+      var eo = require("node:path"), Kh = Jn(), $h = yi(), Vh = process.env.TESTING_TAR_FAKE_PLATFORM || process.platform, Xh = Vh === "win32", Qh = (s2) => s2.split("/").slice(0, -1).reduce((t, i) => {
         let r = t.at(-1);
         return r !== void 0 && (i = (0, eo.join)(r, i)), t.push(i || "/"), t;
       }, []), Or = class {
@@ -130761,8 +130763,8 @@ var require_index_min = __commonJS({
         #i = /* @__PURE__ */ new Map();
         #s = /* @__PURE__ */ new Set();
         reserve(e, t) {
-          e = $h ? ["win32 parallelization disabled"] : e.map((r) => (0, Kh.stripTrailingSlashes)((0, eo.join)((0, Yh.normalizeUnicode)(r))));
-          let i = new Set(e.map((r) => Xh(r)).reduce((r, n2) => r.concat(n2)));
+          e = Xh ? ["win32 parallelization disabled"] : e.map((r) => (0, $h.stripTrailingSlashes)((0, eo.join)((0, Kh.normalizeUnicode)(r))));
+          let i = new Set(e.map((r) => Qh(r)).reduce((r, n2) => r.concat(n2)));
           this.#i.set(t, { dirs: i, paths: e });
           for (let r of e) {
             let n2 = this.#e.get(r);
@@ -130826,12 +130828,12 @@ var require_index_min = __commonJS({
       "use strict";
       Object.defineProperty(Hi, "__esModule", { value: true });
       Hi.umask = void 0;
-      var Qh = () => process.umask();
-      Hi.umask = Qh;
+      var Jh = () => process.umask();
+      Hi.umask = Jh;
     });
     var Cr = d((k) => {
       "use strict";
-      var Jh = k && k.__createBinding || (Object.create ? (function(s2, e, t, i) {
+      var el = k && k.__createBinding || (Object.create ? (function(s2, e, t, i) {
         i === void 0 && (i = t);
         var r = Object.getOwnPropertyDescriptor(e, t);
         (!r || ("get" in r ? !e.__esModule : r.writable || r.configurable)) && (r = { enumerable: true, get: function() {
@@ -130839,7 +130841,7 @@ var require_index_min = __commonJS({
         } }), Object.defineProperty(s2, i, r);
       }) : (function(s2, e, t, i) {
         i === void 0 && (i = t), s2[i] = e[t];
-      })), el = k && k.__setModuleDefault || (Object.create ? (function(s2, e) {
+      })), tl = k && k.__setModuleDefault || (Object.create ? (function(s2, e) {
         Object.defineProperty(s2, "default", { enumerable: true, value: e });
       }) : function(s2, e) {
         s2.default = e;
@@ -130854,30 +130856,30 @@ var require_index_min = __commonJS({
         return function(e) {
           if (e && e.__esModule) return e;
           var t = {};
-          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && Jh(t, e, i[r]);
-          return el(t, e), t;
+          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && el(t, e, i[r]);
+          return tl(t, e), t;
         };
       })(), Fr = k && k.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
       Object.defineProperty(k, "__esModule", { value: true });
       k.UnpackSync = k.Unpack = void 0;
-      var tl = fo(Ke()), il = Fr(require("node:assert")), mo = require("node:crypto"), m = Fr(require("node:fs")), g = Fr(require("node:path")), po = Wn(), _o = Xn(), U = tt(), sl = _i(), rl = Zs(), so = fo(Ks()), nl = to(), wo = br(), ol = io(), ro = /* @__PURE__ */ Symbol("onEntry"), Pr = /* @__PURE__ */ Symbol("checkFs"), no = /* @__PURE__ */ Symbol("checkFs2"), Nr = /* @__PURE__ */ Symbol("isReusable"), G = /* @__PURE__ */ Symbol("makeFs"), Mr = /* @__PURE__ */ Symbol("file"), Lr = /* @__PURE__ */ Symbol("directory"), Zi = /* @__PURE__ */ Symbol("link"), oo = /* @__PURE__ */ Symbol("symlink"), ao = /* @__PURE__ */ Symbol("hardlink"), At = /* @__PURE__ */ Symbol("ensureNoSymlink"), ho = /* @__PURE__ */ Symbol("unsupported"), lo = /* @__PURE__ */ Symbol("checkPath"), vr = /* @__PURE__ */ Symbol("stripAbsolutePath"), Pe = /* @__PURE__ */ Symbol("mkdir"), T = /* @__PURE__ */ Symbol("onError"), Gi = /* @__PURE__ */ Symbol("pending"), co = /* @__PURE__ */ Symbol("pend"), ut = /* @__PURE__ */ Symbol("unpend"), Tr = /* @__PURE__ */ Symbol("ended"), Dr = /* @__PURE__ */ Symbol("maybeClose"), Ar = /* @__PURE__ */ Symbol("skip"), It = /* @__PURE__ */ Symbol("doChown"), Ft = /* @__PURE__ */ Symbol("uid"), Ct = /* @__PURE__ */ Symbol("gid"), Bt = /* @__PURE__ */ Symbol("checkedCwd"), al = process.env.TESTING_TAR_FAKE_PLATFORM || process.platform, zt = al === "win32", hl = 1024, ll = (s2, e) => {
+      var il = fo(Ke()), sl = Fr(require("node:assert")), mo = require("node:crypto"), m = Fr(require("node:fs")), g = Fr(require("node:path")), po = Wn(), _o = Xn(), j = tt(), rl = _i(), nl = Zs(), so = fo(Ks()), ol = to(), wo = br(), al = io(), ro = /* @__PURE__ */ Symbol("onEntry"), Pr = /* @__PURE__ */ Symbol("checkFs"), no = /* @__PURE__ */ Symbol("checkFs2"), Nr = /* @__PURE__ */ Symbol("isReusable"), G = /* @__PURE__ */ Symbol("makeFs"), Mr = /* @__PURE__ */ Symbol("file"), Lr = /* @__PURE__ */ Symbol("directory"), Zi = /* @__PURE__ */ Symbol("link"), oo = /* @__PURE__ */ Symbol("symlink"), ao = /* @__PURE__ */ Symbol("hardlink"), At = /* @__PURE__ */ Symbol("ensureNoSymlink"), ho = /* @__PURE__ */ Symbol("unsupported"), lo = /* @__PURE__ */ Symbol("checkPath"), vr = /* @__PURE__ */ Symbol("stripAbsolutePath"), Pe = /* @__PURE__ */ Symbol("mkdir"), T = /* @__PURE__ */ Symbol("onError"), Gi = /* @__PURE__ */ Symbol("pending"), co = /* @__PURE__ */ Symbol("pend"), ut = /* @__PURE__ */ Symbol("unpend"), Tr = /* @__PURE__ */ Symbol("ended"), Dr = /* @__PURE__ */ Symbol("maybeClose"), Ar = /* @__PURE__ */ Symbol("skip"), It = /* @__PURE__ */ Symbol("doChown"), Ft = /* @__PURE__ */ Symbol("uid"), Ct = /* @__PURE__ */ Symbol("gid"), Bt = /* @__PURE__ */ Symbol("checkedCwd"), hl = process.env.TESTING_TAR_FAKE_PLATFORM || process.platform, zt = hl === "win32", ll = 1024, cl = (s2, e) => {
         if (!zt) return m.default.unlink(s2, e);
         let t = s2 + ".DELETE." + (0, mo.randomBytes)(16).toString("hex");
         m.default.rename(s2, t, (i) => {
           if (i) return e(i);
           m.default.unlink(t, e);
         });
-      }, cl = (s2) => {
+      }, ul = (s2) => {
         if (!zt) return m.default.unlinkSync(s2);
         let e = s2 + ".DELETE." + (0, mo.randomBytes)(16).toString("hex");
         m.default.renameSync(s2, e), m.default.unlinkSync(e);
-      }, uo = (s2, e, t) => s2 !== void 0 && s2 === s2 >>> 0 ? s2 : e !== void 0 && e === e >>> 0 ? e : t, Yi = class extends sl.Parser {
+      }, uo = (s2, e, t) => s2 !== void 0 && s2 === s2 >>> 0 ? s2 : e !== void 0 && e === e >>> 0 ? e : t, Yi = class extends rl.Parser {
         [Tr] = false;
         [Bt] = false;
         [Gi] = 0;
-        reservations = new nl.PathReservations();
+        reservations = new ol.PathReservations();
         transform;
         writable = true;
         readable = false;
@@ -130910,7 +130912,7 @@ var require_index_min = __commonJS({
             if (e.preserveOwner) throw new TypeError("cannot preserve owner in archive and also set owner explicitly");
             this.uid = e.uid, this.gid = e.gid, this.setOwner = true;
           } else this.uid = void 0, this.gid = void 0, this.setOwner = false;
-          this.preserveOwner = e.preserveOwner === void 0 && typeof e.uid != "number" ? process.getuid?.() === 0 : !!e.preserveOwner, this.processUid = (this.preserveOwner || this.setOwner) && process.getuid ? process.getuid() : void 0, this.processGid = (this.preserveOwner || this.setOwner) && process.getgid ? process.getgid() : void 0, this.maxDepth = typeof e.maxDepth == "number" ? e.maxDepth : hl, this.forceChown = e.forceChown === true, this.win32 = !!e.win32 || zt, this.newer = !!e.newer, this.keep = !!e.keep, this.noMtime = !!e.noMtime, this.preservePaths = !!e.preservePaths, this.unlink = !!e.unlink, this.cwd = (0, U.normalizeWindowsPath)(g.default.resolve(e.cwd || process.cwd())), this.strip = Number(e.strip) || 0, this.processUmask = this.chmod ? typeof e.processUmask == "number" ? e.processUmask : (0, ol.umask)() : 0, this.umask = typeof e.umask == "number" ? e.umask : this.processUmask, this.dmode = e.dmode || 511 & ~this.umask, this.fmode = e.fmode || 438 & ~this.umask, this.on("entry", (t) => this[ro](t));
+          this.preserveOwner = e.preserveOwner === void 0 && typeof e.uid != "number" ? process.getuid?.() === 0 : !!e.preserveOwner, this.processUid = (this.preserveOwner || this.setOwner) && process.getuid ? process.getuid() : void 0, this.processGid = (this.preserveOwner || this.setOwner) && process.getgid ? process.getgid() : void 0, this.maxDepth = typeof e.maxDepth == "number" ? e.maxDepth : ll, this.forceChown = e.forceChown === true, this.win32 = !!e.win32 || zt, this.newer = !!e.newer, this.keep = !!e.keep, this.noMtime = !!e.noMtime, this.preservePaths = !!e.preservePaths, this.unlink = !!e.unlink, this.cwd = (0, j.normalizeWindowsPath)(g.default.resolve(e.cwd || process.cwd())), this.strip = Number(e.strip) || 0, this.processUmask = this.chmod ? typeof e.processUmask == "number" ? e.processUmask : (0, al.umask)() : 0, this.umask = typeof e.umask == "number" ? e.umask : this.processUmask, this.dmode = e.dmode || 511 & ~this.umask, this.fmode = e.fmode || 438 & ~this.umask, this.on("entry", (t) => this[ro](t));
         }
         warn(e, t, i = {}) {
           return (e === "TAR_BAD_ARCHIVE" || e === "TAR_ABORT") && (i.recoverable = false), super.warn(e, t, i);
@@ -130921,7 +130923,7 @@ var require_index_min = __commonJS({
         [vr](e, t) {
           let i = e[t], { type: r } = e;
           if (!i || this.preservePaths) return true;
-          let [n2, o] = (0, rl.stripAbsolutePath)(i), a = o.replaceAll(/\\/g, "/").split("/");
+          let [n2, o] = (0, nl.stripAbsolutePath)(i), a = o.replaceAll(/\\/g, "/").split("/");
           if (a.includes("..") || zt && /^[a-z]:\.\.$/i.test(a[0] ?? "")) {
             if (t === "path" || r === "Link") return this.warn("TAR_ENTRY_ERROR", `${t} contains '..'`, { entry: e, [t]: i }), false;
             let h = g.default.posix.dirname(e.path), l2 = g.default.posix.normalize(g.default.posix.join(h, a.join("/")));
@@ -130930,11 +130932,11 @@ var require_index_min = __commonJS({
           return n2 && (e[t] = String(o), this.warn("TAR_ENTRY_INFO", `stripping ${n2} from absolute ${t}`, { entry: e, [t]: i })), true;
         }
         [lo](e) {
-          let t = (0, U.normalizeWindowsPath)(e.path), i = t.split("/");
+          let t = (0, j.normalizeWindowsPath)(e.path), i = t.split("/");
           if (this.strip) {
             if (i.length < this.strip) return false;
             if (e.type === "Link") {
-              let r = (0, U.normalizeWindowsPath)(String(e.linkpath)).split("/");
+              let r = (0, j.normalizeWindowsPath)(String(e.linkpath)).split("/");
               if (r.length >= this.strip) e.linkpath = r.slice(this.strip).join("/");
               else return false;
             }
@@ -130942,7 +130944,7 @@ var require_index_min = __commonJS({
           }
           if (isFinite(this.maxDepth) && i.length > this.maxDepth) return this.warn("TAR_ENTRY_ERROR", "path excessively deep", { entry: e, path: t, depth: i.length, maxDepth: this.maxDepth }), false;
           if (!this[vr](e, "path") || !this[vr](e, "linkpath")) return false;
-          if (e.absolute = g.default.isAbsolute(e.path) ? (0, U.normalizeWindowsPath)(g.default.resolve(e.path)) : (0, U.normalizeWindowsPath)(g.default.resolve(this.cwd, e.path)), !this.preservePaths && typeof e.absolute == "string" && e.absolute.indexOf(this.cwd + "/") !== 0 && e.absolute !== this.cwd) return this.warn("TAR_ENTRY_ERROR", "path escaped extraction target", { entry: e, path: (0, U.normalizeWindowsPath)(e.path), resolvedPath: e.absolute, cwd: this.cwd }), false;
+          if (e.absolute = g.default.isAbsolute(e.path) ? (0, j.normalizeWindowsPath)(g.default.resolve(e.path)) : (0, j.normalizeWindowsPath)(g.default.resolve(this.cwd, e.path)), !this.preservePaths && typeof e.absolute == "string" && e.absolute.indexOf(this.cwd + "/") !== 0 && e.absolute !== this.cwd) return this.warn("TAR_ENTRY_ERROR", "path escaped extraction target", { entry: e, path: (0, j.normalizeWindowsPath)(e.path), resolvedPath: e.absolute, cwd: this.cwd }), false;
           if (e.absolute === this.cwd && e.type !== "Directory" && e.type !== "GNUDumpDir") return false;
           if (this.win32) {
             let { root: r } = g.default.win32.parse(String(e.absolute));
@@ -130954,7 +130956,7 @@ var require_index_min = __commonJS({
         }
         [ro](e) {
           if (!this[lo](e)) return e.resume();
-          switch (il.default.equal(typeof e.absolute, "string"), e.type) {
+          switch (sl.default.equal(typeof e.absolute, "string"), e.type) {
             case "Directory":
             case "GNUDumpDir":
               e.mode && (e.mode = e.mode | 448);
@@ -130972,7 +130974,7 @@ var require_index_min = __commonJS({
           e.name === "CwdError" ? this.emit("error", e) : (this.warn("TAR_ENTRY_ERROR", e, { entry: t }), this[ut](), t.resume());
         }
         [Pe](e, t, i) {
-          (0, _o.mkdir)((0, U.normalizeWindowsPath)(e), { uid: this.uid, gid: this.gid, processUid: this.processUid, processGid: this.processGid, umask: this.processUmask, preserve: this.preservePaths, unlink: this.unlink, cwd: this.cwd, mode: t }, i);
+          (0, _o.mkdir)((0, j.normalizeWindowsPath)(e), { uid: this.uid, gid: this.gid, processUid: this.processUid, processGid: this.processGid, umask: this.processUmask, preserve: this.preservePaths, unlink: this.unlink, cwd: this.cwd, mode: t }, i);
         }
         [It](e) {
           return this.forceChown || this.preserveOwner && (typeof e.uid == "number" && e.uid !== this.processUid || typeof e.gid == "number" && e.gid !== this.processGid) || typeof this.uid == "number" && this.uid !== this.processUid || typeof this.gid == "number" && this.gid !== this.processGid;
@@ -130984,7 +130986,7 @@ var require_index_min = __commonJS({
           return uo(this.gid, e.gid, this.processGid);
         }
         [Mr](e, t) {
-          let i = typeof e.mode == "number" ? e.mode & 4095 : this.fmode, r = new tl.WriteStream(String(e.absolute), { flags: (0, po.getWriteFlag)(e.size), mode: i, autoClose: false });
+          let i = typeof e.mode == "number" ? e.mode & 4095 : this.fmode, r = new il.WriteStream(String(e.absolute), { flags: (0, po.getWriteFlag)(e.size), mode: i, autoClose: false });
           r.on("error", (h) => {
             r.fd && m.default.close(r.fd, () => {
             }), r.write = () => true, this[T](h, e), t();
@@ -131035,13 +131037,13 @@ var require_index_min = __commonJS({
           e.unsupported = true, this.warn("TAR_ENTRY_UNSUPPORTED", `unsupported entry type: ${e.type}`, { entry: e }), e.resume();
         }
         [oo](e, t) {
-          let i = (0, U.normalizeWindowsPath)(g.default.relative(this.cwd, g.default.resolve(g.default.dirname(String(e.absolute)), String(e.linkpath)))).split("/");
+          let i = (0, j.normalizeWindowsPath)(g.default.relative(this.cwd, g.default.resolve(g.default.dirname(String(e.absolute)), String(e.linkpath)))).split("/");
           this[At](e, this.cwd, i, () => this[Zi](e, String(e.linkpath), "symlink", t), (r) => {
             this[T](r, e), t();
           });
         }
         [ao](e, t) {
-          let i = (0, U.normalizeWindowsPath)(g.default.resolve(this.cwd, String(e.linkpath))), r = (0, U.normalizeWindowsPath)(String(e.linkpath)).split("/");
+          let i = (0, j.normalizeWindowsPath)(g.default.resolve(this.cwd, String(e.linkpath))), r = (0, j.normalizeWindowsPath)(String(e.linkpath)).split("/");
           this[At](e, this.cwd, r, () => this[Zi](e, i, "link", t), (n2) => {
             this[T](n2, e), t();
           });
@@ -131086,7 +131088,7 @@ var require_index_min = __commonJS({
             });
           }, n2 = () => {
             if (e.absolute !== this.cwd) {
-              let a = (0, U.normalizeWindowsPath)(g.default.dirname(String(e.absolute)));
+              let a = (0, j.normalizeWindowsPath)(g.default.dirname(String(e.absolute)));
               if (a !== this.cwd) return this[Pe](a, this.dmode, (h) => {
                 if (h) {
                   this[T](h, e), i();
@@ -131111,7 +131113,7 @@ var require_index_min = __commonJS({
                 if (e.absolute !== this.cwd) return m.default.rmdir(String(e.absolute), (l2) => this[G](l2 ?? null, e, i));
               }
               if (e.absolute === this.cwd) return this[G](null, e, i);
-              ll(String(e.absolute), (l2) => this[G](l2 ?? null, e, i));
+              cl(String(e.absolute), (l2) => this[G](l2 ?? null, e, i));
             });
           };
           this[Bt] ? n2() : r();
@@ -131161,7 +131163,7 @@ var require_index_min = __commonJS({
             this[Bt] = true;
           }
           if (e.absolute !== this.cwd) {
-            let n2 = (0, U.normalizeWindowsPath)(g.default.dirname(String(e.absolute)));
+            let n2 = (0, j.normalizeWindowsPath)(g.default.dirname(String(e.absolute)));
             if (n2 !== this.cwd) {
               let o = this[Pe](n2, this.dmode);
               if (o) return this[T](o, e);
@@ -131180,7 +131182,7 @@ var require_index_min = __commonJS({
             let [n2] = Lt(() => m.default.rmdirSync(String(e.absolute)));
             this[G](n2, e);
           }
-          let [r] = e.absolute === this.cwd ? [] : Lt(() => cl(String(e.absolute)));
+          let [r] = e.absolute === this.cwd ? [] : Lt(() => ul(String(e.absolute)));
           this[G](r, e);
         }
         [Mr](e, t) {
@@ -131252,7 +131254,7 @@ var require_index_min = __commonJS({
         }
         [Pe](e, t) {
           try {
-            return (0, _o.mkdirSync)((0, U.normalizeWindowsPath)(e), { uid: this.uid, gid: this.gid, processUid: this.processUid, processGid: this.processGid, umask: this.processUmask, preserve: this.preservePaths, unlink: this.unlink, cwd: this.cwd, mode: t });
+            return (0, _o.mkdirSync)((0, j.normalizeWindowsPath)(e), { uid: this.uid, gid: this.gid, processUid: this.processUid, processGid: this.processGid, umask: this.processUmask, preserve: this.preservePaths, unlink: this.unlink, cwd: this.cwd, mode: t });
           } catch (i) {
             return i;
           }
@@ -131281,7 +131283,7 @@ var require_index_min = __commonJS({
     });
     var Br = d((Z) => {
       "use strict";
-      var ul = Z && Z.__createBinding || (Object.create ? (function(s2, e, t, i) {
+      var fl = Z && Z.__createBinding || (Object.create ? (function(s2, e, t, i) {
         i === void 0 && (i = t);
         var r = Object.getOwnPropertyDescriptor(e, t);
         (!r || ("get" in r ? !e.__esModule : r.writable || r.configurable)) && (r = { enumerable: true, get: function() {
@@ -131289,11 +131291,11 @@ var require_index_min = __commonJS({
         } }), Object.defineProperty(s2, i, r);
       }) : (function(s2, e, t, i) {
         i === void 0 && (i = t), s2[i] = e[t];
-      })), fl = Z && Z.__setModuleDefault || (Object.create ? (function(s2, e) {
+      })), dl = Z && Z.__setModuleDefault || (Object.create ? (function(s2, e) {
         Object.defineProperty(s2, "default", { enumerable: true, value: e });
       }) : function(s2, e) {
         s2.default = e;
-      }), dl = Z && Z.__importStar || /* @__PURE__ */ (function() {
+      }), ml = Z && Z.__importStar || /* @__PURE__ */ (function() {
         var s2 = function(e) {
           return s2 = Object.getOwnPropertyNames || function(t) {
             var i = [];
@@ -131304,18 +131306,18 @@ var require_index_min = __commonJS({
         return function(e) {
           if (e && e.__esModule) return e;
           var t = {};
-          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && ul(t, e, i[r]);
-          return fl(t, e), t;
+          if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && fl(t, e, i[r]);
+          return dl(t, e), t;
         };
-      })(), ml = Z && Z.__importDefault || function(s2) {
+      })(), pl = Z && Z.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
       Object.defineProperty(Z, "__esModule", { value: true });
       Z.extract = void 0;
-      var yo = dl(Ke()), Eo = ml(require("node:fs")), pl = rt(), _l = Ve(), Ki = Cr(), wl = (s2) => {
+      var yo = ml(Ke()), Eo = pl(require("node:fs")), _l = rt(), wl = $e(), Ki = Cr(), yl = (s2) => {
         let e = new Ki.UnpackSync(s2), t = s2.file, i = Eo.default.statSync(t), r = s2.maxReadSize || 16 * 1024 * 1024;
         new yo.ReadStreamSync(t, { readSize: r, size: i.size }).pipe(e);
-      }, yl = (s2, e) => {
+      }, El = (s2, e) => {
         let t = new Ki.Unpack(s2), i = s2.maxReadSize || 16 * 1024 * 1024, r = s2.file;
         return new Promise((o, a) => {
           t.on("error", a), t.on("close", o), Eo.default.stat(r, (h, l2) => {
@@ -131327,18 +131329,18 @@ var require_index_min = __commonJS({
           });
         });
       };
-      Z.extract = (0, _l.makeCommand)(wl, yl, (s2) => new Ki.UnpackSync(s2), (s2) => new Ki.Unpack(s2), (s2, e) => {
-        e?.length && (0, pl.filesFilter)(s2, e);
+      Z.extract = (0, wl.makeCommand)(yl, El, (s2) => new Ki.UnpackSync(s2), (s2) => new Ki.Unpack(s2), (s2, e) => {
+        e?.length && (0, _l.filesFilter)(s2, e);
       });
     });
-    var Vi = d((ft) => {
+    var $i = d((ft) => {
       "use strict";
       var bo = ft && ft.__importDefault || function(s2) {
         return s2 && s2.__esModule ? s2 : { default: s2 };
       };
       Object.defineProperty(ft, "__esModule", { value: true });
       ft.replace = void 0;
-      var So = Ke(), q = bo(require("node:fs")), go = bo(require("node:path")), Ro = et(), Oo = rt(), El = Ve(), bl = Qt(), vo = Ci(), Sl = (s2, e) => {
+      var So = Ke(), q = bo(require("node:fs")), go = bo(require("node:path")), Ro = et(), Oo = rt(), bl = $e(), Sl = Qt(), vo = Ci(), gl = (s2, e) => {
         let t = new vo.PackSync(s2), i = true, r, n2;
         try {
           try {
@@ -131359,17 +131361,17 @@ var require_index_min = __commonJS({
             if (n2 + l2 + 512 > o.size) break;
             n2 += l2, s2.mtimeCache && h.mtime && s2.mtimeCache.set(String(h.path), h.mtime);
           }
-          i = false, gl(s2, t, n2, r, e);
+          i = false, Rl(s2, t, n2, r, e);
         } finally {
           if (i) try {
             q.default.closeSync(r);
           } catch {
           }
         }
-      }, gl = (s2, e, t, i, r) => {
+      }, Rl = (s2, e, t, i, r) => {
         let n2 = new So.WriteStreamSync(s2.file, { fd: i, start: t });
-        e.pipe(n2), Ol(e, r);
-      }, Rl = (s2, e) => {
+        e.pipe(n2), vl(e, r);
+      }, Ol = (s2, e) => {
         e = Array.from(e);
         let t = new vo.Pack(s2), i = (n2, o, a) => {
           let h = (D, A) => {
@@ -131399,39 +131401,39 @@ var require_index_min = __commonJS({
               i(c, b.size, (D, A) => {
                 if (D) return o(D);
                 let w = new So.WriteStream(s2.file, { fd: c, start: A });
-                t.pipe(w), w.on("error", o), w.on("close", n2), vl(t, e);
+                t.pipe(w), w.on("error", o), w.on("close", n2), Tl(t, e);
               });
             });
           };
           q.default.open(s2.file, a, h);
         });
-      }, Ol = (s2, e) => {
+      }, vl = (s2, e) => {
         e.forEach((t) => {
           t.charAt(0) === "@" ? (0, Oo.list)({ file: go.default.resolve(s2.cwd, t.slice(1)), sync: true, noResume: true, onReadEntry: (i) => s2.add(i) }) : s2.add(t);
         }), s2.end();
-      }, vl = async (s2, e) => {
+      }, Tl = async (s2, e) => {
         for (let t of e) t.charAt(0) === "@" ? await (0, Oo.list)({ file: go.default.resolve(String(s2.cwd), t.slice(1)), noResume: true, onReadEntry: (i) => s2.add(i) }) : s2.add(t);
         s2.end();
       };
-      ft.replace = (0, El.makeCommand)(Sl, Rl, () => {
+      ft.replace = (0, bl.makeCommand)(gl, Ol, () => {
         throw new TypeError("file is required");
       }, () => {
         throw new TypeError("file is required");
       }, (s2, e) => {
-        if (!(0, bl.isFile)(s2)) throw new TypeError("file is required");
+        if (!(0, Sl.isFile)(s2)) throw new TypeError("file is required");
         if (s2.gzip || s2.brotli || s2.zstd || s2.file.endsWith(".br") || s2.file.endsWith(".tbr")) throw new TypeError("cannot append to compressed archives");
         if (!e?.length) throw new TypeError("no paths specified to add/replace");
       });
     });
-    var zr = d(($i) => {
+    var zr = d((Vi) => {
       "use strict";
-      Object.defineProperty($i, "__esModule", { value: true });
-      $i.update = void 0;
-      var Tl = Ve(), kt = Vi();
-      $i.update = (0, Tl.makeCommand)(kt.replace.syncFile, kt.replace.asyncFile, kt.replace.syncNoFile, kt.replace.asyncNoFile, (s2, e = []) => {
-        kt.replace.validate?.(s2, e), Dl(s2);
+      Object.defineProperty(Vi, "__esModule", { value: true });
+      Vi.update = void 0;
+      var Dl = $e(), kt = $i();
+      Vi.update = (0, Dl.makeCommand)(kt.replace.syncFile, kt.replace.asyncFile, kt.replace.syncNoFile, kt.replace.asyncNoFile, (s2, e = []) => {
+        kt.replace.validate?.(s2, e), Pl(s2);
       });
-      var Dl = (s2) => {
+      var Pl = (s2) => {
         let e = s2.filter;
         s2.mtimeCache || (s2.mtimeCache = /* @__PURE__ */ new Map()), s2.filter = e ? (t, i) => e(t, i) && !((s2.mtimeCache?.get(t) ?? i.mtime ?? 0) > (i.mtime ?? 0)) : (t, i) => !((s2.mtimeCache?.get(t) ?? i.mtime ?? 0) > (i.mtime ?? 0));
       };
@@ -131445,7 +131447,7 @@ var require_index_min = __commonJS({
     }) : (function(s2, e, t, i) {
       i === void 0 && (i = t), s2[i] = e[t];
     }));
-    var Pl = exports2 && exports2.__setModuleDefault || (Object.create ? (function(s2, e) {
+    var Nl = exports2 && exports2.__setModuleDefault || (Object.create ? (function(s2, e) {
       Object.defineProperty(s2, "default", { enumerable: true, value: e });
     }) : function(s2, e) {
       s2.default = e;
@@ -131453,7 +131455,7 @@ var require_index_min = __commonJS({
     var Y = exports2 && exports2.__exportStar || function(s2, e) {
       for (var t in s2) t !== "default" && !Object.prototype.hasOwnProperty.call(e, t) && To(e, s2, t);
     };
-    var Nl = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var Ml = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
       var s2 = function(e) {
         return s2 = Object.getOwnPropertyNames || function(t) {
           var i = [];
@@ -131465,42 +131467,42 @@ var require_index_min = __commonJS({
         if (e && e.__esModule) return e;
         var t = {};
         if (e != null) for (var i = s2(e), r = 0; r < i.length; r++) i[r] !== "default" && To(t, e, i[r]);
-        return Pl(t, e), t;
+        return Nl(t, e), t;
       };
     })();
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.u = exports2.types = exports2.r = exports2.t = exports2.x = exports2.c = void 0;
     Y(_r(), exports2);
-    var Ml = _r();
+    var Ll = _r();
     Object.defineProperty(exports2, "c", { enumerable: true, get: function() {
-      return Ml.create;
+      return Ll.create;
     } });
     Y(Br(), exports2);
-    var Ll = Br();
+    var Al = Br();
     Object.defineProperty(exports2, "x", { enumerable: true, get: function() {
-      return Ll.extract;
+      return Al.extract;
     } });
     Y(et(), exports2);
     Y(rt(), exports2);
-    var Al = rt();
+    var Il = rt();
     Object.defineProperty(exports2, "t", { enumerable: true, get: function() {
-      return Al.list;
+      return Il.list;
     } });
     Y(Ci(), exports2);
     Y(_i(), exports2);
     Y(si(), exports2);
     Y(Cs(), exports2);
-    Y(Vi(), exports2);
-    var Il = Vi();
+    Y($i(), exports2);
+    var Fl = $i();
     Object.defineProperty(exports2, "r", { enumerable: true, get: function() {
-      return Il.replace;
+      return Fl.replace;
     } });
-    exports2.types = Nl(Ns());
+    exports2.types = Ml(Ns());
     Y(Cr(), exports2);
     Y(zr(), exports2);
-    var Fl = zr();
+    var Cl = zr();
     Object.defineProperty(exports2, "u", { enumerable: true, get: function() {
-      return Fl.update;
+      return Cl.update;
     } });
     Y(nr(), exports2);
   }
