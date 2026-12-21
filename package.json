@@ -29,11 +29,11 @@
   "dependencies": {
     "@actions/core": "^2.0.3",
     "@actions/github": "^8.0.1",
-    "@alwaysmeticulous/client": "^3.18.0",
-    "@alwaysmeticulous/common": "^3.18.0",
-    "@alwaysmeticulous/remote-replay-launcher": "^3.18.0",
-    "@alwaysmeticulous/replay-orchestrator-launcher": "^3.18.0",
-    "@alwaysmeticulous/sentry": "^3.18.0",
+    "@alwaysmeticulous/client": "^3.19.0",
+    "@alwaysmeticulous/common": "^3.19.0",
+    "@alwaysmeticulous/remote-replay-launcher": "^3.19.0",
+    "@alwaysmeticulous/replay-orchestrator-launcher": "^3.19.0",
+    "@alwaysmeticulous/sentry": "^3.19.0",
     "@sentry/cli": "^2.58.4",
     "@sentry/node": "^10.70.0",
     "lodash.debounce": "^4.0.8",
@@ -45,8 +45,8 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@alwaysmeticulous/api": "^3.18.0",
-    "@alwaysmeticulous/sdk-bundles-api": "^3.18.0",
+    "@alwaysmeticulous/api": "^3.19.0",
+    "@alwaysmeticulous/sdk-bundles-api": "^3.19.0",
     "@eslint/js": "^9.39.5",
     "@types/lodash.debounce": "^4.0.9",
     "@types/luxon": "^3.7.1",
