@@ -24392,9 +24392,9 @@ Support boolean input list: \`true | True | TRUE | false | False | FALSE\``);
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-replay-diff-scope.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-replay-diff-scope.js
 var require_agent_replay_diff_scope = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-replay-diff-scope.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-replay-diff-scope.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.replayDiffScopeParams = void 0;
@@ -24406,9 +24406,9 @@ var require_agent_replay_diff_scope = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/defer.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/defer.js
 var require_defer = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/defer.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/defer.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.defer = defer;
@@ -24688,9 +24688,9 @@ var require_loglevel = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/logger/console-logger.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/logger/console-logger.js
 var require_console_logger = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/logger/console-logger.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/logger/console-logger.js"(exports2) {
     "use strict";
     var __importDefault2 = exports2 && exports2.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
@@ -24773,9 +24773,9 @@ var require_console_logger = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/local-data/local-data.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/local-data/local-data.js
 var require_local_data = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/local-data/local-data.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/local-data/local-data.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.runWithLocalDataDir = exports2.setMeticulousLocalDataDir = exports2.getMeticulousLocalDataDir = void 0;
@@ -24803,11 +24803,11 @@ var require_local_data = __commonJS({
     };
     exports2.getMeticulousLocalDataDir = getMeticulousLocalDataDir;
     var setMeticulousLocalDataDir = (localDataDir) => {
-      const logger = (0, console_logger_1.initLogger)();
-      if (_localDataDir) {
-        logger.warn("Meticulous local data dir has already been set by a prior call to setMeticulousLocalDataDir()");
+      const newLocalDataDir = localDataDir || process.env["METICULOUS_DIR"] || getDefaultLocalDataDir();
+      if (_localDataDir && _localDataDir !== newLocalDataDir) {
+        (0, console_logger_1.initLogger)().warn("Meticulous local data dir has already been set by a prior call to setMeticulousLocalDataDir()");
       }
-      _localDataDir = localDataDir || process.env["METICULOUS_DIR"] || getDefaultLocalDataDir();
+      _localDataDir = newLocalDataDir;
     };
     exports2.setMeticulousLocalDataDir = setMeticulousLocalDataDir;
     var getDefaultLocalDataDir = () => {
@@ -31587,9 +31587,9 @@ var require_luxon = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/local-data/logs.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/local-data/logs.js
 var require_logs = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/local-data/logs.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/local-data/logs.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getLogFile = void 0;
@@ -31606,9 +31606,9 @@ var require_logs = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/logger/debug-logger.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/logger/debug-logger.js
 var require_debug_logger = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/logger/debug-logger.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/logger/debug-logger.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.DebugLogger = void 0;
@@ -31701,9 +31701,9 @@ var require_debug_logger = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/constants.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/constants.js
 var require_constants6 = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/constants.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/constants.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.DEFAULT_SCREENSHOTTING_OPTIONS = exports2.DEFAULT_EXECUTION_OPTIONS = exports2.IS_METICULOUS_SUPER_USER = exports2.BASE_SNIPPETS_URL = void 0;
@@ -31736,9 +31736,9 @@ var require_constants6 = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/version.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/version.utils.js
 var require_version_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/version.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/version.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getMeticulousVersion = void 0;
@@ -31757,9 +31757,9 @@ var require_version_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/commit-sha.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/commit-sha.utils.js
 var require_commit_sha_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/commit-sha.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/commit-sha.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getCommitDate = exports2.getStashCreateSha = exports2.execGitDiff = exports2.RECOMMENDED_GIT_DIFF_COMMAND = exports2.getGitDiffArgs = exports2.getGitDiff = exports2.getUntrackedFiles = exports2.hasUncommittedChanges = exports2.getLocalBaseSha = exports2.getCommitSha = void 0;
@@ -31976,9 +31976,9 @@ var require_commit_sha_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/git-commit-sha.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/git-commit-sha.utils.js
 var require_git_commit_sha_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/git-commit-sha.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/git-commit-sha.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.SENTINEL_COMMIT_SHAS = exports2.EXPERIMENT_TEST_RUN_COMMIT_SHA = exports2.SESSION_SELECTION_TEST_RUN_COMMIT_SHA = exports2.isGitCommitSha = void 0;
@@ -31993,9 +31993,9 @@ var require_git_commit_sha_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/error-code.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/error-code.utils.js
 var require_error_code_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/error-code.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/error-code.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getErrorCode = getErrorCode;
@@ -32020,9 +32020,9 @@ var require_error_code_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/http-retry.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/http-retry.utils.js
 var require_http_retry_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/http-retry.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/http-retry.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.executeWithRetry = exports2.computeRetryDelayMs = exports2.getRetryAfterMs = exports2.defaultShouldRetry = exports2.isLostConnectionError = void 0;
@@ -32148,9 +32148,9 @@ var require_http_retry_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/fetch.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/fetch.utils.js
 var require_fetch_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/fetch.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/fetch.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.meticulousFetch = void 0;
@@ -32273,9 +32273,9 @@ var require_fetch_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/virtual-time-order.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/virtual-time-order.utils.js
 var require_virtual_time_order_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/virtual-time-order.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/virtual-time-order.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getVirtualTimeOrder = void 0;
@@ -32291,9 +32291,9 @@ var require_virtual_time_order_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/zstd-frame-check.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/zstd-frame-check.js
 var require_zstd_frame_check = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/zstd-frame-check.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/zstd-frame-check.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.ZstdFirstFrameFilter = exports2.createZstdSingleFrameCheck = exports2.ZstdFrameWalker = void 0;
@@ -32455,9 +32455,9 @@ var require_zstd_frame_check = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/archive-compression.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/archive-compression.utils.js
 var require_archive_compression_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/archive-compression.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/archive-compression.utils.js"(exports2) {
     "use strict";
     var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -32497,13 +32497,15 @@ var require_archive_compression_utils = __commonJS({
       };
     })();
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.decompressZstd = exports2.createTarArchiveDecompression = exports2.createZstdCompressStream = exports2.isTarArchiveType = exports2.isZstdSupported = void 0;
+    exports2.decompressZstd = exports2.compressZstd = exports2.createTarArchiveDecompression = exports2.createZstdCompressStream = exports2.isTarArchiveType = exports2.isZstdSupported = exports2.hasZstdMagicBytes = void 0;
     var stream_1 = require("stream");
     var zlib = __importStar2(require("zlib"));
     var zstd_frame_check_1 = require_zstd_frame_check();
+    var hasZstdMagicBytes = (bytes) => bytes.length >= 4 && bytes[0] === 40 && bytes[1] === 181 && bytes[2] === 47 && bytes[3] === 253;
+    exports2.hasZstdMagicBytes = hasZstdMagicBytes;
     var getZstdBindings = () => {
       const bindings = zlib;
-      if (typeof bindings.createZstdCompress !== "function" || typeof bindings.createZstdDecompress !== "function" || typeof bindings.zstdDecompress !== "function") {
+      if (typeof bindings.createZstdCompress !== "function" || typeof bindings.createZstdDecompress !== "function" || typeof bindings.zstdCompress !== "function" || typeof bindings.zstdDecompress !== "function") {
         return null;
       }
       return bindings;
@@ -32559,10 +32561,34 @@ var require_archive_compression_utils = __commonJS({
     };
     exports2.createTarArchiveDecompression = createTarArchiveDecompression;
     var createZstdDecompressStream = ({ chunkSize } = {}) => requireZstdBindings().createZstdDecompress(chunkSize != null ? { chunkSize } : {});
-    var decompressZstd = async (input) => {
+    var compressZstd = async (input, { level = 3, checksum = true } = {}) => {
       const bindings = requireZstdBindings();
+      const params = {
+        [bindings.constants.ZSTD_c_compressionLevel]: level,
+        [bindings.constants.ZSTD_c_checksumFlag]: checksum ? 1 : 0
+      };
+      const compressed = await new Promise((resolve, reject) => {
+        bindings.zstdCompress(input, { params, pledgedSrcSize: input.length }, (error2, result) => {
+          if (error2) {
+            reject(error2);
+            return;
+          }
+          resolve(result);
+        });
+      });
+      const filter = new zstd_frame_check_1.ZstdFirstFrameFilter();
+      const firstFrame = filter.push(compressed);
+      filter.assertComplete();
+      return firstFrame;
+    };
+    exports2.compressZstd = compressZstd;
+    var decompressZstd = async (input, options = {}) => {
+      const bindings = requireZstdBindings();
+      const filter = new zstd_frame_check_1.ZstdFirstFrameFilter();
+      const firstFrame = filter.push(input);
+      filter.assertComplete();
       return await new Promise((resolve, reject) => {
-        bindings.zstdDecompress(input, (error2, result) => {
+        bindings.zstdDecompress(firstFrame, options.maxOutputLength != null ? { maxOutputLength: options.maxOutputLength } : {}, (error2, result) => {
           if (error2) {
             reject(error2);
             return;
@@ -32575,18 +32601,24 @@ var require_archive_compression_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-launch-error.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-launch-error.js
 var require_browser_launch_error = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-launch-error.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-launch-error.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getBrowserLaunchStderr = exports2.BrowserLaunchError = void 0;
     var BrowserLaunchError = class extends Error {
       stderr;
       name = "BrowserLaunchError";
+      timedOut;
       constructor(message, stderr, options) {
-        super(message, options);
+        const trimmedStderr = stderr.trim();
+        super(trimmedStderr.length > 0 ? `${message}
+
+stderr:
+${trimmedStderr}` : message, options);
         this.stderr = stderr;
+        this.timedOut = options?.timedOut ?? false;
       }
     };
     exports2.BrowserLaunchError = BrowserLaunchError;
@@ -32602,9 +32634,9 @@ var require_browser_launch_error = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-startup.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-startup.js
 var require_browser_startup = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-startup.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/browser-startup.js"(exports2) {
     "use strict";
     var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -32720,9 +32752,9 @@ var require_browser_startup = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-leftover-helpers.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-leftover-helpers.js
 var require_kill_leftover_helpers = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-leftover-helpers.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-leftover-helpers.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.killLeftoverHelpers = exports2.killLeftoverHelpersWhenBrowserExits = void 0;
@@ -32748,9 +32780,9 @@ var require_kill_leftover_helpers = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-browser-when-this-process-dies.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-browser-when-this-process-dies.js
 var require_kill_browser_when_this_process_dies = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-browser-when-this-process-dies.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/kill-browser-when-this-process-dies.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.killBrowserWhenThisProcessDies = void 0;
@@ -32793,9 +32825,9 @@ var require_kill_browser_when_this_process_dies = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/launch-browser-tied-to-this-process.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/launch-browser-tied-to-this-process.js
 var require_launch_browser_tied_to_this_process = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/launch-browser-tied-to-this-process.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/launch-browser-tied-to-this-process.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.launchBrowserTiedToThisProcess = void 0;
@@ -32804,7 +32836,21 @@ var require_launch_browser_tied_to_this_process = __commonJS({
     var kill_browser_when_this_process_dies_1 = require_kill_browser_when_this_process_dies();
     var kill_leftover_helpers_1 = require_kill_leftover_helpers();
     var DEFAULT_LAUNCH_TIMEOUT_MS = 3e4;
-    var launchBrowserTiedToThisProcess = async (launch, options) => {
+    var DEFAULT_LAUNCH_RETRIES = 2;
+    var launchBrowserTiedToThisProcess = async (launch, options, retryOptions) => {
+      const retries = Math.max(0, retryOptions?.retries ?? DEFAULT_LAUNCH_RETRIES);
+      for (let attempt = 0; ; attempt++) {
+        try {
+          return await launchOnce(launch, options);
+        } catch (error2) {
+          if (attempt >= retries || !isTransientLaunchError(error2, options.signal)) {
+            throw error2;
+          }
+        }
+      }
+    };
+    exports2.launchBrowserTiedToThisProcess = launchBrowserTiedToThisProcess;
+    var launchOnce = async (launch, options) => {
       const usesPort = options.pipe === false || options.debuggingPort !== void 0 || (options.args ?? []).some((arg) => arg.startsWith("--remote-debugging-port"));
       if (!usesPort) {
         return await launchOverPipe(launch, options);
@@ -32813,7 +32859,33 @@ var require_launch_browser_tied_to_this_process = __commonJS({
       (0, kill_browser_when_this_process_dies_1.killBrowserWhenThisProcessDies)(browser.process());
       return browser;
     };
-    exports2.launchBrowserTiedToThisProcess = launchBrowserTiedToThisProcess;
+    var PERMANENT_ERRNO_CODES = /* @__PURE__ */ new Set([
+      "ENOENT",
+      "EACCES",
+      "EISDIR",
+      "ENOTDIR"
+    ]);
+    var isTransientLaunchError = (error2, signal) => {
+      if (signal?.aborted) {
+        return false;
+      }
+      if (error2 instanceof browser_launch_error_1.BrowserLaunchError && error2.timedOut) {
+        return false;
+      }
+      if (error2 instanceof Error && error2.name === "TimeoutError") {
+        return false;
+      }
+      const cause = error2 instanceof Error ? error2.cause : void 0;
+      const code = error2?.code ?? cause?.code;
+      if (code !== void 0 && PERMANENT_ERRNO_CODES.has(code)) {
+        return false;
+      }
+      const message = error2 instanceof Error ? error2.message : String(error2);
+      if (message.includes("Missing X server") || message.includes("cannot write to") || message.includes("already running for")) {
+        return false;
+      }
+      return /Target closed|Failed to launch the browser process|Connection closed/i.test(message);
+    };
     var launchOverPipe = async (launch, options) => {
       const timeoutMs = options.timeout ?? DEFAULT_LAUNCH_TIMEOUT_MS;
       const lifetime = new AbortController();
@@ -32835,7 +32907,10 @@ var require_launch_browser_tied_to_this_process = __commonJS({
         if (stderr === void 0 && !timedOut) {
           throw error2;
         }
-        throw new browser_launch_error_1.BrowserLaunchError(message, stderr ?? "", { cause: error2 });
+        throw new browser_launch_error_1.BrowserLaunchError(message, stderr ?? "", {
+          cause: error2,
+          timedOut
+        });
       } finally {
         clearTimeout(timer);
         startup.stop();
@@ -32854,9 +32929,9 @@ var require_launch_browser_tied_to_this_process = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/index.js
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/index.js
 var require_browser_lifetime = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/index.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/browser-lifetime/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.launchBrowserTiedToThisProcess = exports2.getBrowserLaunchStderr = exports2.BrowserLaunchError = void 0;
@@ -32874,12 +32949,215 @@ var require_browser_lifetime = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/index.js
-var require_dist = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+common@3.18.0/node_modules/@alwaysmeticulous/common/dist/index.js"(exports2) {
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/format-bytes.js
+var require_format_bytes = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/format-bytes.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.launchBrowserTiedToThisProcess = exports2.getBrowserLaunchStderr = exports2.BrowserLaunchError = exports2.ZstdFirstFrameFilter = exports2.isZstdSupported = exports2.isTarArchiveType = exports2.decompressZstd = exports2.createZstdCompressStream = exports2.createTarArchiveDecompression = exports2.getVirtualTimeOrder = exports2.meticulousFetch = exports2.getErrorCode = exports2.computeRetryDelayMs = exports2.getRetryAfterMs = exports2.isLostConnectionError = exports2.defaultShouldRetry = exports2.executeWithRetry = exports2.SENTINEL_COMMIT_SHAS = exports2.EXPERIMENT_TEST_RUN_COMMIT_SHA = exports2.SESSION_SELECTION_TEST_RUN_COMMIT_SHA = exports2.isGitCommitSha = exports2.getStashCreateSha = exports2.RECOMMENDED_GIT_DIFF_COMMAND = exports2.execGitDiff = exports2.getGitDiffArgs = exports2.getGitDiff = exports2.getUntrackedFiles = exports2.hasUncommittedChanges = exports2.getLocalBaseSha = exports2.getCommitDate = exports2.getCommitSha = exports2.getMeticulousVersion = exports2.IS_METICULOUS_SUPER_USER = exports2.BASE_SNIPPETS_URL = exports2.DEFAULT_SCREENSHOTTING_OPTIONS = exports2.DEFAULT_EXECUTION_OPTIONS = exports2.DebugLogger = exports2.setLogLevel = exports2.routeLogsToStderr = exports2.logProgress = exports2.logNotice = exports2.initLogger = exports2.METICULOUS_LOGGER_NAME = exports2.setMeticulousLocalDataDir = exports2.runWithLocalDataDir = exports2.getMeticulousLocalDataDir = exports2.defer = void 0;
+    exports2.formatBytes = void 0;
+    var BYTE_UNITS = ["B", "KB", "MB", "GB"];
+    var formatBytes = (bytes) => {
+      if (bytes < 1024) {
+        return `${bytes} B`;
+      }
+      let value = bytes / 1024;
+      let unitIndex = 1;
+      while (value >= 1024 && unitIndex < BYTE_UNITS.length - 1) {
+        value /= 1024;
+        unitIndex += 1;
+      }
+      return `${value.toFixed(1)} ${BYTE_UNITS[unitIndex]}`;
+    };
+    exports2.formatBytes = formatBytes;
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/json.utils.js
+var require_json_utils = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/json.utils.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.parseJsonObject = exports2.serializeJson = void 0;
+    var serializeJson = (value) => JSON.stringify(value, null, 2) ?? "null";
+    exports2.serializeJson = serializeJson;
+    var parseJsonObject = (text) => {
+      if (text == null || text === "") {
+        return null;
+      }
+      try {
+        const parsed = JSON.parse(text);
+        return typeof parsed === "object" && parsed !== null && !Array.isArray(parsed) ? parsed : null;
+      } catch {
+        return null;
+      }
+    };
+    exports2.parseJsonObject = parseJsonObject;
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/map-with-concurrency.js
+var require_map_with_concurrency = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/map-with-concurrency.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.mapWithConcurrency = void 0;
+    var mapWithConcurrency = async (items, concurrency, fn) => {
+      const results = new Array(items.length);
+      let nextIndex = 0;
+      const worker = async () => {
+        while (nextIndex < items.length) {
+          const index = nextIndex++;
+          results[index] = await fn(items[index], index);
+        }
+      };
+      const workerCount = Math.min(Math.max(1, concurrency), items.length);
+      await Promise.all(Array.from({ length: workerCount }, worker));
+      return results;
+    };
+    exports2.mapWithConcurrency = mapWithConcurrency;
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/origin-of.js
+var require_origin_of = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/origin-of.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.originOf = void 0;
+    var originOf = (url) => {
+      if (url == null) {
+        return null;
+      }
+      try {
+        return new URL(url).origin;
+      } catch {
+        return null;
+      }
+    };
+    exports2.originOf = originOf;
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/percentile.js
+var require_percentile = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/percentile.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.interpolatedPercentile = exports2.percentile = void 0;
+    var percentile = (values, fraction) => {
+      if (values.length === 0) {
+        return null;
+      }
+      const sorted = [...values].sort((a, b) => a - b);
+      const index = Math.min(sorted.length - 1, Math.max(0, Math.ceil(fraction * sorted.length) - 1));
+      return sorted[index];
+    };
+    exports2.percentile = percentile;
+    var interpolatedPercentile = (values, fraction) => {
+      if (values.length === 0) {
+        return null;
+      }
+      const sorted = [...values].sort((a, b) => a - b);
+      if (sorted.length === 1) {
+        return sorted[0];
+      }
+      const clamped = Math.min(1, Math.max(0, fraction));
+      const rank = clamped * (sorted.length - 1);
+      const lo = Math.floor(rank);
+      const hi = Math.ceil(rank);
+      if (lo === hi) {
+        return sorted[lo];
+      }
+      const weight = rank - lo;
+      return sorted[lo] + (sorted[hi] - sorted[lo]) * weight;
+    };
+    exports2.interpolatedPercentile = interpolatedPercentile;
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/with-timeout.js
+var require_with_timeout = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/with-timeout.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.withTimeout = void 0;
+    var withTimeout = (promise, timeoutMs, message, options) => {
+      return new Promise((resolve, reject) => {
+        let settled = false;
+        const timer = setTimeout(() => {
+          if (settled) {
+            return;
+          }
+          settled = true;
+          reject(typeof message === "function" ? message() : new Error(message));
+        }, Math.max(0, timeoutMs));
+        if (options?.unref) {
+          timer.unref?.();
+        }
+        promise.then((value) => {
+          if (settled) {
+            return;
+          }
+          settled = true;
+          clearTimeout(timer);
+          resolve(value);
+        }, (error2) => {
+          if (settled) {
+            return;
+          }
+          settled = true;
+          clearTimeout(timer);
+          reject(error2 instanceof Error ? error2 : new Error(String(error2)));
+        });
+      });
+    };
+    exports2.withTimeout = withTimeout;
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/primitives.js
+var require_primitives = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/primitives.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.withTimeout = exports2.percentile = exports2.interpolatedPercentile = exports2.originOf = exports2.mapWithConcurrency = exports2.parseJsonObject = exports2.formatBytes = void 0;
+    var format_bytes_1 = require_format_bytes();
+    Object.defineProperty(exports2, "formatBytes", { enumerable: true, get: function() {
+      return format_bytes_1.formatBytes;
+    } });
+    var json_utils_1 = require_json_utils();
+    Object.defineProperty(exports2, "parseJsonObject", { enumerable: true, get: function() {
+      return json_utils_1.parseJsonObject;
+    } });
+    var map_with_concurrency_1 = require_map_with_concurrency();
+    Object.defineProperty(exports2, "mapWithConcurrency", { enumerable: true, get: function() {
+      return map_with_concurrency_1.mapWithConcurrency;
+    } });
+    var origin_of_1 = require_origin_of();
+    Object.defineProperty(exports2, "originOf", { enumerable: true, get: function() {
+      return origin_of_1.originOf;
+    } });
+    var percentile_1 = require_percentile();
+    Object.defineProperty(exports2, "interpolatedPercentile", { enumerable: true, get: function() {
+      return percentile_1.interpolatedPercentile;
+    } });
+    Object.defineProperty(exports2, "percentile", { enumerable: true, get: function() {
+      return percentile_1.percentile;
+    } });
+    var with_timeout_1 = require_with_timeout();
+    Object.defineProperty(exports2, "withTimeout", { enumerable: true, get: function() {
+      return with_timeout_1.withTimeout;
+    } });
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/index.js
+var require_dist = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+common@3.19.0/node_modules/@alwaysmeticulous/common/dist/index.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.formatBytes = exports2.launchBrowserTiedToThisProcess = exports2.getBrowserLaunchStderr = exports2.BrowserLaunchError = exports2.ZstdFirstFrameFilter = exports2.isZstdSupported = exports2.isTarArchiveType = exports2.hasZstdMagicBytes = exports2.decompressZstd = exports2.createZstdCompressStream = exports2.createTarArchiveDecompression = exports2.compressZstd = exports2.getVirtualTimeOrder = exports2.meticulousFetch = exports2.getErrorCode = exports2.computeRetryDelayMs = exports2.getRetryAfterMs = exports2.isLostConnectionError = exports2.defaultShouldRetry = exports2.executeWithRetry = exports2.SENTINEL_COMMIT_SHAS = exports2.EXPERIMENT_TEST_RUN_COMMIT_SHA = exports2.SESSION_SELECTION_TEST_RUN_COMMIT_SHA = exports2.isGitCommitSha = exports2.getStashCreateSha = exports2.RECOMMENDED_GIT_DIFF_COMMAND = exports2.execGitDiff = exports2.getGitDiffArgs = exports2.getGitDiff = exports2.getUntrackedFiles = exports2.hasUncommittedChanges = exports2.getLocalBaseSha = exports2.getCommitDate = exports2.getCommitSha = exports2.getMeticulousVersion = exports2.IS_METICULOUS_SUPER_USER = exports2.BASE_SNIPPETS_URL = exports2.DEFAULT_SCREENSHOTTING_OPTIONS = exports2.DEFAULT_EXECUTION_OPTIONS = exports2.DebugLogger = exports2.setLogLevel = exports2.routeLogsToStderr = exports2.logProgress = exports2.logNotice = exports2.initLogger = exports2.METICULOUS_LOGGER_NAME = exports2.setMeticulousLocalDataDir = exports2.runWithLocalDataDir = exports2.getMeticulousLocalDataDir = exports2.defer = void 0;
+    exports2.withTimeout = exports2.percentile = exports2.parseJsonObject = exports2.originOf = exports2.mapWithConcurrency = exports2.interpolatedPercentile = void 0;
     var defer_1 = require_defer();
     Object.defineProperty(exports2, "defer", { enumerable: true, get: function() {
       return defer_1.defer;
@@ -33007,6 +33285,9 @@ var require_dist = __commonJS({
       return virtual_time_order_utils_1.getVirtualTimeOrder;
     } });
     var archive_compression_utils_1 = require_archive_compression_utils();
+    Object.defineProperty(exports2, "compressZstd", { enumerable: true, get: function() {
+      return archive_compression_utils_1.compressZstd;
+    } });
     Object.defineProperty(exports2, "createTarArchiveDecompression", { enumerable: true, get: function() {
       return archive_compression_utils_1.createTarArchiveDecompression;
     } });
@@ -33015,6 +33296,9 @@ var require_dist = __commonJS({
     } });
     Object.defineProperty(exports2, "decompressZstd", { enumerable: true, get: function() {
       return archive_compression_utils_1.decompressZstd;
+    } });
+    Object.defineProperty(exports2, "hasZstdMagicBytes", { enumerable: true, get: function() {
+      return archive_compression_utils_1.hasZstdMagicBytes;
     } });
     Object.defineProperty(exports2, "isTarArchiveType", { enumerable: true, get: function() {
       return archive_compression_utils_1.isTarArchiveType;
@@ -33036,12 +33320,34 @@ var require_dist = __commonJS({
     Object.defineProperty(exports2, "launchBrowserTiedToThisProcess", { enumerable: true, get: function() {
       return browser_lifetime_1.launchBrowserTiedToThisProcess;
     } });
+    var primitives_1 = require_primitives();
+    Object.defineProperty(exports2, "formatBytes", { enumerable: true, get: function() {
+      return primitives_1.formatBytes;
+    } });
+    Object.defineProperty(exports2, "interpolatedPercentile", { enumerable: true, get: function() {
+      return primitives_1.interpolatedPercentile;
+    } });
+    Object.defineProperty(exports2, "mapWithConcurrency", { enumerable: true, get: function() {
+      return primitives_1.mapWithConcurrency;
+    } });
+    Object.defineProperty(exports2, "originOf", { enumerable: true, get: function() {
+      return primitives_1.originOf;
+    } });
+    Object.defineProperty(exports2, "parseJsonObject", { enumerable: true, get: function() {
+      return primitives_1.parseJsonObject;
+    } });
+    Object.defineProperty(exports2, "percentile", { enumerable: true, get: function() {
+      return primitives_1.percentile;
+    } });
+    Object.defineProperty(exports2, "withTimeout", { enumerable: true, get: function() {
+      return primitives_1.withTimeout;
+    } });
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-token-store.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-token-store.js
 var require_oauth_token_store = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-token-store.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-token-store.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.clearOAuthTokens = exports2.storeOAuthTokens = exports2.getStoredOAuthTokens = void 0;
@@ -33089,9 +33395,9 @@ var require_oauth_token_store = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-utils.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-utils.js
 var require_oauth_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.parseOAuthErrorBody = exports2.isJwtExpired = exports2.getJwtClaims = exports2.isOAuthJwt = void 0;
@@ -33148,9 +33454,9 @@ var require_oauth_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/explain-missing-api-token.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/explain-missing-api-token.js
 var require_explain_missing_api_token = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/explain-missing-api-token.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/explain-missing-api-token.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.explainMissingApiToken = void 0;
@@ -33172,9 +33478,9 @@ var require_explain_missing_api_token = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/fetch-error-message.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/fetch-error-message.js
 var require_fetch_error_message = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/fetch-error-message.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/fetch-error-message.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.describeFetchError = void 0;
@@ -33224,9 +33530,9 @@ ${requestAndResponse}` : errorMessage;
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/missing-credentials.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/missing-credentials.js
 var require_missing_credentials = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/missing-credentials.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/missing-credentials.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.buildMissingCredentialsMessage = exports2.isMissingCredentialsError = exports2.MissingCredentialsError = exports2.MISSING_AUTH_GUIDANCE = void 0;
@@ -33311,9 +33617,9 @@ var require_missing_credentials = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/rejected-credentials.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/rejected-credentials.js
 var require_rejected_credentials = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/rejected-credentials.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/rejected-credentials.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.credentialKindOf = exports2.isRejectedCredentialsError = exports2.RejectedCredentialsError = void 0;
@@ -33347,9 +33653,9 @@ var require_rejected_credentials = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/errors.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/errors.js
 var require_errors2 = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/errors.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/errors.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.maybeTagRejectedCredentialsError = exports2.maybeEnrichMissingAuthFetchError = exports2.maybeEnrichFetchError = exports2.isAuthFailureStatus = exports2.isFetchError = void 0;
@@ -33413,9 +33719,9 @@ var require_errors2 = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent.api.js
 var require_agent_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getStructuredSessionData = exports2.getTimelineEventDiff = exports2.getTimelineEvent = exports2.getReplayTimeline = exports2.getTimelineDiff = exports2.getScreenshotUrls = exports2.getReplayDiffJsCoverage = exports2.getReplayJsCoverage = exports2.getProjectJsCoverageSummary = exports2.getTestRunJsCoverageSummary = exports2.getProjectJsCoverage = exports2.getTestRunJsCoverage = exports2.promoteSessions = exports2.completeBaseRun = exports2.TEST_RUN_PROJECT_MISMATCH_REASON = exports2.assertTestRunInProject = exports2.getTestRunForPullRequest = exports2.getTestRunForCommit = exports2.setAgentCurrentProject = exports2.getAgentCurrentProject = exports2.getAgentProjects = exports2.getAgentWhoami = exports2.getScreenshotDomDiff = exports2.getTestRunDiffsSummaryCounts = exports2.replyToDiffComment = exports2.createDiffComment = exports2.reviewDiffs = exports2.ignoreDiff = exports2.approveDiff = exports2.rejectDiff = exports2.getDiffComments = exports2.getTestRunDiffsSummary = exports2.submitAgentFeedback = exports2.trackAgentFeatureUsage = exports2.TIMELINE_DISPLAY_KINDS = exports2.MAX_TIMELINE_LIMIT = exports2.TIMELINE_DIFF_CLIENT_VERSION = exports2.IMAGE_URLS_CLIENT_VERSION = exports2.getTestRunJsCoverageDiff = exports2.COVERAGE_ORDER_BY_FIELDS = exports2.shouldDefaultToExecutedRanges = exports2.REPLAY_JS_COVERAGE_CLIENT_VERSION = exports2.REPLAY_DIFF_JS_COVERAGE_DIFF_CLIENT_VERSION = exports2.DIFFS_SUMMARY_COUNTS_CLIENT_VERSION = exports2.TESTRUN_COVERAGE_AGGREGATE_CLIENT_VERSION = exports2.TESTRUN_JS_COVERAGE_CLIENT_VERSION = exports2.isTestRunProcessingResponse = exports2.DIFFS_SUMMARY_CLIENT_VERSION = exports2.getTestRunCheckAvailableIds = exports2.getTestRunCheckReport = void 0;
@@ -34105,9 +34411,9 @@ var require_agent_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-stats.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-stats.api.js
 var require_agent_stats_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-stats.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-stats.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getTestRunEventStats = exports2.getProjectDailyStats = exports2.getTestRunStats = void 0;
@@ -34156,9 +34462,9 @@ var require_agent_stats_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-check-reviews.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-check-reviews.api.js
 var require_agent_check_reviews_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-check-reviews.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-check-reviews.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getCheckComments = exports2.ignoreCheck = void 0;
@@ -34191,9 +34497,9 @@ var require_agent_check_reviews_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm.api.js
 var require_agent_swarm_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getAgentSwarmRunCase = exports2.getAgentSwarmRun = exports2.isAgentSwarmRunProcessingResponse = exports2.getAgentSwarmSetupBlockers = exports2.getAgentSwarmRuns = exports2.AGENT_SWARM_RUN_CLIENT_VERSION = void 0;
@@ -34255,9 +34561,9 @@ var require_agent_swarm_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-runs.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-runs.api.js
 var require_agent_test_runs_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-runs.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-runs.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getTestRuns = void 0;
@@ -34309,9 +34615,9 @@ var require_agent_test_runs_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-run-replays.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-run-replays.api.js
 var require_agent_test_run_replays_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-run-replays.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-test-run-replays.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getTestRunReplays = exports2.MAX_TEST_RUN_REPLAYS_LIMIT = exports2.DEFAULT_TEST_RUN_REPLAYS_LIMIT = void 0;
@@ -34335,23 +34641,25 @@ var require_agent_test_run_replays_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.types.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.types.js
 var require_agent_screenshot_dom_types = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.types.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.types.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION = exports2.MAX_SCREENSHOT_DOM_VALUE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LINE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LIMIT = exports2.DEFAULT_SCREENSHOT_DOM_LIMIT = void 0;
+    exports2.SCREENSHOT_DOM_DIFF_CHANGE_IDS_CLIENT_VERSION = exports2.SCREENSHOT_DOM_DIFF_FOLDED_CLIENT_VERSION = exports2.SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION = exports2.MAX_SCREENSHOT_DOM_VALUE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LINE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LIMIT = exports2.DEFAULT_SCREENSHOT_DOM_LIMIT = void 0;
     exports2.DEFAULT_SCREENSHOT_DOM_LIMIT = 100;
     exports2.MAX_SCREENSHOT_DOM_LIMIT = 1e3;
     exports2.MAX_SCREENSHOT_DOM_LINE_LENGTH = 2e3;
     exports2.MAX_SCREENSHOT_DOM_VALUE_LENGTH = 1e3;
     exports2.SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION = 2;
+    exports2.SCREENSHOT_DOM_DIFF_FOLDED_CLIENT_VERSION = 3;
+    exports2.SCREENSHOT_DOM_DIFF_CHANGE_IDS_CLIENT_VERSION = 4;
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.api.js
 var require_agent_screenshot_dom_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getScreenshotDomDiffText = exports2.getScreenshotDom = void 0;
@@ -34374,9 +34682,12 @@ var require_agent_screenshot_dom_api = __commonJS({
         ...pagedPathParams(options),
         ...(0, agent_replay_diff_scope_1.replayDiffScopeParams)(options)
       };
-      params.clientVersion = String(agent_screenshot_dom_types_1.SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION);
+      params.clientVersion = String(agent_screenshot_dom_types_1.SCREENSHOT_DOM_DIFF_CHANGE_IDS_CLIENT_VERSION);
       if (options.context != null) {
         params.context = String(options.context);
+      }
+      if (options.domDiffId != null) {
+        params.domDiffId = String(options.domDiffId);
       }
       const { data } = await client.get(`agent/replay-diffs/${replayDiffId}/screenshots/${encodeURIComponent(screenshotName)}/dom-diff`, { params }).catch((error2) => {
         throw (0, errors_1.maybeEnrichFetchError)(error2);
@@ -34400,9 +34711,9 @@ var require_agent_screenshot_dom_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.utils.js
 var require_agent_screenshot_dom_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-screenshot-dom.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.parseNthChildPath = void 0;
@@ -34423,9 +34734,9 @@ var require_agent_screenshot_dom_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/github-cloud-replay.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/github-cloud-replay.api.js
 var require_github_cloud_replay_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/github-cloud-replay.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/github-cloud-replay.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.takeBaseWorkflowDispatchLease = exports2.getGitHubCloudReplayBaseTestRun = void 0;
@@ -34453,9 +34764,9 @@ var require_github_cloud_replay_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-traces.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-traces.api.js
 var require_agent_traces_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-traces.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-traces.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.completeAgentTraceUpload = exports2.requestAgentTraceUpload = void 0;
@@ -61529,9 +61840,9 @@ var require_dist12 = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/get-proxy-agent.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/get-proxy-agent.js
 var require_get_proxy_agent = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/get-proxy-agent.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/get-proxy-agent.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getProxyAgent = void 0;
@@ -61547,9 +61858,9 @@ var require_get_proxy_agent = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/retry-transient-upload-errors.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/retry-transient-upload-errors.js
 var require_retry_transient_upload_errors = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/retry-transient-upload-errors.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/retry-transient-upload-errors.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.retryTransientUploadErrors = exports2.isTransientUploadError = exports2.UploadError = void 0;
@@ -61621,9 +61932,9 @@ ${responseBody}`);
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/send-to-signed-url.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/send-to-signed-url.js
 var require_send_to_signed_url = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/send-to-signed-url.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/send-to-signed-url.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.sendToSignedUrl = void 0;
@@ -61657,9 +61968,9 @@ var require_send_to_signed_url = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/put-buffer-to-signed-url.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/put-buffer-to-signed-url.js
 var require_put_buffer_to_signed_url = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/put-buffer-to-signed-url.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/put-buffer-to-signed-url.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.putBufferToSignedUrl = void 0;
@@ -61679,9 +61990,9 @@ var require_put_buffer_to_signed_url = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/upload-agent-trace.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/upload-agent-trace.js
 var require_upload_agent_trace = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/upload-agent-trace.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/upload-agent-trace.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.uploadAgentTrace = void 0;
@@ -61724,9 +62035,9 @@ var require_upload_agent_trace = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/oauth.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/oauth.api.js
 var require_oauth_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/oauth.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/oauth.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.clearOAuthDefaultProject = exports2.setOAuthDefaultProject = exports2.getOAuthDefaultProject = exports2.getOAuthProjects = exports2.getWhoami = void 0;
@@ -61759,9 +62070,9 @@ var require_oauth_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/self-onboard.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/self-onboard.api.js
 var require_self_onboard_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/self-onboard.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/self-onboard.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.toSelfOnboardError = exports2.selfOnboard = exports2.SelfOnboardError = void 0;
@@ -61814,6 +62125,7 @@ var require_self_onboard_api = __commonJS({
           return new SelfOnboardError("forbidden", serverMessage ?? "Meticulous refused to create a trial project for this account.", status);
         case 404:
           return new SelfOnboardError("unsupported", "This Meticulous backend does not support self-onboarding yet.", status);
+        case void 0:
         default: {
           const enriched = (0, errors_1.maybeEnrichFetchError)(error2);
           return new SelfOnboardError("unknown", enriched instanceof Error ? enriched.message : String(enriched), status);
@@ -61844,9 +62156,9 @@ var require_self_onboard_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/project.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/project.api.js
 var require_project_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/project.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/project.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.requestSourceCodeUploadUrl = exports2.getSourceArchiveUrl = exports2.getRepoUrl = exports2.getProject = void 0;
@@ -61894,9 +62206,9 @@ var require_project_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/crawler.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/crawler.api.js
 var require_crawler_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/crawler.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/crawler.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.createCrawlerTestRun = void 0;
@@ -61921,12 +62233,13 @@ var require_crawler_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/replay.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/replay.api.js
 var require_replay_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/replay.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/replay.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getReplayV3DownloadUrls = exports2.getReplayDownloadUrl = exports2.getReplay = void 0;
+    var common_1 = require_dist();
     var errors_1 = require_errors2();
     var getReplay = async (client, replayId) => {
       const { data } = await client.get(`replays/${replayId}`).catch((error2) => {
@@ -61962,6 +62275,12 @@ var require_replay_api = __commonJS({
       if (options?.includeChromeDiagnostics === true) {
         params["includeChromeDiagnostics"] = "true";
       }
+      if (options?.supportsZstdScreenshotsMetadata === true) {
+        params["supportsZstdScreenshotsMetadata"] = "true";
+      }
+      if ((0, common_1.isZstdSupported)()) {
+        params["supportsZstd"] = "true";
+      }
       const { data } = await client.get(`replays/${replayId}/download-urls`, {
         params
       }).catch((error2) => {
@@ -61976,14 +62295,40 @@ var require_replay_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/session.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/session.api.js
 var require_session_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/session.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/session.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.postSessionIdNotification = exports2.getRecordingCommandId = exports2.getBackendReplayEnv = exports2.getRecordedSessionData = exports2.getRecordedSession = void 0;
+    var node_util_1 = require("node:util");
+    var node_zlib_1 = require("node:zlib");
     var common_1 = require_dist();
     var errors_1 = require_errors2();
+    var gunzipAsync = (0, node_util_1.promisify)(node_zlib_1.gunzip);
+    var DIRECT_S3_SESSION_DATA_ENV_VAR = "METICULOUS_DIRECT_S3_SESSION_DATA";
+    var DIRECT_S3_REQUEST_HEADER = "x-meticulous-direct-s3";
+    var PRESIGNED_S3_URL_RESPONSE_HEADER = "x-meticulous-presigned-s3-url";
+    var PRESIGNED_S3_FETCH_TIMEOUT_MS = 6e4;
+    var ZSTD_MAGIC = [40, 181, 47, 253];
+    var GZIP_MAGIC = [31, 139];
+    var hasMagicBytes = (bytes, magic) => bytes.length >= magic.length && magic.every((byte, idx) => bytes[idx] === byte);
+    var decodePresignedSessionDataBytes = async (rawBytes) => {
+      const decodedBytes = hasMagicBytes(rawBytes, ZSTD_MAGIC) ? await (0, common_1.decompressZstd)(rawBytes) : hasMagicBytes(rawBytes, GZIP_MAGIC) ? await gunzipAsync(rawBytes) : rawBytes;
+      return JSON.parse(decodedBytes.toString("utf8"));
+    };
+    var fetchSessionDataFromPresignedUrl = async (presignedUrl) => {
+      const response = await (0, common_1.meticulousFetch)(presignedUrl, {
+        method: "GET",
+        signal: AbortSignal.timeout(PRESIGNED_S3_FETCH_TIMEOUT_MS)
+      });
+      if (!response.ok) {
+        await response.body?.cancel().catch(() => void 0);
+        throw new Error(`S3 presigned GET failed with HTTP ${response.status}: ${response.statusText}`);
+      }
+      const rawBytes = Buffer.from(await response.arrayBuffer());
+      return decodePresignedSessionDataBytes(rawBytes);
+    };
     var getRecordedSession = async (client, sessionId) => {
       const { data } = await client.get(`sessions/${sessionId}`).catch((error2) => {
         if ((0, errors_1.isFetchError)(error2) && error2.response?.status === 404) {
@@ -61994,7 +62339,7 @@ var require_session_api = __commonJS({
       return data;
     };
     exports2.getRecordedSession = getRecordedSession;
-    var getRecordedSessionData = async (client, sessionId, fields) => {
+    var fetchSessionDataFromBackend = async (client, sessionId, fields) => {
       const { data } = await client.get(`sessions/${sessionId}/data`, {
         ...(0, common_1.isZstdSupported)() ? { headers: { "accept-encoding": "zstd, gzip, deflate" } } : {},
         ...fields?.length ? { params: { fields: fields.join(",") } } : {}
@@ -62005,6 +62350,33 @@ var require_session_api = __commonJS({
         throw (0, errors_1.maybeEnrichFetchError)(error2);
       });
       return data;
+    };
+    var getRecordedSessionData = async (client, sessionId, fields) => {
+      const shouldAttemptDirectS3 = !fields?.length && process.env[DIRECT_S3_SESSION_DATA_ENV_VAR] === "true" && (0, common_1.isZstdSupported)();
+      if (!shouldAttemptDirectS3) {
+        return fetchSessionDataFromBackend(client, sessionId, fields);
+      }
+      const response = await client.get(`sessions/${sessionId}/data`, {
+        headers: {
+          "accept-encoding": "zstd, gzip, deflate",
+          [DIRECT_S3_REQUEST_HEADER]: "1"
+        }
+      }).catch((error2) => {
+        if ((0, errors_1.isFetchError)(error2) && error2.response?.status === 404) {
+          return { data: null, headers: {} };
+        }
+        throw (0, errors_1.maybeEnrichFetchError)(error2);
+      });
+      const isPresignedS3Response = response.headers?.[PRESIGNED_S3_URL_RESPONSE_HEADER] === "1" && typeof response.data?.url === "string";
+      if (!isPresignedS3Response) {
+        return response.data;
+      }
+      try {
+        return await fetchSessionDataFromPresignedUrl(response.data.url);
+      } catch (error2) {
+        (0, common_1.initLogger)().warn(`Direct S3 presigned session data fetch failed for session ${sessionId}; falling back to backend: ${error2 instanceof Error ? error2.message : String(error2)}`);
+        return fetchSessionDataFromBackend(client, sessionId, fields);
+      }
     };
     exports2.getRecordedSessionData = getRecordedSessionData;
     var getBackendReplayEnv = async ({ client, sessionId }) => {
@@ -62030,9 +62402,9 @@ var require_session_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/replay-diff.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/replay-diff.api.js
 var require_replay_diff_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/replay-diff.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/replay-diff.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getReplayDiff = void 0;
@@ -62050,9 +62422,9 @@ var require_replay_diff_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/source-code.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/source-code.api.js
 var require_source_code_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/source-code.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/source-code.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getPrDescriptionForTestRun = exports2.getPrDiffForTestRun = exports2.getPrDiff = void 0;
@@ -62074,9 +62446,9 @@ var require_source_code_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/test-run-status-client-version.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/test-run-status-client-version.js
 var require_test_run_status_client_version = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/test-run-status-client-version.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/test-run-status-client-version.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.TEST_RUN_STATUS_CLIENT_VERSION = void 0;
@@ -62084,9 +62456,9 @@ var require_test_run_status_client_version = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.api.js
 var require_test_run_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.emitTelemetry = exports2.getTestRunCoverageLcov = exports2.getTestRunReplayDiffs = exports2.searchTestRuns = exports2.getLatestTestRunResults = exports2.getTestRunData = exports2.markTestRunExpectsCustomChecks = exports2.getTestRunNetworkPatchingResult = exports2.getTestRun = void 0;
@@ -62196,9 +62568,9 @@ var require_test_run_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/deployment-lock.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/deployment-lock.api.js
 var require_deployment_lock_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/deployment-lock.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/deployment-lock.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getIsLocked = void 0;
@@ -62215,9 +62587,9 @@ var require_deployment_lock_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/commit-label.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/commit-label.api.js
 var require_commit_label_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/commit-label.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/commit-label.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.labelCommit = exports2.COMMIT_LABEL_TYPES = void 0;
@@ -62233,9 +62605,9 @@ var require_commit_label_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.constants.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.constants.js
 var require_test_run_constants = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.constants.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/test-run.constants.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.IN_PROGRESS_TEST_RUN_STATUS = void 0;
@@ -62248,9 +62620,9 @@ var require_test_run_constants = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent.constants.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent.constants.js
 var require_agent_constants = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent.constants.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent.constants.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.REPORT_FLAKE_DESCRIPTION = exports2.IGNORE_DIFF_CRITERIA = exports2.MAX_AGENT_DIFF_DECISION_BATCH_SIZE = exports2.MAX_AGENT_DIFF_COMMENT_TEXT_LENGTH = void 0;
@@ -62261,19 +62633,19 @@ var require_agent_constants = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/version.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/version.js
 var require_version = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/version.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/version.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.VERSION = void 0;
-    exports2.VERSION = "3.18.0";
+    exports2.VERSION = "3.19.0";
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/http-request.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/http-request.js
 var require_http_request = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/http-request.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/http-request.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.makeRequest = exports2.getApiUrl = exports2.declareClientAppInfo = exports2.buildUserAgent = exports2.describeRuntime = void 0;
@@ -62435,9 +62807,9 @@ var require_http_request = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/ci-oidc.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/ci-oidc.api.js
 var require_ci_oidc_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/ci-oidc.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/ci-oidc.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.exchangeCiOidcToken = exports2.CI_OIDC_DEFAULT_AUDIENCE = void 0;
@@ -62493,9 +62865,9 @@ var require_ci_oidc_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/ci-oidc/ci-oidc-auth.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/ci-oidc/ci-oidc-auth.js
 var require_ci_oidc_auth = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/ci-oidc/ci-oidc-auth.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/ci-oidc/ci-oidc-auth.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.hasGitHubActionsOidcEnv = exports2.hasCiOidcEnv = exports2.requestGitHubActionsOidcToken = exports2.resolveCiOidcAccessToken = exports2.clearCiOidcTokenCache = exports2.resolveCachedCiOidcTokenForAuth = void 0;
@@ -62673,9 +63045,9 @@ var require_ci_oidc_auth = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-constants.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-constants.js
 var require_oauth_constants = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-constants.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-constants.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getWebappBaseUrl = exports2.getRevocationEndpoint = exports2.getDeviceAuthorizationEndpoint = exports2.getTokenEndpoint = exports2.OAUTH_SCOPES = exports2.CLI_CLIENT_ID = exports2.KEYCLOAK_ISSUER_URL = void 0;
@@ -62734,9 +63106,9 @@ var require_oauth_constants = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.utils.js
 var require_oauth_refresh_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.describeRequestError = exports2.parseTokenResponse = exports2.classifyErrorResponse = exports2.isUnexpired = exports2.isFresh = exports2.nowSeconds = void 0;
@@ -62800,9 +63172,9 @@ var require_oauth_refresh_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.js
 var require_oauth_refresh = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-refresh.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.resolveOAuthAccessToken = exports2.getValidAccessToken = void 0;
@@ -62926,9 +63298,9 @@ var require_oauth_refresh = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api-token.utils.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api-token.utils.js
 var require_api_token_utils = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api-token.utils.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api-token.utils.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.resolveAuthToken = exports2.getAuthToken = exports2.getApiToken = exports2.readFileBasedToken = void 0;
@@ -63019,9 +63391,9 @@ var require_api_token_utils = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-callback-server.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-callback-server.js
 var require_oauth_callback_server = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-callback-server.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-callback-server.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.startCallbackServer = void 0;
@@ -63121,9 +63493,9 @@ ${showAgentSetup ? AGENT_SETUP_SECTION : ""}
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-pkce.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-pkce.js
 var require_oauth_pkce = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-pkce.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-pkce.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.generateState = exports2.generateCodeChallenge = exports2.generateCodeVerifier = void 0;
@@ -63143,9 +63515,9 @@ var require_oauth_pkce = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-login.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-login.js
 var require_oauth_login = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-login.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-login.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.buildAuthorizationUrl = exports2.performOAuthLogin = exports2.CLI_LOGIN_INTENT_ONBOARD = void 0;
@@ -63246,9 +63618,9 @@ ${authUrl}`);
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/legacy-project-migration.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/legacy-project-migration.js
 var require_legacy_project_migration = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/legacy-project-migration.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/legacy-project-migration.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.migrateLegacySelectedProjectIfPresent = void 0;
@@ -63299,9 +63671,9 @@ var require_legacy_project_migration = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/client.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/client.js
 var require_client2 = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/client.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/client.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.createClientWithOAuth = exports2.resolveApiTokenWithOAuth = exports2.isInteractiveContext = exports2.createClient = exports2.buildClient = exports2.makeRequest = exports2.describeRuntime = exports2.declareClientAppInfo = exports2.buildUserAgent = void 0;
@@ -63429,9 +63801,9 @@ var require_client2 = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-device-login.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-device-login.js
 var require_oauth_device_login = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-device-login.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-device-login.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.performDeviceLogin = void 0;
@@ -63574,9 +63946,9 @@ var require_oauth_device_login = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-revoke.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-revoke.js
 var require_oauth_revoke = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-revoke.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/oauth-revoke.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.revokeOAuthRefreshToken = void 0;
@@ -63632,9 +64004,9 @@ var require_oauth_revoke = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/default-project.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/default-project.js
 var require_default_project = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/oauth/default-project.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/oauth/default-project.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.resolveDefaultProjectId = void 0;
@@ -63649,9 +64021,9 @@ var require_default_project = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/opaque-id.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/opaque-id.js
 var require_opaque_id = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/opaque-id.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/opaque-id.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.assertOpaqueId = exports2.isOpaqueId = void 0;
@@ -63668,9 +64040,9 @@ var require_opaque_id = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/put-file-to-signed-url.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/put-file-to-signed-url.js
 var require_put_file_to_signed_url = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/utils/put-file-to-signed-url.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/utils/put-file-to-signed-url.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.putFileToSignedUrl = void 0;
@@ -63690,12 +64062,12 @@ var require_put_file_to_signed_url = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/project-deployments.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/project-deployments.api.js
 var require_project_deployments_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/project-deployments.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/project-deployments.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.agentTriggerTestRun = exports2.agentUploadGitDiffBuild = exports2.agentUploadContainerBuild = exports2.agentUploadAssetBuild = exports2.getContainerDeployment = exports2.downloadProjectDeployment = exports2.completeAssetChunkUpload = exports2.requestAssetChunkUpload = exports2.triggerRunWithUploadedAssetChunks = exports2.createRunWithUploadedAssetChunks = exports2.completeContainerUpload = exports2.completeAssetUpload = exports2.triggerRunOnDeployment = exports2.triggerDeploymentSourceMapIngestion = exports2.getDeploymentSourceMapArtifactDownloadUrl = exports2.getDeploymentSourceMapMappingArtifact = exports2.requestDeploymentSourceMapArtifactUploads = exports2.requestDeploymentSourceMapArtifactUpload = exports2.requestGitDiffUpload = exports2.requestUploadPart = exports2.requestMultipartAssetUpload = exports2.requestAssetUpload = exports2.projectIdQuery = void 0;
+    exports2.agentTriggerTestRun = exports2.agentUploadGitDiffBuild = exports2.agentUploadContainerBuild = exports2.agentUploadAssetBuild = exports2.getContainerDeployment = exports2.downloadProjectDeployment = exports2.completeAssetChunkUpload = exports2.requestAssetChunkUpload = exports2.triggerRunWithUploadedAssetChunks = exports2.createRunWithUploadedAssetChunks = exports2.completeContainerUpload = exports2.completeAssetUpload = exports2.triggerRunOnDeployment = exports2.triggerDeploymentSourceMapIngestion = exports2.getDeploymentSourceMapArtifactDownloadUrl = exports2.getDeploymentSourceMapMappingArtifact = exports2.requestDeploymentSourceMapArtifactUploads = exports2.requestDeploymentSourceMapArtifactUpload = exports2.requestGitDiffUpload = exports2.abortMultipartAssetUpload = exports2.requestUploadPart = exports2.requestMultipartAssetUpload = exports2.requestAssetUpload = exports2.projectIdQuery = void 0;
     var errors_1 = require_errors2();
     var opaque_id_1 = require_opaque_id();
     var projectIdQuery = (projectId) => projectId ? { params: { projectId } } : void 0;
@@ -63743,6 +64115,10 @@ var require_project_deployments_api = __commonJS({
       return data;
     };
     exports2.requestUploadPart = requestUploadPart;
+    var abortMultipartAssetUpload = async ({ client, projectId, ...body }) => {
+      await client.post("project-deployments/abort-multipart-asset-upload", body, (0, exports2.projectIdQuery)(projectId));
+    };
+    exports2.abortMultipartAssetUpload = abortMultipartAssetUpload;
     var requestGitDiffUpload = async ({ client, projectId, ...body }) => {
       const { data } = await client.post("project-deployments/request-git-diff-upload", body, (0, exports2.projectIdQuery)(projectId));
       return data;
@@ -63856,12 +64232,12 @@ var require_project_deployments_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agentic-session-generation.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agentic-session-generation.api.js
 var require_agentic_session_generation_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agentic-session-generation.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agentic-session-generation.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.getAgentSwarmPriorCase = exports2.searchAgentSwarmPriorCases = exports2.getRecordedRequest = exports2.searchRecordedRequests = exports2.getAgenticRunCoverage = exports2.requestAgenticArtifactUploads = exports2.requestAgenticTestcasesUpload = exports2.cancelAgenticTotpSlotWait = exports2.reserveAgenticTotpSlot = exports2.isAgenticRunCancelled = exports2.getAgenticChangeAnalysis = exports2.getAgenticPreplanStatus = exports2.requestAgenticProgressUpload = exports2.reportAgenticRunFailure = exports2.attachAgenticFeaturedFlowMedia = exports2.completeAgenticRunResult = exports2.requestAgenticBackendSpansUploads = exports2.requestAgenticResultUpload = exports2.getAgenticLoginSeed = exports2.getAgenticFlowReplayResult = exports2.createConnectedAgentSwarmRun = exports2.createLocalAgentSwarmRun = exports2.AGENTIC_RUN_CRITICAL_FLOW_REPAIR_ACTIONS = exports2.AGENTIC_RUN_PROPERTY_VERDICTS = exports2.AGENTIC_RUN_CASE_PROPERTY_KINDS = exports2.AGENTIC_RUN_NOT_TESTABLE_CATEGORIES = exports2.AGENTIC_RUN_SETUP_ISSUE_CATEGORIES = exports2.AGENTIC_RUN_NOT_CAUSED_BY_CHANGE_REASONS = exports2.completeAgenticSessionGeneration = exports2.requestAgenticInstructionsUpload = void 0;
+    exports2.getAgentSwarmPriorCase = exports2.searchAgentSwarmPriorCases = exports2.getRecordedRequest = exports2.searchRecordedRequests = exports2.getAgenticRunCoverage = exports2.requestAgenticArtifactUploads = exports2.requestAgenticTestcasesUpload = exports2.cancelAgenticTotpSlotWait = exports2.reserveAgenticTotpSlot = exports2.isAgenticRunCancelled = exports2.getAgenticChangeAnalysis = exports2.getAgenticPreplanStatus = exports2.requestAgenticProgressUpload = exports2.reportAgenticRunFailure = exports2.attachAgenticFeaturedFlowMedia = exports2.completeAgenticRunResult = exports2.requestAgenticBackendSpansUploads = exports2.requestAgenticResultUpload = exports2.getAgenticLoginSeed = exports2.getAgenticFlowSelectionShardResult = exports2.getAgenticFlowReplayResult = exports2.createConnectedAgentSwarmRun = exports2.createLocalAgentSwarmRun = exports2.AGENTIC_RUN_CRITICAL_FLOW_REPAIR_ACTIONS = exports2.AGENTIC_RUN_PROPERTY_VERDICTS = exports2.AGENTIC_RUN_CASE_PROPERTY_KINDS = exports2.AGENTIC_RUN_NOT_TESTABLE_CATEGORIES = exports2.AGENTIC_RUN_SETUP_ISSUE_CATEGORIES = exports2.AGENTIC_RUN_NOT_CAUSED_BY_CHANGE_REASONS = exports2.completeAgenticSessionGeneration = exports2.requestAgenticInstructionsUpload = void 0;
     var common_1 = require_dist();
     var errors_1 = require_errors2();
     var project_deployments_api_1 = require_project_deployments_api();
@@ -63917,7 +64293,8 @@ var require_agentic_session_generation_api = __commonJS({
       "invariant-violation",
       "replay-failed",
       "repair-failed",
-      "repair-blocked"
+      "repair-blocked",
+      "stale-on-base"
     ];
     var createLocalAgentSwarmRun = async ({ client, ...body }) => {
       const { data } = await client.post("internal/agent-swarm-local-runs", body);
@@ -63943,11 +64320,12 @@ var require_agentic_session_generation_api = __commonJS({
       const code = (0, common_1.getErrorCode)(error2);
       return code != null && CONNECTION_NEVER_OPENED_ERROR_CODES.has(code);
     };
-    var getAgenticFlowReplayResult = async ({ client, projectId, agenticRunId, signal }) => {
+    var getAgenticFlowReplayResult = async ({ client, projectId, agenticRunId, shardIndex, signal }) => {
       const { data } = await client.get("agentic-session-generation/flow-replay-result", {
         params: {
           ...projectId ? { projectId } : {},
-          ...agenticRunId == null ? {} : { agenticRunId }
+          ...agenticRunId == null ? {} : { agenticRunId },
+          ...shardIndex == null ? {} : { shardIndex }
         },
         signal
       }).catch((error2) => {
@@ -63959,6 +64337,23 @@ var require_agentic_session_generation_api = __commonJS({
       return data;
     };
     exports2.getAgenticFlowReplayResult = getAgenticFlowReplayResult;
+    var getAgenticFlowSelectionShardResult = async ({ client, projectId, agenticRunId, shardIndex, signal }) => {
+      const { data } = await client.get("agentic-session-generation/flow-selection-shard-result", {
+        params: {
+          ...projectId ? { projectId } : {},
+          ...agenticRunId == null ? {} : { agenticRunId },
+          shardIndex
+        },
+        signal
+      }).catch((error2) => {
+        if ((0, errors_1.isFetchError)(error2) && error2.response?.status === 404) {
+          return { data: null };
+        }
+        throw (0, errors_1.maybeEnrichFetchError)(error2);
+      });
+      return data;
+    };
+    exports2.getAgenticFlowSelectionShardResult = getAgenticFlowSelectionShardResult;
     var getAgenticLoginSeed = async ({ client, projectId, agenticRunId, signal }) => {
       const { data } = await client.get("agentic-session-generation/login-seed", {
         params: {
@@ -64089,9 +64484,29 @@ var require_agentic_session_generation_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/catalog-maintenance.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agentic-behaviour-check.api.js
+var require_agentic_behaviour_check_api = __commonJS({
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agentic-behaviour-check.api.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.getAgenticBehaviourCheck = void 0;
+    var getAgenticBehaviourCheck = async ({ client, projectId, waitMs, signal }) => {
+      const { data } = await client.get("agentic-session-generation/behaviour-check", {
+        params: {
+          ...projectId ? { projectId } : {},
+          ...waitMs == null ? {} : { waitMs: String(waitMs) }
+        },
+        signal
+      });
+      return data;
+    };
+    exports2.getAgenticBehaviourCheck = getAgenticBehaviourCheck;
+  }
+});
+
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/catalog-maintenance.api.js
 var require_catalog_maintenance_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/catalog-maintenance.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/catalog-maintenance.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.requestCatalogMaintenanceProposalUpload = exports2.getCatalogMaintenanceWorkflowStatus = exports2.launchCatalogMaintenance = void 0;
@@ -64119,9 +64534,9 @@ var require_catalog_maintenance_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/registry.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/registry.api.js
 var require_registry_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/registry.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/registry.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getRegistryAuth = void 0;
@@ -64138,9 +64553,9 @@ var require_registry_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/local-changes.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/local-changes.api.js
 var require_local_changes_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/local-changes.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/local-changes.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getRelevantSessions = void 0;
@@ -64163,9 +64578,9 @@ var require_local_changes_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm-source-bundle.api.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm-source-bundle.api.js
 var require_agent_swarm_source_bundle_api = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm-source-bundle.api.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/api/agent-swarm-source-bundle.api.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.requestAgentSwarmSourceBundleUpload = exports2.AGENT_SWARM_SOURCE_BUNDLE_HEAD_BRANCH = exports2.AGENT_SWARM_SOURCE_BUNDLE_BASE_BRANCH = void 0;
@@ -64180,9 +64595,9 @@ var require_agent_swarm_source_bundle_api = __commonJS({
   }
 });
 
-// node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/index.js
+// node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/index.js
 var require_dist13 = __commonJS({
-  "node_modules/.pnpm/@alwaysmeticulous+client@3.18.0/node_modules/@alwaysmeticulous/client/dist/index.js"(exports2) {
+  "node_modules/.pnpm/@alwaysmeticulous+client@3.19.0/node_modules/@alwaysmeticulous/client/dist/index.js"(exports2) {
     "use strict";
     var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -64202,10 +64617,10 @@ var require_dist13 = __commonJS({
     };
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.submitAgentFeedback = exports2.getSessions = exports2.MAX_TIMELINE_LIMIT = exports2.TIMELINE_DISPLAY_KINDS = exports2.TIMELINE_DIFF_CLIENT_VERSION = exports2.getTimelineEventDiff = exports2.getTimelineEvent = exports2.getReplayTimeline = exports2.getTimelineDiff = exports2.getScreenshotUrls = exports2.getReplayDiffJsCoverage = exports2.getReplayJsCoverage = exports2.getProjectJsCoverageSummary = exports2.getTestRunJsCoverageSummary = exports2.getProjectJsCoverage = exports2.getTestRunJsCoverage = exports2.getTestRunCheckAvailableIds = exports2.getTestRunCheckReport = exports2.promoteSessions = exports2.completeBaseRun = exports2.TEST_RUN_PROJECT_MISMATCH_REASON = exports2.assertTestRunInProject = exports2.getTestRunForPullRequest = exports2.getTestRunForCommit = exports2.getScreenshotDomDiff = exports2.reviewDiffs = exports2.ignoreDiff = exports2.approveDiff = exports2.rejectDiff = exports2.replyToDiffComment = exports2.createDiffComment = exports2.getDiffComments = exports2.DIFFS_SUMMARY_CLIENT_VERSION = exports2.getTestRunDiffsSummaryCounts = exports2.getTestRunDiffsSummary = exports2.getStructuredSessionData = exports2.getTestRunJsCoverageDiff = exports2.TESTRUN_COVERAGE_AGGREGATE_CLIENT_VERSION = exports2.REPLAY_DIFF_JS_COVERAGE_DIFF_CLIENT_VERSION = exports2.REPLAY_JS_COVERAGE_CLIENT_VERSION = exports2.DIFFS_SUMMARY_COUNTS_CLIENT_VERSION = exports2.isTestRunProcessingResponse = exports2.SELECTED_SINCE_UNKNOWN_REASONS = exports2.SESSIONS_ORDER_BY_FIELDS = exports2.COVERAGE_ORDER_BY_FIELDS = exports2.shouldDefaultToExecutedRanges = exports2.setAgentCurrentProject = exports2.getAgentCurrentProject = exports2.getAgentProjects = exports2.getAgentWhoami = void 0;
-    exports2.getPrDiffForTestRun = exports2.getPrDiff = exports2.getPrDescriptionForTestRun = exports2.getReplayDiff = exports2.postSessionIdNotification = exports2.getRecordingCommandId = exports2.getBackendReplayEnv = exports2.getRecordedSessionData = exports2.getRecordedSession = exports2.getReplayV3DownloadUrls = exports2.getReplayDownloadUrl = exports2.getReplay = exports2.createCrawlerTestRun = exports2.requestSourceCodeUploadUrl = exports2.getSourceArchiveUrl = exports2.getRepoUrl = exports2.getProject = exports2.selfOnboard = exports2.SelfOnboardError = exports2.clearOAuthDefaultProject = exports2.setOAuthDefaultProject = exports2.getOAuthDefaultProject = exports2.getOAuthProjects = exports2.getWhoami = exports2.uploadAgentTrace = exports2.requestAgentTraceUpload = exports2.completeAgentTraceUpload = exports2.SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION = exports2.MAX_SCREENSHOT_DOM_VALUE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LINE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LIMIT = exports2.DEFAULT_SCREENSHOT_DOM_LIMIT = exports2.parseNthChildPath = exports2.getScreenshotDomDiffText = exports2.getScreenshotDom = exports2.MAX_TEST_RUN_REPLAYS_LIMIT = exports2.getTestRunReplays = exports2.DEFAULT_TEST_RUN_REPLAYS_LIMIT = exports2.getTestRuns = exports2.isAgentSwarmRunProcessingResponse = exports2.getAgentSwarmSetupBlockers = exports2.getAgentSwarmRuns = exports2.getAgentSwarmRun = exports2.getAgentSwarmRunCase = exports2.ignoreCheck = exports2.getCheckComments = exports2.getTestRunEventStats = exports2.getProjectDailyStats = exports2.getTestRunStats = exports2.trackAgentFeatureUsage = void 0;
-    exports2.assertOpaqueId = exports2.isOpaqueId = exports2.getProxyAgent = exports2.isOAuthJwt = exports2.isJwtExpired = exports2.getJwtClaims = exports2.migrateLegacySelectedProjectIfPresent = exports2.getWebappBaseUrl = exports2.resolveDefaultProjectId = exports2.getStoredOAuthTokens = exports2.clearOAuthTokens = exports2.revokeOAuthRefreshToken = exports2.getValidAccessToken = exports2.performDeviceLogin = exports2.performOAuthLogin = exports2.CLI_LOGIN_INTENT_ONBOARD = exports2.resolveApiTokenWithOAuth = exports2.makeRequest = exports2.isInteractiveContext = exports2.declareClientAppInfo = exports2.createClientWithOAuth = exports2.createClient = exports2.resolveCiOidcAccessToken = exports2.requestGitHubActionsOidcToken = exports2.hasGitHubActionsOidcEnv = exports2.hasCiOidcEnv = exports2.exchangeCiOidcToken = exports2.CI_OIDC_DEFAULT_AUDIENCE = exports2.resolveAuthToken = exports2.readFileBasedToken = exports2.getAuthToken = exports2.getApiToken = exports2.TEST_RUN_STATUS_CLIENT_VERSION = exports2.REPORT_FLAKE_DESCRIPTION = exports2.MAX_AGENT_DIFF_DECISION_BATCH_SIZE = exports2.MAX_AGENT_DIFF_COMMENT_TEXT_LENGTH = exports2.IGNORE_DIFF_CRITERIA = exports2.IN_PROGRESS_TEST_RUN_STATUS = exports2.labelCommit = exports2.COMMIT_LABEL_TYPES = exports2.getIsLocked = exports2.emitTelemetry = exports2.searchTestRuns = exports2.getLatestTestRunResults = exports2.getTestRunReplayDiffs = exports2.getTestRunCoverageLcov = exports2.getTestRunData = exports2.markTestRunExpectsCustomChecks = exports2.getTestRunNetworkPatchingResult = exports2.getTestRun = void 0;
-    exports2.reserveAgenticTotpSlot = exports2.getAgenticChangeAnalysis = exports2.getAgenticPreplanStatus = exports2.isAgenticRunCancelled = exports2.getAgenticRunCoverage = exports2.requestAgenticTestcasesUpload = exports2.requestAgenticArtifactUploads = exports2.reportAgenticRunFailure = exports2.attachAgenticFeaturedFlowMedia = exports2.completeAgenticRunResult = exports2.requestAgenticResultUpload = exports2.requestAgenticBackendSpansUploads = exports2.getAgenticLoginSeed = exports2.getAgenticFlowReplayResult = exports2.createConnectedAgentSwarmRun = exports2.createLocalAgentSwarmRun = exports2.AGENTIC_RUN_CRITICAL_FLOW_REPAIR_ACTIONS = exports2.AGENTIC_RUN_NOT_TESTABLE_CATEGORIES = exports2.AGENTIC_RUN_NOT_CAUSED_BY_CHANGE_REASONS = exports2.AGENTIC_RUN_PROPERTY_VERDICTS = exports2.AGENTIC_RUN_CASE_PROPERTY_KINDS = exports2.AGENTIC_RUN_SETUP_ISSUE_CATEGORIES = exports2.completeAgenticSessionGeneration = exports2.requestAgenticInstructionsUpload = exports2.getDeploymentSourceMapArtifactDownloadUrl = exports2.getDeploymentSourceMapMappingArtifact = exports2.triggerDeploymentSourceMapIngestion = exports2.agentTriggerTestRun = exports2.agentUploadGitDiffBuild = exports2.agentUploadContainerBuild = exports2.agentUploadAssetBuild = exports2.getContainerDeployment = exports2.downloadProjectDeployment = exports2.completeAssetChunkUpload = exports2.requestAssetChunkUpload = exports2.triggerRunWithUploadedAssetChunks = exports2.createRunWithUploadedAssetChunks = exports2.completeContainerUpload = exports2.completeAssetUpload = exports2.requestDeploymentSourceMapArtifactUploads = exports2.requestDeploymentSourceMapArtifactUpload = exports2.requestGitDiffUpload = exports2.requestUploadPart = exports2.requestMultipartAssetUpload = exports2.requestAssetUpload = exports2.retryTransientUploadErrors = exports2.isTransientUploadError = exports2.UploadError = exports2.putBufferToSignedUrl = exports2.putFileToSignedUrl = void 0;
-    exports2.requestAgentSwarmSourceBundleUpload = exports2.AGENT_SWARM_SOURCE_BUNDLE_HEAD_BRANCH = exports2.AGENT_SWARM_SOURCE_BUNDLE_BASE_BRANCH = exports2.getRelevantSessions = exports2.RejectedCredentialsError = exports2.isRejectedCredentialsError = exports2.MissingCredentialsError = exports2.MISSING_AUTH_GUIDANCE = exports2.isMissingCredentialsError = exports2.maybeEnrichMissingAuthFetchError = exports2.maybeEnrichFetchError = exports2.isFetchError = exports2.isAuthFailureStatus = exports2.getRegistryAuth = exports2.requestCatalogMaintenanceProposalUpload = exports2.launchCatalogMaintenance = exports2.getCatalogMaintenanceWorkflowStatus = exports2.requestAgenticProgressUpload = exports2.getAgentSwarmPriorCase = exports2.searchAgentSwarmPriorCases = exports2.getRecordedRequest = exports2.searchRecordedRequests = exports2.cancelAgenticTotpSlotWait = void 0;
+    exports2.getPrDescriptionForTestRun = exports2.getReplayDiff = exports2.postSessionIdNotification = exports2.getRecordingCommandId = exports2.getBackendReplayEnv = exports2.getRecordedSessionData = exports2.getRecordedSession = exports2.getReplayV3DownloadUrls = exports2.getReplayDownloadUrl = exports2.getReplay = exports2.createCrawlerTestRun = exports2.requestSourceCodeUploadUrl = exports2.getSourceArchiveUrl = exports2.getRepoUrl = exports2.getProject = exports2.selfOnboard = exports2.SelfOnboardError = exports2.clearOAuthDefaultProject = exports2.setOAuthDefaultProject = exports2.getOAuthDefaultProject = exports2.getOAuthProjects = exports2.getWhoami = exports2.uploadAgentTrace = exports2.requestAgentTraceUpload = exports2.completeAgentTraceUpload = exports2.SCREENSHOT_DOM_DIFF_FOLDED_CLIENT_VERSION = exports2.SCREENSHOT_DOM_DIFF_CHANGE_IDS_CLIENT_VERSION = exports2.SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION = exports2.MAX_SCREENSHOT_DOM_VALUE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LINE_LENGTH = exports2.MAX_SCREENSHOT_DOM_LIMIT = exports2.DEFAULT_SCREENSHOT_DOM_LIMIT = exports2.parseNthChildPath = exports2.getScreenshotDomDiffText = exports2.getScreenshotDom = exports2.MAX_TEST_RUN_REPLAYS_LIMIT = exports2.getTestRunReplays = exports2.DEFAULT_TEST_RUN_REPLAYS_LIMIT = exports2.getTestRuns = exports2.isAgentSwarmRunProcessingResponse = exports2.getAgentSwarmSetupBlockers = exports2.getAgentSwarmRuns = exports2.getAgentSwarmRun = exports2.getAgentSwarmRunCase = exports2.ignoreCheck = exports2.getCheckComments = exports2.getTestRunEventStats = exports2.getProjectDailyStats = exports2.getTestRunStats = exports2.trackAgentFeatureUsage = void 0;
+    exports2.getProxyAgent = exports2.isOAuthJwt = exports2.isJwtExpired = exports2.getJwtClaims = exports2.migrateLegacySelectedProjectIfPresent = exports2.getWebappBaseUrl = exports2.resolveDefaultProjectId = exports2.getStoredOAuthTokens = exports2.clearOAuthTokens = exports2.revokeOAuthRefreshToken = exports2.getValidAccessToken = exports2.performDeviceLogin = exports2.performOAuthLogin = exports2.CLI_LOGIN_INTENT_ONBOARD = exports2.resolveApiTokenWithOAuth = exports2.makeRequest = exports2.isInteractiveContext = exports2.declareClientAppInfo = exports2.createClientWithOAuth = exports2.createClient = exports2.resolveCiOidcAccessToken = exports2.requestGitHubActionsOidcToken = exports2.hasGitHubActionsOidcEnv = exports2.hasCiOidcEnv = exports2.exchangeCiOidcToken = exports2.CI_OIDC_DEFAULT_AUDIENCE = exports2.resolveAuthToken = exports2.readFileBasedToken = exports2.getAuthToken = exports2.getApiToken = exports2.TEST_RUN_STATUS_CLIENT_VERSION = exports2.REPORT_FLAKE_DESCRIPTION = exports2.MAX_AGENT_DIFF_DECISION_BATCH_SIZE = exports2.MAX_AGENT_DIFF_COMMENT_TEXT_LENGTH = exports2.IGNORE_DIFF_CRITERIA = exports2.IN_PROGRESS_TEST_RUN_STATUS = exports2.labelCommit = exports2.COMMIT_LABEL_TYPES = exports2.getIsLocked = exports2.emitTelemetry = exports2.searchTestRuns = exports2.getLatestTestRunResults = exports2.getTestRunReplayDiffs = exports2.getTestRunCoverageLcov = exports2.getTestRunData = exports2.markTestRunExpectsCustomChecks = exports2.getTestRunNetworkPatchingResult = exports2.getTestRun = exports2.getPrDiffForTestRun = exports2.getPrDiff = void 0;
+    exports2.requestAgenticTestcasesUpload = exports2.requestAgenticArtifactUploads = exports2.reportAgenticRunFailure = exports2.attachAgenticFeaturedFlowMedia = exports2.completeAgenticRunResult = exports2.requestAgenticResultUpload = exports2.requestAgenticBackendSpansUploads = exports2.getAgenticLoginSeed = exports2.getAgenticFlowSelectionShardResult = exports2.getAgenticFlowReplayResult = exports2.createConnectedAgentSwarmRun = exports2.createLocalAgentSwarmRun = exports2.AGENTIC_RUN_CRITICAL_FLOW_REPAIR_ACTIONS = exports2.AGENTIC_RUN_NOT_TESTABLE_CATEGORIES = exports2.AGENTIC_RUN_NOT_CAUSED_BY_CHANGE_REASONS = exports2.AGENTIC_RUN_PROPERTY_VERDICTS = exports2.AGENTIC_RUN_CASE_PROPERTY_KINDS = exports2.AGENTIC_RUN_SETUP_ISSUE_CATEGORIES = exports2.completeAgenticSessionGeneration = exports2.requestAgenticInstructionsUpload = exports2.getDeploymentSourceMapArtifactDownloadUrl = exports2.getDeploymentSourceMapMappingArtifact = exports2.triggerDeploymentSourceMapIngestion = exports2.agentTriggerTestRun = exports2.agentUploadGitDiffBuild = exports2.agentUploadContainerBuild = exports2.agentUploadAssetBuild = exports2.getContainerDeployment = exports2.downloadProjectDeployment = exports2.completeAssetChunkUpload = exports2.requestAssetChunkUpload = exports2.triggerRunWithUploadedAssetChunks = exports2.triggerRunOnDeployment = exports2.createRunWithUploadedAssetChunks = exports2.completeContainerUpload = exports2.completeAssetUpload = exports2.requestDeploymentSourceMapArtifactUploads = exports2.requestDeploymentSourceMapArtifactUpload = exports2.requestGitDiffUpload = exports2.abortMultipartAssetUpload = exports2.requestUploadPart = exports2.requestMultipartAssetUpload = exports2.requestAssetUpload = exports2.retryTransientUploadErrors = exports2.isTransientUploadError = exports2.UploadError = exports2.putBufferToSignedUrl = exports2.putFileToSignedUrl = exports2.assertOpaqueId = exports2.isOpaqueId = void 0;
+    exports2.requestAgentSwarmSourceBundleUpload = exports2.AGENT_SWARM_SOURCE_BUNDLE_HEAD_BRANCH = exports2.AGENT_SWARM_SOURCE_BUNDLE_BASE_BRANCH = exports2.getRelevantSessions = exports2.RejectedCredentialsError = exports2.isRejectedCredentialsError = exports2.MissingCredentialsError = exports2.MISSING_AUTH_GUIDANCE = exports2.isMissingCredentialsError = exports2.maybeEnrichMissingAuthFetchError = exports2.maybeEnrichFetchError = exports2.isFetchError = exports2.isAuthFailureStatus = exports2.getRegistryAuth = exports2.requestCatalogMaintenanceProposalUpload = exports2.launchCatalogMaintenance = exports2.getCatalogMaintenanceWorkflowStatus = exports2.getAgenticBehaviourCheck = exports2.requestAgenticProgressUpload = exports2.getAgentSwarmPriorCase = exports2.searchAgentSwarmPriorCases = exports2.getRecordedRequest = exports2.searchRecordedRequests = exports2.cancelAgenticTotpSlotWait = exports2.reserveAgenticTotpSlot = exports2.getAgenticChangeAnalysis = exports2.getAgenticPreplanStatus = exports2.isAgenticRunCancelled = exports2.getAgenticRunCoverage = void 0;
     var agent_api_1 = require_agent_api();
     Object.defineProperty(exports2, "getAgentWhoami", { enumerable: true, get: function() {
       return agent_api_1.getAgentWhoami;
@@ -64433,6 +64848,12 @@ var require_dist13 = __commonJS({
     } });
     Object.defineProperty(exports2, "SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION", { enumerable: true, get: function() {
       return agent_screenshot_dom_types_1.SCREENSHOT_DOM_DIFF_TEXT_CLIENT_VERSION;
+    } });
+    Object.defineProperty(exports2, "SCREENSHOT_DOM_DIFF_CHANGE_IDS_CLIENT_VERSION", { enumerable: true, get: function() {
+      return agent_screenshot_dom_types_1.SCREENSHOT_DOM_DIFF_CHANGE_IDS_CLIENT_VERSION;
+    } });
+    Object.defineProperty(exports2, "SCREENSHOT_DOM_DIFF_FOLDED_CLIENT_VERSION", { enumerable: true, get: function() {
+      return agent_screenshot_dom_types_1.SCREENSHOT_DOM_DIFF_FOLDED_CLIENT_VERSION;
     } });
     __exportStar2(require_github_cloud_replay_api(), exports2);
     var agent_traces_api_1 = require_agent_traces_api();
@@ -64725,6 +65146,9 @@ var require_dist13 = __commonJS({
     Object.defineProperty(exports2, "requestUploadPart", { enumerable: true, get: function() {
       return project_deployments_api_1.requestUploadPart;
     } });
+    Object.defineProperty(exports2, "abortMultipartAssetUpload", { enumerable: true, get: function() {
+      return project_deployments_api_1.abortMultipartAssetUpload;
+    } });
     Object.defineProperty(exports2, "requestGitDiffUpload", { enumerable: true, get: function() {
       return project_deployments_api_1.requestGitDiffUpload;
     } });
@@ -64742,6 +65166,9 @@ var require_dist13 = __commonJS({
     } });
     Object.defineProperty(exports2, "createRunWithUploadedAssetChunks", { enumerable: true, get: function() {
       return project_deployments_api_1.createRunWithUploadedAssetChunks;
+    } });
+    Object.defineProperty(exports2, "triggerRunOnDeployment", { enumerable: true, get: function() {
+      return project_deployments_api_1.triggerRunOnDeployment;
     } });
     Object.defineProperty(exports2, "triggerRunWithUploadedAssetChunks", { enumerable: true, get: function() {
       return project_deployments_api_1.triggerRunWithUploadedAssetChunks;
@@ -64813,6 +65240,9 @@ var require_dist13 = __commonJS({
     Object.defineProperty(exports2, "getAgenticFlowReplayResult", { enumerable: true, get: function() {
       return agentic_session_generation_api_1.getAgenticFlowReplayResult;
     } });
+    Object.defineProperty(exports2, "getAgenticFlowSelectionShardResult", { enumerable: true, get: function() {
+      return agentic_session_generation_api_1.getAgenticFlowSelectionShardResult;
+    } });
     Object.defineProperty(exports2, "getAgenticLoginSeed", { enumerable: true, get: function() {
       return agentic_session_generation_api_1.getAgenticLoginSeed;
     } });
@@ -64869,6 +65299,10 @@ var require_dist13 = __commonJS({
     } });
     Object.defineProperty(exports2, "requestAgenticProgressUpload", { enumerable: true, get: function() {
       return agentic_session_generation_api_1.requestAgenticProgressUpload;
+    } });
+    var agentic_behaviour_check_api_1 = require_agentic_behaviour_check_api();
+    Object.defineProperty(exports2, "getAgenticBehaviourCheck", { enumerable: true, get: function() {
+      return agentic_behaviour_check_api_1.getAgenticBehaviourCheck;
     } });
     var catalog_maintenance_api_1 = require_catalog_maintenance_api();
     Object.defineProperty(exports2, "getCatalogMaintenanceWorkflowStatus", { enumerable: true, get: function() {
