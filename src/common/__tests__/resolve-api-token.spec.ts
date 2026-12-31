@@ -347,4 +347,68 @@ describe("createActionApiTokenResolver", () => {
     );
     expect(resolveCiOidcAccessToken).not.toHaveBeenCalled();
   });
+
+  it("forces a fresh GitHub Actions OIDC exchange when forceRefresh is true", async () => {
+    vi.mocked(resolveCiOidcAccessToken)
+      .mockResolvedValueOnce({
+        accessToken: "wfat-initial",
+        expiresAt: new Date(Date.now() + 45 * 60_000).toISOString(),
+      })
+      .mockResolvedValueOnce({
+        accessToken: "wfat-forced",
+        expiresAt: new Date(Date.now() + 45 * 60_000).toISOString(),
+      });
+
+    const resolver = createActionApiTokenResolver({
+      persistState: false,
+      env: GITHUB_OIDC_ENV,
+      logger,
+    });
+
+    expect(await resolver.getApiToken()).toBe("wfat-initial");
+    expect(await resolver.getApiToken({ forceRefresh: true })).toBe(
+      "wfat-forced"
+    );
+    expect(resolveCiOidcAccessToken).toHaveBeenCalledTimes(2);
+  });
+
+  it("rethrows when forceRefresh fails instead of returning a rejected cached token", async () => {
+    vi.mocked(resolveCiOidcAccessToken)
+      .mockResolvedValueOnce({
+        accessToken: "wfat-initial",
+        expiresAt: new Date(Date.now() + 45 * 60_000).toISOString(),
+      })
+      .mockRejectedValueOnce(new Error("OIDC refresh failed"));
+
+    const resolver = createActionApiTokenResolver({
+      persistState: false,
+      env: GITHUB_OIDC_ENV,
+      logger,
+    });
+
+    expect(await resolver.getApiToken()).toBe("wfat-initial");
+    await expect(resolver.getApiToken({ forceRefresh: true })).rejects.toThrow(
+      "OIDC refresh failed"
+    );
+  });
+
+  it("does not re-exchange a single-use METICULOUS_OIDC_TOKEN even when forceRefresh is true", async () => {
+    vi.mocked(hasGitHubActionsOidcEnv).mockReturnValue(false);
+    vi.mocked(resolveCiOidcAccessToken).mockResolvedValueOnce({
+      accessToken: "wfat-single-use",
+      expiresAt: new Date(Date.now() + 45 * 60_000).toISOString(),
+    });
+
+    const resolver = createActionApiTokenResolver({
+      persistState: false,
+      env: { METICULOUS_OIDC_TOKEN: "single-use-jwt" },
+      logger,
+    });
+
+    expect(await resolver.getApiToken()).toBe("wfat-single-use");
+    expect(await resolver.getApiToken({ forceRefresh: true })).toBe(
+      "wfat-single-use"
+    );
+    expect(resolveCiOidcAccessToken).toHaveBeenCalledTimes(1);
+  });
 });
