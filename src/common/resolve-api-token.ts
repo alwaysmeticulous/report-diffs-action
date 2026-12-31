@@ -43,6 +43,12 @@ export interface CreateActionApiTokenResolverOptions extends ActionAuthInputs {
 export interface ActionApiTokenResolver {
   getApiToken: (options?: {
     minRemainingValidityMs?: number;
+    /**
+     * Force a fresh CI OIDC token exchange when the credential source supports
+     * refresh (GitHub Actions OIDC). Ignored for static API tokens and
+     * single-use `METICULOUS_OIDC_TOKEN` credentials.
+     */
+    forceRefresh?: boolean;
   }) => Promise<string>;
 }
 
@@ -113,7 +119,7 @@ export const createActionApiTokenResolver = ({
   };
 
   const getApiToken = async (
-    options: { minRemainingValidityMs?: number } = {}
+    options: { minRemainingValidityMs?: number; forceRefresh?: boolean } = {}
   ): Promise<string> => {
     if (explicitToken) {
       return explicitToken;
@@ -121,6 +127,7 @@ export const createActionApiTokenResolver = ({
 
     const minRemainingValidityMs =
       options.minRemainingValidityMs ?? DEFAULT_MIN_REMAINING_VALIDITY_MS;
+    const forceRefresh = options.forceRefresh === true;
 
     if (cachedToken == null) {
       cachedToken = readSavedStateOnce();
@@ -132,6 +139,7 @@ export const createActionApiTokenResolver = ({
 
     if (
       stillValidCached != null &&
+      !(forceRefresh && stillValidCached.refreshable) &&
       stillValidCached.expiresAtMs - now >
         (stillValidCached.refreshable ? minRemainingValidityMs : 0)
     ) {
@@ -139,7 +147,7 @@ export const createActionApiTokenResolver = ({
     }
 
     if (!hasCiOidcEnv(env)) {
-      if (stillValidCached != null) {
+      if (stillValidCached != null && !forceRefresh) {
         return stillValidCached.accessToken;
       }
       throw new Error(
@@ -192,6 +200,7 @@ export const createActionApiTokenResolver = ({
       return resolved.accessToken;
     } catch (error) {
       if (
+        !forceRefresh &&
         stillValidCached != null &&
         stillValidCached.expiresAtMs > Date.now()
       ) {
