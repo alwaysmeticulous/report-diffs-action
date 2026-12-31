@@ -58,6 +58,12 @@ const targets = [
     outfile: "out/ensure-base.entrypoint.js",
     format: "cjs",
   },
+  {
+    ...baseConfig,
+    entryPoints: ["src/microservices.entrypoint.ts"],
+    outfile: "out/microservices.entrypoint.js",
+    format: "cjs",
+  },
 ];
 
 export { targets, baseConfig };

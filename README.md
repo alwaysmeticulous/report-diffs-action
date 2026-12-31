@@ -11,6 +11,7 @@ GitHub Actions for visual regression testing with [Meticulous](https://meticulou
 | `upload-assets`       | Upload built static assets for Meticulous to host and test (recommended for SPAs/static sites)     |
 | `upload-container`    | Upload a Docker image for Meticulous to host and test (recommended for SSR apps like Next.js)      |
 | `ensure-base`         | Optional first step before checkout and build: dispatches a missing base build in parallel         |
+| `microservices`       | Trigger and optionally wait for a Meticulous Microservices behavior diff run                       |
 | `report-diffs-action` | Deprecated: runs tests inside the GitHub Actions runner. Use `upload-assets` or `upload-container` |
 
 ## Quick Start
@@ -95,11 +96,32 @@ Your container image must:
 - Listen on the `PORT` environment variable (or set `container-port`)
 - Respond `2xx` to the health-check path (defaults to `GET /`; override with `container-health-check-endpoint`)
 
+### Backend Services (`microservices`)
+
+Trigger a Meticulous Microservices behavior diff run against one or more digest-pinned container images (recommended: direct pull from your container registry such as GHCR, ECR, or GAR):
+
+```yaml
+permissions:
+  id-token: write # Authenticate with Meticulous via GitHub Actions OIDC
+  contents: read
+
+steps:
+  - uses: alwaysmeticulous/report-diffs-action/microservices@v1
+    with:
+      project: "my-org/my-project"
+      service-key: "api"
+      image-ref: ghcr.io/${{ github.repository }}@${{ steps.build.outputs.digest }}
+```
+
+By default, the action exits immediately after launching (`wait: "false"`), and Meticulous Microservices reports results asynchronously via GitHub Check Runs and pull request comments. Pass `wait: "true"` to poll until the run completes.
+
+If direct pull from your container registry is not configured, you can pass a local Docker image tag via `image-tag` (or `imageTag` inside each entry of `services`) to push the image to the Meticulous registry before launching the run.
+
 ## Authentication
 
 ### GitHub Actions OIDC (Default)
 
-`upload-assets`, `upload-container`, and `ensure-base` authenticate automatically using GitHub Actions OIDC when your job grants `permissions: id-token: write` and your Meticulous project has a matching CI trust policy. Meticulous exchanges GitHub's OIDC JWT for a short-lived, scoped token, so no static secret needs to be stored in GitHub.
+`upload-assets`, `upload-container`, `ensure-base`, and `microservices` authenticate automatically using GitHub Actions OIDC when your job grants `permissions: id-token: write` and your Meticulous project has a matching CI trust policy. Meticulous exchanges GitHub's OIDC JWT for a short-lived, scoped token, so no static secret needs to be stored in GitHub.
 
 - **Single-project repositories:** No extra input is needed. Meticulous infers the project from the repository claims in the GitHub OIDC token.
 - **Monorepos or custom trust policies:** Pass `project: "organization/project"` on each Meticulous step so Meticulous knows which project to authenticate against. Pass `oidc-audience` only if your trust policy configures a custom audience instead of the default `https://app.meticulous.ai`.
@@ -158,6 +180,7 @@ All inputs and outputs are documented in each action's metadata file:
 - [`upload-assets/action.yaml`](./upload-assets/action.yaml)
 - [`upload-container/action.yml`](./upload-container/action.yml)
 - [`ensure-base/action.yml`](./ensure-base/action.yml)
+- [`microservices/action.yml`](./microservices/action.yml)
 - [`action.yml`](./action.yml) (deprecated)
 
 > **Note:** The root action (`alwaysmeticulous/report-diffs-action@v1`), which runs tests inside the GitHub Actions runner, is deprecated. It still works but logs a deprecation warning on every run. Migrate to `upload-assets` or `upload-container` using the [setup guide](https://app.meticulous.ai/docs/github-actions-v2).

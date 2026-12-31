@@ -1,0 +1,209 @@
+name: "Meticulous Microservices"
+description: "Trigger and optionally wait for a Meticulous Microservices behavior diff run against one or more container images."
+inputs:
+  api-token:
+    description: |
+      Meticulous API token. Optional when authenticating via GitHub Actions OIDC
+      (requires 'permissions: id-token: write' and a CI trust policy in your Meticulous
+      project settings). When provided, takes precedence over OIDC.
+    required: false
+  project:
+    description: |
+      Meticulous project identifier ('organization/project') used when
+      authenticating via GitHub Actions OIDC and routing requests. Optional when
+      the repository maps to a single project with CI OIDC enabled; required when
+      multiple projects share a repository or when using a custom trust policy.
+    required: false
+  oidc-project:
+    description: |
+      Alias for 'project' ('organization/project') for GitHub Actions OIDC token
+      exchange and request routing.
+    required: false
+  oidc-audience:
+    description: |
+      Optional OIDC audience override when authenticating via GitHub Actions OIDC.
+      Defaults to 'https://app.meticulous.ai' (or the METICULOUS_OIDC_AUDIENCE
+      environment variable). Only needed if your CI trust policy configures a custom
+      audience.
+    required: false
+  project-id:
+    description: |
+      Optional Meticulous project ID (UUID).
+    required: false
+  base-api-url:
+    description: |
+      Override the Meticulous base API URL (e.g. 'https://app.meticulous.ai' or
+      'https://app.meticulous.ai/api/'). Only needed for self-hosted or staging
+      environments.
+    required: false
+  api-url:
+    description: |
+      Alias for 'base-api-url'. Override the Meticulous API base URL. Only needed
+      for self-hosted or staging environments.
+    required: false
+  services:
+    description: |
+      JSON array of 1-16 service launch objects for a unified multi-service cloud
+      run (mutually exclusive with 'service-key' and other single-service inputs).
+      Each entry requires 'serviceKey' plus either ('imageRef' and/or 'imageDigest')
+      or 'imageTag' (a local Docker image tag to upload to the Meticulous registry),
+      and may optionally include 'baseImageRef', 'baseImageDigest', 'baseImageTag',
+      'port', 'healthCheckPath', 'healthcheck', 'stores', 'baseStores', 'downstream',
+      'nonSecretEnv', 'secretKeyNames', 'replayAuthHeaders', 'protoPaths',
+      'protoFiles', 'enableReplaySidecar', or 'runAsNonRoot'.
+    required: false
+  service-key:
+    description: |
+      Service key identifying the backend service under test (required unless
+      'services' is provided).
+    required: false
+  image-ref:
+    description: |
+      Digest-pinned container image reference ('<host>/<repo>@sha256:<64-hex>'), or
+      '<host>/<repo>' when paired with 'image-digest'. Mutually exclusive with
+      'image-tag'.
+    required: false
+  image-digest:
+    description: |
+      Image digest ('sha256:<64-hex>') or full digest-pinned image reference
+      ('<host>/<repo>@sha256:<64-hex>'). Mutually exclusive with 'image-tag'.
+    required: false
+  image-tag:
+    description: |
+      Optional local Docker image tag to push to the Meticulous registry (fallback
+      when direct pull from your container registry is not configured). Mutually
+      exclusive with 'image-ref' and 'image-digest'.
+    required: false
+  base-image-ref:
+    description: |
+      Optional digest-pinned base commit image reference
+      ('<host>/<repo>@sha256:<64-hex>'), or '<host>/<repo>' paired with
+      'base-image-digest', for 'pr' mode (omit to use cached base outputs or the
+      saved baseline image). Mutually exclusive with 'base-image-tag'.
+    required: false
+  base-image-digest:
+    description: |
+      Optional base image digest ('sha256:<64-hex>') or full digest-pinned base
+      image reference for 'pr' mode. Mutually exclusive with 'base-image-tag'.
+    required: false
+  base-image-tag:
+    description: |
+      Optional local Docker image tag for the base commit image to push to the
+      Meticulous registry in 'pr' mode. Mutually exclusive with 'base-image-ref'
+      and 'base-image-digest'.
+    required: false
+  mode:
+    description: |
+      Execution mode: 'pr' (pull request comparison) or 'base' (default-branch
+      baseline run).
+    required: false
+    default: "pr"
+  commit-sha:
+    description: |
+      Head commit SHA under test (auto-detected from GitHub Actions pull_request
+      head SHA in 'pr' mode or GITHUB_SHA when omitted).
+    required: false
+  base-commit-sha:
+    description: |
+      Base commit SHA (auto-detected from GitHub Actions pull_request base SHA in
+      'pr' mode; defaults to 'commit-sha' in 'base' mode).
+    required: false
+  branch:
+    description: |
+      Branch name (auto-detected from GITHUB_HEAD_REF, pull_request head ref, or
+      GITHUB_REF_NAME when omitted).
+    required: false
+  pr-number:
+    description: |
+      Pull request number (auto-detected from GitHub Actions pull_request event
+      payload in 'pr' mode when omitted).
+    required: false
+  repo-url:
+    description: |
+      Canonical repository URL (auto-detected from
+      GITHUB_SERVER_URL/GITHUB_REPOSITORY when omitted).
+    required: false
+  port:
+    description: |
+      Optional container HTTP port override (defaults to the service's configured
+      port or 8080).
+    required: false
+  health-check-path:
+    description: |
+      Optional HTTP health check path override (defaults to the service's configured
+      path or /healthz).
+    required: false
+  stores:
+    description: |
+      Optional JSON array of ephemeral store overrides (omit to inherit persisted
+      .meticulous/services.yaml topology).
+    required: false
+  base-stores:
+    description: |
+      Optional JSON array of base-commit ephemeral store overrides for 'pr' mode.
+    required: false
+  downstream:
+    description: |
+      Optional JSON array of downstream dependency route overrides (omit to inherit
+      persisted .meticulous/services.yaml topology).
+    required: false
+  non-secret-env:
+    description: |
+      Optional JSON object of non-secret environment variable overrides merged with
+      persisted topology (never pass secrets here).
+    required: false
+  secret-key-names:
+    description: |
+      Optional JSON array or comma-separated list of Meticulous encrypted secret key
+      names to mount (omit to inherit eligible UI-configured secrets on trusted runs;
+      pass '[]' to mount none).
+    required: false
+  replay-auth-headers:
+    description: |
+      Optional JSON object of HTTP headers injected onto inbound replay requests
+      (omit to inherit persisted encrypted headers on trusted runs; pass '{}' to
+      disable).
+    required: false
+  proto-paths:
+    description: |
+      Optional JSON array or comma-separated list of repo-relative .proto file or
+      directory paths for gRPC/ConnectRPC decoding (omit to inherit persisted
+      topology).
+    required: false
+  wait:
+    description: |
+      Wait for the cloud run to reach a terminal status ('true' or 'false'). Defaults
+      to 'false' (fire-and-forget); Meticulous Microservices reports status
+      asynchronously via GitHub Check Runs and PR comments.
+    required: false
+    default: "false"
+  timeout-seconds:
+    description: |
+      Maximum time in seconds to wait for the cloud run to finish when 'wait' is
+      'true'.
+    required: false
+    default: "1200"
+  poll-interval-seconds:
+    description: |
+      Polling interval in seconds when 'wait' is 'true'.
+    required: false
+    default: "10"
+
+outputs:
+  run-id:
+    description: "Cloud run identifier returned by Meticulous Microservices."
+  status:
+    description: "Run status reported by Meticulous Microservices (pending, running, succeeded, failed, or skipped)."
+  summary-url:
+    description: "URL to the Meticulous Microservices run summary, when available."
+  run-outcome:
+    description: "Backend behavior diff outcome (passed, diffs_found, error, or skipped), when available."
+  service-count:
+    description: "Number of services launched in the Meticulous Microservices cloud run."
+
+runs:
+  using: node24
+  main: "../out/microservices.entrypoint.js"
+branding:
+  color: purple
+  icon: server
